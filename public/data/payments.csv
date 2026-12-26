@@ -1,0 +1,17 @@
+order_id,seq,type,value
+O01,1,credit_card,190
+O02,1,credit_card,200
+O02,2,voucher,130
+O03,1,boleto,107.9
+O04,1,credit_card,135
+O05,1,boleto,72
+O06,1,credit_card,425
+O07,1,credit_card,60
+O07,2,voucher,51.9
+O08,1,credit_card,182
+O09,1,boleto,93
+O10,1,credit_card,135
+O11,1,boleto,98.9
+O12,1,credit_card,125
+O13,1,boleto,50
+O14,1,credit_card,340

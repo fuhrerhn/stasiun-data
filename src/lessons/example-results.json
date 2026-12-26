@@ -1,0 +1,1085 @@
+{
+ "variabel": {
+  "text": "Kopi Susu 66000\n55\n10\n"
+ },
+ "perulangan": {
+  "text": "Harga 15000 total sementara 15000\nHarga 20000 total sementara 35000\nHarga 5000 total sementara 40000\nTotal akhir: 40000\nBanyaknya: 3\nHarga pertama: 15000\n"
+ },
+ "percabangan": {
+  "text": "60000 sedang\n35000 kecil\n120000 besar\n"
+ },
+ "stok-barang": {
+  "text": "{'pena': 8, 'buku': 2}\nStok pena: 8\n"
+ },
+ "fungsi": {
+  "text": "30000\n50000\n"
+ },
+ "error-angka": {
+  "text": "20000\n",
+  "error": "20000\nValueError: invalid literal for int() with base 10: 'Rp20.000'"
+ },
+ "coba-ubah-angka": {
+  "text": "20000\nNone\n"
+ },
+ "baca-csv": {
+  "text": "Ani tinggal di Jakarta\n   jenis isi kolom belanja: str\nBudi tinggal di Bandung\n   jenis isi kolom belanja: str\n"
+ },
+ "dataframe-pertama": {
+  "text": "    nama  harga  jumlah  total\n0    Ani  15000       2  30000\n1   Budi  20000       1  20000\n2  Citra  12000       3  36000\nTotal semua: 86000\n"
+ },
+ "pilih-baris": {
+  "text": "0    delivered\n1    delivered\n2    delivered\nName: status, dtype: str\n  order_id     status\n0      O01  delivered\n1      O02  delivered\n  order_id   status\n8      O09  shipped\n"
+ },
+ "periksa-data": {
+  "text": "Baris dan kolom: (16, 7)\n\nJenis setiap kolom:\norder_id         str\ncustomer         str\ncity             str\nstatus           str\npurchase_date    str\ntotal            str\nupdated_at       str\ndtype: object\n\nPenulisan status yang berbeda:\n<StringArray>\n['delivered', 'Delivered', ' shipped', 'CANCELED', 'delivered ', 'shipped', 'canceled', 'DELIVERED']\nLength: 8, dtype: str\n"
+ },
+ "nilai-kosong": {
+  "text": "Kosong atau tidak:\n0    False\n1     True\n2    False\nName: total, dtype: bool\nRata-rata, sel kosong dilewati: 60.0\nRata-rata, sel kosong diisi 0: 40.0\n"
+ },
+ "rapikan-teks": {
+  "text": "Sebelum: 4 nama berbeda\nSesudah: 2 nama berbeda\n['Jakarta', 'Jakarta', 'Bandung', 'Bandung']\n"
+ },
+ "baris-ganda": {
+  "text": "Kode yang berulang: 1\n  kode    status  diperbarui\n0   A1  terkirim  2024-01-05\n2   A2  terkirim  2024-01-09\n"
+ },
+ "ubah-jenis": {
+  "text": "     tanggal   total  bulan\n0 2024-01-05  120000    1.0\n1 2024-02-10   85000    2.0\n2        NaT   64000    NaN\nTanggal yang gagal dibaca: 1\n"
+ },
+ "gabung-tabel": {
+  "text": "  kode_pesanan kode_pelanggan     kota\n0           A1             C1  Jakarta\n1           A2             C2    Medan\n2           A3             C9      NaN\n"
+ },
+ "kenali-kopi": {
+  "text": "  transaction_id        date  hour    store     product category  quantity  unit_price payment\n0          T0001  2024-03-01    16   Gubeng   Americano     Kopi         2       18000   Kartu\n1          T0002  2024-03-01    18    Darmo  Cappuccino     Kopi         2       25000    QRIS\n2          T0003  2024-03-01    11  Keputih   Teh Tarik      Teh         1       17000    QRIS\n\nBaris dan kolom: (240, 9)\nTanggal pertama: 2024-03-01\nTanggal terakhir: 2024-03-24\n"
+ },
+ "satu-kolom": {
+  "text": "Transaksi per cabang:\nstore\nKeputih    110\nGubeng      71\nDarmo       59\nName: count, dtype: int64\n\nRingkasan jumlah barang per transaksi:\ncount    240.00\nmean       2.05\nstd        7.69\nmin        1.00\n25%        1.00\n50%        1.00\n75%        2.00\nmax      120.00\nName: quantity, dtype: float64\n"
+ },
+ "angka-janggal": {
+  "text": "    transaction_id     product  quantity\n100          T0101   Teh Tarik       120\n208          T0209   Americano         4\n3            T0004   Croissant         4\n4            T0005  Cappuccino         4\n\nBaris ganda: 3\n['T0031', 'T0089', 'T0191']\n"
+ },
+ "groupby-dasar": {
+  "text": "cabang\nDarmo     39000\nGubeng    44000\nName: total, dtype: int64\n\n        jumlah_transaksi  rata_rata\ncabang                             \nDarmo                  2    19500.0\nGubeng                 1    44000.0\n"
+ },
+ "bandingkan-adil": {
+  "text": "   nama  pendapatan  hari_buka   per_hari\n0  Lama    30000000         30  1000000.0\n1  Baru    15000000         10  1500000.0\n"
+ },
+ "grafik-pertama": {
+  "image": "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xMTEIDU1VaWbUqhsOKaJ/tVeHzcCvBzTtHr1alhbW+O9996rgqioKuXl5SmM2cjPz8eKFSugq6uLTp06VVFkpEmU/e2IiYnB1atX0b179yqIqPxSU1Oxe/duDBw4kAlTJeGYJvpX27ZtG9avX4++ffuiVq1a+OeffxAREYE7d+5g06ZNfHDtO+iXX37BlClTMHDgQDg5OSEtLQ3bt29HYmIi5s+fDxsbm6oOkTRA3759YWtri1atWkEqleLixYvYvHkzbG1tMXv27KoOr0zOnz+PxMRErF27VvaoE6ocTJroX61FixawsbHB+vXrkZ6eDgMDA7z33ntYt24d+vbtW9XhURWoV68emjRpgs2bN+Phw4fQ0dFB48aN8d1332Hs2LFVHR5piL59+2Lz5s04dOgQnjx5AhsbG4waNQoLFiz41w1uXrduHTZv3gwnJydERUWhSZMmVR1StcUxTUREREQq4JgmIiIiIhUwaSIiIiJSAZMmIiIiIhVwIPj/ycvLw+XLl2FtbS2bap6IiIiqt4KCAjx8+BBNmzZ944O0mR38n8uXL8Pd3b2qwyAiIqIqEB8fj9atW5dah0nT/ymeCCw+Pv5fd7spERERqSctLQ3u7u4qTQjKpOn/FF+Ss7Ozg729fRVHQ0RERG+TKkNzOBCciIiISAVMmoiIiIhUwKSJiIiISAVMmoiIiIhUwKSJiIiISAVMmoiIiIhUwKSJiIiISAVMmoiIiIhUwKSJiIiISAVMmoiIiIhUwKSJiIiISAV89hwREWmcI3MlVR0CaZDuS0RVhwCAPU1EREREKmHSRERERKQCJk1EREREKmDSRERERKQCJk1EREREKmDSRERERKQCJk1EREREKmDSRERERKQCJk1EREREKmDSRERERKQCJk1EREREKmDSRERERKQCJk1EREREKmDSRERERKQCJk1EREREKmDSRERERKQCjUiajhw5Ai8vL1hbW0MqlaJevXoICAhAdnZ2qet5e3tDIpEovBITE99S5ERERPSu0KnqAAAgIyMDHh4emDFjBiwsLHDlyhUEBwfjypUriI2NLXVdT09PhIaGypU5OTlVYrRERET0LtKIpGnYsGEYNmyY7L23tzekUikmTZqEu3fvolatWiWua25ujrZt276NMImIiOgdphGX55SxsrICALx48aKKIyEiIiLSsKSpsLAQeXl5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0dERAQEBOHv2LF68eKG03t27d7Fp0yZ07doV7du3R3Z29hvbfjVhKvbee+8hLy8PGRkZStdJTk5GYmIihg0bJlc+fPhwxMfH49GjRyrsFREREZFqVO5pio+Px+7du7Fy5Up89dVX0NPTQ4MGDWBtbQ2pVIqsrCwkJyfjwYMHsLKywujRo7F161bY2tqqFdjp06dhaWkJGxsbpcsTEhIAQGEizUaNGkEIgcTERLRv316tbRMRERG9rkyTWw4YMAADBgxAcnIyjh07hosXLyItLQ15eXlwdHSEj48PPD094e3tDV1dXbWD+u233xAREYGgoCBoa2srrZOZmQkAMDc3lyu3sLAAgBJ7qIrl5OQgJydH9j4tLU3teImIiKj6U2tG8Lp162LixImYOHFiRceDe/fu4f3334e7u/sbB4IDUJj6QAihtPx14eHhWLBggfqBEhER0TtFo2YEz87ORs+ePWFoaIiffvqp1N6q4h6l4h6nYllZWXLLSxIQEIDbt2/LXvHx8eULnoiIiKo1tXqaKkNeXh769euH+/fv4+zZs7Cysiq1fvFYpoSEBLi6usrKr127BolEIlemjKmpKUxNTcsfOBEREb0TNKKnqaCgAIMHD8alS5dw+PBhODo6vnGdunXrwtXVFTt27JAr3759O9zd3VGjRo3KCpeIiIjeQRrR0zRlyhTs27cPy5cvR25uLs6dOydb1qhRI5iammL8+PGIiopCQUGBbNnChQsxZMgQODs7o1u3bti7dy9iY2Nx+PDhqtgNIiIiqsY0Imk6cuQIAGDWrFkKy+Li4uDt7Y3CwkLZs++KDRo0CLm5uQgJCUFoaChcXFywY8cOTmxJREREFU4jkqaUlJQ31omMjFT64N8xY8ZgzJgxFR8UERER0SvUSpqKiorw7bffYufOnUhNTUVeXp7ccolEghs3blRIgERERESaQK2kafbs2QgLC4Onpyc6dOgAPT29io6LiIiISKOolTRt3boVwcHBmD9/fkXHQ0RERKSR1JpyIC8vD56enhUdCxEREZHGUitpGjFiBPbt21fRsRARERFpLLUuz7Vt2xaff/457t+/j27duik8NBd4+XBfIiIioupCraRp1KhRAIBbt24pzMgNvLx77vU5lYiIiIj+zdRKmpKTkys6jmrvyFxJVYdAGqb7ElHVIRARURmolTSp8mw4IiIiouqk3DOC5+bmKkxuCQCWlpblbZqIiIhIY6iVNAkhsGTJEqxfvx5paWlK63BMExEREVUnak058OWXXyIsLAxTpkyBEAJz587F/Pnz0aBBAzg5OWHjxo0VHScRERFRlVIradq0aRMWLFiAWbNmAQB8fX0RFBSEq1evws3NDdevX6/QIImIiIiqmlpJU0pKClq0aAFtbW3o6uoiKyvrZWNaWpgyZQoiIyMrMEQiIiKiqqdW0mRlZYUnT54AAOrUqYPff/9dtuzhw4fIzc2tmOiIiIiINIRaA8E9PT1x4cIF9OrVC8OHD0dwcDDu3bsHXV1dbNy4EV26dKnoOImIiIiqlFpJU3BwMO7cuQMA+Oyzz5CVlYXt27fj2bNn6NatG1avXl2hQRIRERFVNbWSpoYNG6Jhw4YAAKlUipUrV2LlypUVGhgRERGRJlFrTFPnzp2RmJiodFlSUhI6d+5crqCIiIiINI1aSdOJEyeQk5OjdFlOTg5OnTpVrqCIiIiINI1aSRMASCTKH0B75swZ2NjYqB0QERERkSZSeUzT0qVLsXTpUgAvE6ZOnTpBS0s+58rPz0dBQQE++uijio2SiIiIqIqpnDR5eHjgv//9L4QQWLhwIYYNGwZ7e3u5Onp6enBzc0Pfvn0rPFAiIiKiqqRy0uTl5QUvLy8AL3uaJk6ciFq1alVaYERERESaRK0xTUFBQRWeMF2/fh0ffvghWrRoAR0dHTRp0kSl9by9vSGRSBReJd3dR0RERKQOteZpAl4mOZGRkUhKSkJeXp7C8p9++qlM7V29ehUHDhxAmzZtUFRUhKKiIpXX9fT0RGhoqFyZk5NTmbZPREREVBq1kqYLFy7Ay8sLjo6OSEpKQrNmzZCdnY2UlBTY29vDxcWlzG327dsX/fv3BwD4+/vjt99+U3ldc3NztG3btszbJCIiIlKVWpfnZs2ahUGDBuHKlSsQQmDTpk24efMmfvnlF2hpaWH27NllD0RL7dkPiIiIiCqdWpnKpUuXMHz4cFmiU3x5zsPDA0FBQQgMDKy4CFVw8uRJGBkZQV9fH15eXpxck4iIiCqcWkmTRCKBnp4eJBIJbGxscOvWLdkye3t7JCUlVViAb+Ll5YWVK1fi8OHDiIqKQm5uLrp27YqzZ8+Wul5OTg5SU1Nlr7S0tLcUMREREf0bqTWmqVGjRrhx4wY6deqEdu3aISwsDE2bNoWuri6++OILODs7V3ScJVqwYIHc+z59+qBx48ZYtGgRDh48WOJ64eHhCusSERERlUStnqZJkybh3r17AICQkBDcv38fzZs3R6NGjXDhwgWFO9neJiMjI/Tu3RsXL14stV5AQABu374te8XHx7+lCImIiOjfSK2eplGjRsl+dnNzQ0JCAs6cOYO8vDy0bdu2yp89J4R4Yx1TU1OYmpq+hWiIiIioOlB7nqZXGRsbw8fHpyKaKrenT5/iwIEDaN26dVWHQkRERNWI2knTo0eP8NVXX+HcuXNIS0uDnZ0d2rZti+nTp8Pa2rrM7eXm5srGIN26dQs5OTnYuXMngJeDva2trTF+/HhERUWhoKAAAHD69GmEhobCz88Pjo6OuHv3LsLCwnDv3j1ER0eru2tERERECtRKms6fP48ePXqgsLAQnTt3hqenJx48eIBVq1Zh9erViI2NRZs2bcrU5oMHDzBo0CC5suL3cXFx8Pb2RmFhIQoLC2XL7ezskJ+fjzlz5iA9PR1GRkbw8PDA+vXr4e7urs6uERERESmlVtI0ZcoUNG7cGAcOHICZmZmsPDs7Gz179sTUqVNx4cKFMrXp5OT0xrFIkZGRiIyMlL13cXHB4cOHy7QdIiIiInWodffc1atXERgYKJcwAYCZmRkCAwNx5cqVCgmOiIiISFOolTS5uLggKytL6bLs7GzUq1evPDERERERaRy1kqYVK1YgKCgIJ0+elCs/ceIEgoODq3SeJiIiIqLKoNaYpk8//RTZ2dno3LkzzMzMYG1tjYcPHyI7OxsWFhaYPXu27KG9EokEly5dqtCgiYiIiN42tZKmli1bQiKRVHQsRERERBpLraTp1TvYiIiIiN4Fao1pIiIiInrXqD0jeFZWFnbu3ImkpCTk5eUpLF+1alW5AiMiIiLSJGolTf/73//g4eGB/Px8PH36FNbW1sjIyEBBQQEsLCxgZmbGpImIiIiqFbUuzwUEBKBNmza4f/8+hBA4ePAgnj17hu+//x4mJiZ87hsRERFVO2r1NMXHx2PTpk2QSqUAgOfPn0NbWxvDhw9Heno6Pv74Y/z6668VGigRERFRVVKrpyk/Px+mpqbQ0tKCpaUl7t69K1vWuHFj/PnnnxUVHxEREZFGUCtpatCgAW7dugUAeO+99/D111/j8ePHePbsGTZs2IBatWpVaJBEREREVU2ty3NDhw7Fn3/+iVGjRmHRokXo3r07LCwsIJFIIITgPE5ERERU7aiVNAUEBMh+btu2La5cuYJDhw4hLy8PnTt3RpMmTSosQCIiIiJNoPY8Ta9ycHDApEmTKqIpIiIiIo2kctJ06tSpMjXcsWPHMgdDREREpKlUTpq8vb1lY5YAyD2wVwih8ADfwsLCCgqRiIiIqOqpnDRduHBB9vODBw8wadIkdOzYEQMHDoStrS3u37+P6OhonD59Gt98802lBEtERERUVVROmlq2bCn7eeDAgRg6dChWrFghV8fPzw+ffPIJvvnmG/Ts2bPioiQiIiKqYmrN03TkyBH4+PgoXda9e3ccO3asXEERERERaRq1kiZjY2McP35c6bKjR4/C2Ni4XEERERERaRq1phyYMmUK5s+fj/v378PX1xc2NjZ48OABYmJisGXLFixYsKCi4yQiIiKqUmolTZ9//jnMzc3xxRdfICoqSnZXnZ2dHb766itMmzatouMkIiIiqlJqXZ4DgKlTp+Kff/5BSkoKzpw5g5SUFNy+fVvthOn69ev48MMP0aJFC+jo6JRpVvGoqCi4urpCX18fTZo0QXR0tFoxEBEREZWkXDOCa2lpoU6dOqhTp065A7l69SoOHDiANm3aoKioCEVFRSqtt3PnTvj7+yMwMBA+Pj7Ys2cPhgwZAjMzsxIHqxMRERGVldpJU2JiInbv3o3U1FTk5eXJLZNIJNi0aVOZ2uvbty/69+8PAPD398dvv/2m0nrz5s3DoEGDsHTpUgBAp06dkJiYiPnz5zNpIiIiogqjVtK0ZcsWjB07Fnp6enBwcICenp7c8tdnB1eFllbZrxQmJycjMTERISEhcuXDhw/H2LFj8ejRI9SoUaPM7RIRERG9Tq2kadGiRfDz80NERESVTi+QkJAAAHBzc5Mrb9SoEYQQSExMRPv27asiNCIiIqpm1Eqa7t69i3Xr1lX5fEyZmZkAAHNzc7lyCwsLAEBGRkaJ6+bk5CAnJ0f2Pi0treIDJCIiompDrbvnOnbsiCtXrlR0LGp7/XKgsocKvy48PBwODg6yl7u7e6XGSERERP9uavU0LVmyBKNGjYK+vj66deum0NMDAJaWluWN7Y2Ke5QyMzNha2srK8/KypJbrkxAQAAmTJgge5+WlsbEiYiIiEqkVtJU/PDeyZMnl9ibU1hYqH5UKioey5SQkABXV1dZ+bVr1yCRSOTKXmdqagpTU9NKj5GIiIiqB7WSpu+++06tO+QqWt26deHq6oodO3bAz89PVr59+3a4u7vzzjkiIiKqMGolTf7+/hUcBpCbm4uDBw8CAG7duoWcnBzs3LkTAODl5QVra2uMHz8eUVFRKCgokK23cOFCDBkyBM7OzujWrRv27t2L2NhYHD58uMJjJCIiondXuWYEz8zMxJUrV3D79m307NkTFhYWyMvLg56eXpnnXXrw4AEGDRokV1b8Pi4uDt7e3igsLFS47Ddo0CDk5uYiJCQEoaGhcHFxwY4dOzixJREREVUotZKmwsJCzJs3D6tWrUJubi4kEgkuXLgACwsLDBgwAG3atEFQUFCZ2nRycpLd9VaSyMhIREZGKpSPGTMGY8aMKdP2iIiIiMpCrSkHgoKCsGbNGqxYsQLXrl2TS3b69euHffv2VViARERERJpArZ6myMhIhISEYPLkyQqXy5ydnXHjxo0KCY6IiIhIU6jV05Senq7w6JJiRUVFePHiRbmCIiIiItI0aiVNDRo0wNGjR5Uui4uLQ5MmTcoVFBEREZGmUevy3MyZMzFx4kTo6upi4MCBAIDU1FScPXsWq1atUjpYm4iIiOjfTO15mjIyMhAcHIyQkBAAgK+vLwwNDbF48WIMHjy4QoMkIiIiqmpqz9MUEBCASZMm4ddff0V6ejosLS3h4eHBR5MQERFRtVSmpOnq1avYsGEDkpOTUbt2bQwcOBDdu3evrNiIiIiINIbKSdMvv/yCLl26oKCgADVq1EBGRgY2btyItWvX4sMPP6zMGImIiIiqnMp3zwUHB6NRo0ZISUnB/fv3kZ6eDl9fX3z++eeVGR8RERGRRlA5afrrr78wb948ODg4AABMTU0RFhaGjIwM3L59u9ICJCIiItIEKidNjx49gr29vVxZcQL16NGjio2KiIiISMOUaXJLiURSWXEQERERabQy3T3XqVMnaGkp5lkdOnSQK5dIJMjOzi5/dEREREQaQuWkKSgoqDLjICIiItJoTJqIiIiIVKDWA3uJiIiI3jVMmoiIiIhUwKSJiIiISAVMmoiIiIhUwKSJiIiISAVMmoiIiIhUwKSJiIiISAVMmoiIiIhUoDFJU1JSEnr06AEjIyPY2Nhg+vTpePbs2RvX8/b2hkQiUXglJia+haiJiIjoXVGmZ89VlqysLHTu3BmOjo7YtWsXHjx4gICAAKSnp+P7779/4/qenp4IDQ2VK3NycqqkaImIiOhdpBFJ04YNG5CZmYk///wTNWrUAADo6OhgxIgRmDt3Ltzc3Epd39zcHG3btn0boRIREdE7SiMuzx08eBBdu3aVJUwA8P7770MqleLgwYNVGBkRERHRSxqRNCUkJCj0JkmlUjg7OyMhIeGN6588eRJGRkbQ19eHl5cXTp06VVmhEhER0TtKIy7PZWZmwtzcXKHcwsICGRkZpa7r5eWF0aNHo379+rh79y5CQ0PRtWtXnDx5Eu3atStxvZycHOTk5Mjep6WlqR0/ERERVX8akTQBgEQiUSgTQigtf9WCBQvk3vfp0weNGzfGokWLSr20Fx4errAuERERUUk04vKchYUFMjMzFcqzsrJgYWFRpraMjIzQu3dvXLx4sdR6AQEBuH37tuwVHx9fpu0QERHRu0Ujeprc3NwUxi7l5+fjxo0bGDduXJnbE0K8sY6pqSlMTU3L3DYRERG9mzSip6lXr144fvw40tPTZWUxMTHIz89Hr169ytTW06dPceDAAbRu3bqiwyQiIqJ3mEYkTR988AHMzc3Rv39/HDlyBFu2bMG0adMwYsQIubvqxo8fDx2d/985dvr0afTv3x+RkZGIi4vD1q1b0aFDB9y7dw/z58+vil0hIiKiakojLs+Zm5vj559/xrRp0zBgwAAYGhpi2LBhWLZsmVy9wsJCFBYWyt7b2dkhPz8fc+bMQXp6OoyMjODh4YH169fD3d39be8GERERVWMakTQBQIMGDXDkyJFS60RGRiIyMlL23sXFBYcPH67kyIiIiIg05PIcERERkaZj0kRERESkAiZNRERERCpg0kRERESkAiZNRERERCpg0kRERESkAiZNRERERCpg0kRERESkAiZNRERERCpg0kRERESkAiZNRERERCpg0kRERESkAiZNRERERCpg0kRERESkAiZNRERERCpg0kRERESkAiZNRERERCpg0kRERESkAiZNRERERCpg0kRERESkAiZNRERERCpg0kRERESkAiZNRERERCpg0kRERESkAiZNRERERCrQmKQpKSkJPXr0gJGREWxsbDB9+nQ8e/ZMpXWjoqLg6uoKfX19NGnSBNHR0ZUcLREREb1rNCJpysrKQufOnfH48WPs2rULoaGh2Lp1KyZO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"
+ },
+ "select-dasar": {
+  "columns": [
+   "customer_id",
+   "city"
+  ],
+  "numbers": [
+   false,
+   false
+  ],
+  "rows": [
+   [
+    "C1",
+    "Sao Paulo"
+   ],
+   [
+    "C2",
+    "Campinas"
+   ],
+   [
+    "C3",
+    "Rio de Janeiro"
+   ]
+  ]
+ },
+ "where-dasar": {
+  "columns": [
+   "order_id",
+   "product_id",
+   "price",
+   "freight"
+  ],
+  "numbers": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "O01",
+    "P1",
+    "120.00",
+    "15.00"
+   ],
+   [
+    "O04",
+    "P1",
+    "120.00",
+    "15.00"
+   ],
+   [
+    "O10",
+    "P1",
+    "120.00",
+    "15.00"
+   ]
+  ]
+ },
+ "order-by-dasar": {
+  "columns": [
+   "order_id",
+   "product_id",
+   "price"
+  ],
+  "numbers": [
+   false,
+   false,
+   true
+  ],
+  "rows": [
+   [
+    "O02",
+    "P3",
+    "310.00"
+   ],
+   [
+    "O06",
+    "P3",
+    "310.00"
+   ],
+   [
+    "O14",
+    "P3",
+    "310.00"
+   ]
+  ]
+ },
+ "group-by-dasar": {
+  "columns": [
+   "state",
+   "jumlah_pelanggan"
+  ],
+  "numbers": [
+   false,
+   true
+  ],
+  "rows": [
+   [
+    "SP",
+    "3"
+   ],
+   [
+    "RJ",
+    "2"
+   ],
+   [
+    "BA",
+    "1"
+   ],
+   [
+    "MG",
+    "1"
+   ],
+   [
+    "PR",
+    "1"
+   ]
+  ]
+ },
+ "where-dan-having": {
+  "columns": [
+   "product_id",
+   "total_penjualan"
+  ],
+  "numbers": [
+   false,
+   true
+  ],
+  "rows": [
+   [
+    "P3",
+    "930.00"
+   ],
+   [
+    "P1",
+    "360.00"
+   ],
+   [
+    "P4",
+    "269.70"
+   ]
+  ]
+ },
+ "join-dasar": {
+  "columns": [
+   "order_id",
+   "status",
+   "city"
+  ],
+  "numbers": [
+   false,
+   false,
+   false
+  ],
+  "rows": [
+   [
+    "O05",
+    "canceled",
+    "Niteroi"
+   ],
+   [
+    "O09",
+    "shipped",
+    "Rio de Janeiro"
+   ],
+   [
+    "O13",
+    "processing",
+    "Santos"
+   ]
+  ]
+ },
+ "left-join-kosong": {
+  "columns": [
+   "product_id",
+   "category"
+  ],
+  "numbers": [
+   false,
+   false
+  ],
+  "rows": [
+   [
+    "P7",
+    "auto"
+   ]
+  ]
+ },
+ "null-dasar": {
+  "columns": [
+   "semua_pesanan",
+   "sudah_diterima",
+   "belum_diterima"
+  ],
+  "numbers": [
+   true,
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "14",
+    "11",
+    "3"
+   ]
+  ]
+ },
+ "satu-baris-per-pesanan": {
+  "columns": [
+   "order_id",
+   "jumlah_barang",
+   "total_barang"
+  ],
+  "numbers": [
+   false,
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "O01",
+    "2",
+    "165.00"
+   ],
+   [
+    "O02",
+    "1",
+    "310.00"
+   ],
+   [
+    "O03",
+    "1",
+    "89.90"
+   ]
+  ]
+ },
+ "count-left-join": {
+  "columns": [
+   "product_id",
+   "hitung_baris",
+   "hitung_penjualan"
+  ],
+  "numbers": [
+   false,
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "P6",
+    "3",
+    "3"
+   ],
+   [
+    "P7",
+    "1",
+    "0"
+   ]
+  ]
+ },
+ "subquery-dasar": {
+  "columns": [
+   "rata_rata_pesanan"
+  ],
+  "numbers": [
+   true
+  ],
+  "rows": [
+   [
+    "159.21"
+   ]
+  ]
+ },
+ "periksa-join": {
+  "columns": [
+   "barang_saja",
+   "setelah_join"
+  ],
+  "numbers": [
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "18",
+    "20"
+   ]
+  ]
+ },
+ "cte-dasar": {
+  "columns": [
+   "order_id",
+   "total"
+  ],
+  "numbers": [
+   false,
+   true
+  ],
+  "rows": [
+   [
+    "O02",
+    "310.00"
+   ],
+   [
+    "O06",
+    "385.00"
+   ],
+   [
+    "O14",
+    "310.00"
+   ]
+  ]
+ },
+ "window-dasar": {
+  "columns": [
+   "order_id",
+   "product_id",
+   "price",
+   "total_pesanan"
+  ],
+  "numbers": [
+   false,
+   false,
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "O01",
+    "P1",
+    "120.00",
+    "165.00"
+   ],
+   [
+    "O01",
+    "P2",
+    "45.00",
+    "165.00"
+   ],
+   [
+    "O06",
+    "P3",
+    "310.00",
+    "385.00"
+   ],
+   [
+    "O06",
+    "P5",
+    "75.00",
+    "385.00"
+   ]
+  ]
+ },
+ "peringkat": {
+  "columns": [
+   "order_id",
+   "product_id",
+   "price",
+   "nomor",
+   "peringkat"
+  ],
+  "numbers": [
+   false,
+   false,
+   true,
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "O01",
+    "P1",
+    "120.00",
+    "1",
+    "1"
+   ],
+   [
+    "O01",
+    "P2",
+    "45.00",
+    "2",
+    "2"
+   ],
+   [
+    "O08",
+    "P6",
+    "60.00",
+    "1",
+    "1"
+   ],
+   [
+    "O08",
+    "P2",
+    "45.00",
+    "2",
+    "2"
+   ],
+   [
+    "O08",
+    "P2",
+    "45.00",
+    "3",
+    "2"
+   ]
+  ]
+ },
+ "lag-dasar": {
+  "columns": [
+   "order_id",
+   "purchase_date",
+   "beli_sebelumnya"
+  ],
+  "numbers": [
+   false,
+   false,
+   false
+  ],
+  "rows": [
+   [
+    "O01",
+    "2018-01-05",
+    null
+   ],
+   [
+    "O04",
+    "2018-02-02",
+    "2018-01-05"
+   ],
+   [
+    "O10",
+    "2018-03-10",
+    "2018-02-02"
+   ]
+  ]
+ },
+ "total-berjalan": {
+  "columns": [
+   "item_no",
+   "price",
+   "total_berjalan",
+   "total_semua"
+  ],
+  "numbers": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "1",
+    "45.00",
+    "45.00",
+    "150.00"
+   ],
+   [
+    "2",
+    "45.00",
+    "90.00",
+    "150.00"
+   ],
+   [
+    "3",
+    "60.00",
+    "150.00",
+    "150.00"
+   ]
+  ]
+ },
+ "filter-agregasi": {
+  "columns": [
+   "semua_pembayaran",
+   "kartu_kredit",
+   "total_voucher"
+  ],
+  "numbers": [
+   true,
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "16",
+    "9",
+    "181.90"
+   ]
+  ]
+ },
+ "frame-dasar": {
+  "columns": [
+   "item_no",
+   "price",
+   "dua_barang_terakhir"
+  ],
+  "numbers": [
+   true,
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "1",
+    "45.00",
+    "45.00"
+   ],
+   [
+    "2",
+    "45.00",
+    "90.00"
+   ],
+   [
+    "3",
+    "60.00",
+    "105.00"
+   ]
+  ]
+ },
+ "median-dasar": {
+  "columns": [
+   "rata_rata",
+   "nilai_tengah"
+  ],
+  "numbers": [
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "114.98",
+    "82.45"
+   ]
+  ]
+ },
+ "periksa-benar-salah": {
+  "text": "Skor di luar 1 sampai 5: 1\nPersentasenya: 33.3\n['A2']\n"
+ },
+ "dua-definisi": {
+  "columns": [
+   "ongkir_semua_pesanan",
+   "ongkir_yang_terkirim"
+  ],
+  "numbers": [
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "280.00",
+    "250.00"
+   ]
+  ]
+ },
+ "tanggal-sql": {
+  "columns": [
+   "order_id",
+   "bulan",
+   "lama_hari"
+  ],
+  "numbers": [
+   false,
+   false,
+   true
+  ],
+  "rows": [
+   [
+    "O01",
+    "2018-01",
+    "7"
+   ],
+   [
+    "O06",
+    "2018-02",
+    "23"
+   ],
+   [
+    "O09",
+    "2018-03",
+    null
+   ]
+  ]
+ },
+ "rata-rata-per-apa": {
+  "columns": [
+   "per_barang",
+   "per_pesanan"
+  ],
+  "numbers": [
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "114.98",
+    "159.21"
+   ]
+  ]
+ },
+ "case-when": {
+  "columns": [
+   "product_id",
+   "price",
+   "kelompok_harga"
+  ],
+  "numbers": [
+   false,
+   true,
+   false
+  ],
+  "rows": [
+   [
+    "P3",
+    "310.00",
+    "mahal"
+   ],
+   [
+    "P1",
+    "120.00",
+    "sedang"
+   ],
+   [
+    "P2",
+    "45.00",
+    "murah"
+   ]
+  ]
+ },
+ "fact-dan-dimension": {
+  "columns": [
+   "category",
+   "barang_terjual"
+  ],
+  "numbers": [
+   false,
+   true
+  ],
+  "rows": [
+   [
+    "health_beauty",
+    "7"
+   ],
+   [
+    "bed_bath_table",
+    "5"
+   ],
+   [
+    "toys",
+    "3"
+   ],
+   [
+    "watches_gifts",
+    "3"
+   ]
+  ]
+ },
+ "cocokkan-total": {
+  "columns": [
+   "jumlah_dari_rincian",
+   "jumlah_langsung"
+  ],
+  "numbers": [
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "14",
+    "14"
+   ]
+  ]
+ },
+ "selisih-tanggal": {
+  "text": "        tiba dijanjikan  hari_terlambat\n0 2018-03-06 2018-02-28               6\n1 2018-01-12 2018-01-20              -8\n"
+ },
+ "rata-rata-goyah": {
+  "text": "3 ulasan dari 3.67 menjadi 3.0\n300 ulasan dari 3.67 menjadi 3.66\n"
+ },
+ "data-operasional": {
+  "columns": [
+   "status",
+   "jumlah"
+  ],
+  "numbers": [
+   false,
+   true
+  ],
+  "rows": [
+   [
+    "canceled",
+    "1"
+   ],
+   [
+    "processing",
+    "1"
+   ],
+   [
+    "shipped",
+    "1"
+   ]
+  ]
+ },
+ "beda-definisi-tanggal": {
+  "columns": [
+   "acuan",
+   "pesanan_februari"
+  ],
+  "numbers": [
+   false,
+   true
+  ],
+  "rows": [
+   [
+    "menurut tanggal beli",
+    "4"
+   ],
+   [
+    "menurut tanggal terima",
+    "1"
+   ]
+  ]
+ },
+ "rata-dan-median": {
+  "text": "Rata-rata: 24.0\nMedian: 6.0\nSimpangan baku: 40.3\n"
+ },
+ "peluang-simulasi": {
+  "text": "10 lemparan: 0.1\n100 lemparan: 0.21\n100000 lemparan: 0.165\nMenurut hitungan: 0.167\n"
+ },
+ "bayes-hitung": {
+  "text": "Peluang spam jika memuat gratis: 0.71\n"
+ },
+ "recall-precision": {
+  "text": "Recall: 0.8\nPrecision: 0.4\n"
+ },
+ "atur-batas": {
+  "text": "Batas 90\n  recall 0.33\n  precision 1.0\nBatas 70\n  recall 0.67\n  precision 0.67\nBatas 50\n  recall 1.0\n  precision 0.6\n"
+ },
+ "uji-koin": {
+  "text": "p-value: 0.0418\n"
+ },
+ "tiga-uji": {
+  "text": "t-test, p-value: 0.0002\nchi-square, p-value: 0.0004\n"
+ },
+ "besar-perbedaan": {
+  "text": "Selisih rata-rata: 2.54\nMann-Whitney, p-value: 0.0024\n"
+ },
+ "bootstrap-pertama": {
+  "text": "Rata-rata sampel: 3.8\nInterval 95%: 2.9 sampai 4.5\n"
+ },
+ "garis-pertama": {
+  "text": "Kemiringan: 4.1\nTitik awal: 7.7\nPaket 6 kg: 32.3\n"
+ },
+ "ols-dua-faktor": {
+  "text": "Intercept    4.805\ntelat       -0.383\nharga        0.000\ndtype: float64\nR-squared: 0.975\n"
+ },
+ "confounder-kurir": {
+  "text": "kurir\nAnjani    0.75\nBima      0.84\ndtype: float64\n   jarak   kurir  persen\n0  dekat  Anjani    0.95\n2  dekat    Bima    0.90\n1   jauh  Anjani    0.70\n3   jauh    Bima    0.60\n"
+ },
+ "kontrol-jarak": {
+  "text": "Tanpa jarak : [ 4.843 -0.617]\nDengan jarak: [ 5.   -0.5  -0.01]\n"
+ },
+ "bagi-menurut-waktu": {
+  "text": "Latih: 2800 transaksi, sampai jam 509\nUji  : 1200 transaksi, mulai jam 510\nFraud di data uji: 1.5 %\n"
+ },
+ "baseline-dan-logistik": {
+  "text": "DummyClassifier\n  accuracy 0.985\n  recall   0.0\nLogisticRegression\n  accuracy 0.988\n  recall   0.833\n"
+ },
+ "pipeline-pertama": {
+  "text": "[0 1]\n"
+ },
+ "kenali-transaksi": {
+  "text": "(4000, 8)\n   step      type  amount nameOrig  oldbalanceOrg  newbalanceOrig nameDest  isFraud\n0     1   CASH_IN    2397    C1006          19136           21533    C2233        0\n1     1  CASH_OUT  275662    C0933         275662               0    C2552        1\n2     1  TRANSFER    5717    C0009          30691           24974    C2038        0\n          size  sum\ntype               \nCASH_IN    770    0\nCASH_OUT  1193   58\nDEBIT       83    0\nPAYMENT   1508    0\nTRANSFER   446   18\n"
+ },
+ "menuruni-bukit": {
+  "text": "Putaran 1 w = 0.933\nPutaran 2 w = 1.431\nPutaran 3 w = 1.697\nPutaran 4 w = 1.838\nPutaran 5 w = 1.914\nPutaran 6 w = 1.954\nPutaran 7 w = 1.975\nPutaran 8 w = 1.987\n"
+ },
+ "gradient-descent-numpy": {
+  "text": "Titik awal dan kemiringan: [1. 2.]\n"
+ },
+ "sigmoid-dan-loss": {
+  "text": "z = -4 -> peluang 0.018\nz = -1 -> peluang 0.269\nz = 0 -> peluang 0.5\nz = 1 -> peluang 0.731\nz = 4 -> peluang 0.982\nmenebak 0.9 -> hukuman 0.11\nmenebak 0.5 -> hukuman 0.69\nmenebak 0.01 -> hukuman 4.61\n"
+ },
+ "model-fraud-v1": {
+  "text": "Tebakan acak : 0.015\nPR-AUC v1    : 0.595\nKoefisien berisiko = 3.12\nKoefisien log_jumlah = 1.28\n"
+ },
+ "geser-batas": {
+  "text": "Batas 0.9 precision 1.0 recall 0.33\nBatas 0.6 precision 0.67 recall 0.67\nBatas 0.3 precision 0.5 recall 1.0\n"
+ },
+ "fold-waktu": {
+  "text": "Putaran 1\n  belajar dari hari [1, 2, 3]\n  diuji di hari     [4, 5, 6]\nPutaran 2\n  belajar dari hari [1, 2, 3, 4, 5, 6]\n  diuji di hari     [7, 8, 9]\nPutaran 3\n  belajar dari hari [1, 2, 3, 4, 5, 6, 7, 8, 9]\n  diuji di hari     [10, 11, 12]\n"
+ },
+ "leakage-terlihat": {
+  "text": "['dikuras'] -> PR-AUC 0.331\n['dikuras', 'akun_diblokir'] -> PR-AUC 1.0\n"
+ },
+ "baca-kesalahan": {
+  "text": "Fraud yang lolos: 3\n      step      type  amount  oldbalanceOrg\n2803   510  CASH_OUT    2760           7599\n2906   529  TRANSFER   24220          47726\n3824   692  CASH_OUT  206444         293204\n"
+ },
+ "pohon-pertama": {
+  "text": "|--- dikuras <= 0.50\n|   |--- amount <= 539346.00\n|   |   |--- weights: [3848.00, 15.00] class: 0\n|   |--- amount >  539346.00\n|   |   |--- weights: [2.00, 1.00] class: 0\n|--- dikuras >  0.50\n|   |--- berisiko <= 0.50\n|   |   |--- weights: [42.00, 0.00] class: 0\n|   |--- berisiko >  0.50\n|   |   |--- weights: [32.00, 60.00] class: 1\n\n"
+ },
+ "kedalaman-pohon": {
+  "text": "Kedalaman 2 | latih 0.55 | uji 0.47\nKedalaman 4 | latih 0.73 | uji 0.51\nKedalaman 8 | latih 0.94 | uji 0.38\nKedalaman None | latih 1.0 | uji 0.32\n"
+ },
+ "fitur-jam-melingkar": {
+  "text": "Jam 0 -> sinus 0.0 | kosinus 1.0\nJam 6 -> sinus 1.0 | kosinus 0.0\nJam 12 -> sinus 0.0 | kosinus -1.0\nJam 23 -> sinus -0.26 | kosinus 0.97\n"
+ },
+ "column-transformer": {
+  "text": "Peluang fraud: 0.008\n['angka__amount' 'angka__oldbalanceOrg' 'jenis__type_CASH_IN'\n 'jenis__type_CASH_OUT' 'jenis__type_DEBIT' 'jenis__type_PAYMENT'\n 'jenis__type_TRANSFER']\n"
+ },
+ "fitur-tanpa-bocor": {
+  "text": "  akun  jam  jumlah  rata_sebelum  kali_lipat\n0    A    1     100           NaN         NaN\n1    A    2     200         100.0         2.0\n2    B    3      50           NaN         NaN\n3    A    5     900         150.0         6.0\n4    B    9      60          50.0         1.2\n"
+ },
+ "acak-satu-kolom": {
+  "text": "dikuras -> skor turun 0.561\nberisiko -> skor turun 0.272\namount -> skor turun 0.152\njam -> skor turun 0.215\n"
+ },
+ "boosting-tangan": {
+  "text": "Putaran 1 | kesalahan terbesar 19.3\nPutaran 2 | kesalahan terbesar 10.7\nPutaran 3 | kesalahan terbesar 8.3\nPutaran 4 | kesalahan terbesar 5.2\n"
+ },
+ "boosting-histogram": {
+  "text": "Daun maksimal 4 -> PR-AUC 0.778\nDaun maksimal 15 -> PR-AUC 0.739\nDaun maksimal 60 -> PR-AUC 0.738\n"
+ },
+ "cari-acak": {
+  "text": "Nomor 1 | lr 0.036 -> 0.4922\nNomor 4 | lr 0.058 -> 0.4974\nTerbaik: (0.4974, 0.058)\n"
+ },
+ "shap-linear": {
+  "text": "jumlah mendorong 2.4\npenerima_baru mendorong 1.2\numur_akun mendorong 1.5\nSkor akhir: 3.1\n"
+ },
+ "kmeans-tangan": {
+  "text": "Putaran 1 [0 1 0 1 1 1] [[1.0, 1.5], [6.8, 6.5]]\nPutaran 2 [0 0 0 1 1 1] [[1.3, 1.3], [8.3, 8.3]]\nPutaran 3 [0 0 0 1 1 1] [[1.3, 1.3], [8.3, 8.3]]\n"
+ },
+ "label-terlambat": {
+  "text": "Fraud sebenarnya : 7\nSudah dilaporkan : 4\nJeda lapor (hari): [1, 6, 30, 2, 30, 2, 42]\n"
+ },
+ "bobot-kelas": {
+  "text": "Bobot: None\n  recall    0.17\n  precision 0.75\nBobot: balanced\n  recall    1.0\n  precision 0.04\n"
+ },
+ "duplikat-bocor": {
+  "text": "Bagi dulu            : 0.07\nGandakan, baru dibagi: 0.96\n"
+ },
+ "cek-kalibrasi": {
+  "text": "Skor 0.1 -> kenyataannya 0.02\nSkor 0.3 -> kenyataannya 0.12\nSkor 0.8 -> kenyataannya 0.4\n"
+ },
+ "zscore-dan-iqr": {
+  "text": "z-score 500: 2.65\nLolos batas 3? True\nBatas atas IQR: 30.5\nYang aneh: [500]\n"
+ },
+ "frekuensi-penerima": {
+  "text": "isFraud\n0    0.87\n1    2.14\nName: kiriman_sebelumnya, dtype: float64\n"
+ },
+ "isolation-forest": {
+  "text": "Fraud di 50 teratas : 28\nJika dipilih acak   : 2.3\n"
+ },
+ "aturan-sederhana": {
+  "text": "T1 -> ['transfer besar ke penerima baru']\nT2 -> lolos\nT3 -> ['transfer besar ke penerima baru', 'nilai besar tengah malam']\n"
+ },
+ "lag-antar-transaksi": {
+  "columns": [
+   "tx_id",
+   "sender",
+   "tx_time",
+   "sebelumnya"
+  ],
+  "numbers": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "rows": [
+   [
+    "T07",
+    "A5",
+    "2018-03-02 13:00:00",
+    null
+   ],
+   [
+    "T08",
+    "A5",
+    "2018-03-02 13:20:00",
+    "2018-03-02 13:00:00"
+   ],
+   [
+    "T09",
+    "A5",
+    "2018-03-02 13:45:00",
+    "2018-03-02 13:20:00"
+   ]
+  ]
+ },
+ "ukur-aturan": {
+  "columns": [
+   "alarm",
+   "benar_fraud",
+   "persen_benar"
+  ],
+  "numbers": [
+   true,
+   true,
+   true
+  ],
+  "rows": [
+   [
+    "4",
+    "3",
+    "75.0"
+   ]
+  ]
+ },
+ "biaya-setiap-batas": {
+  "text": "Batas 0.8 -> biaya 2,000,000\nBatas 0.5 -> biaya 1,050,000\nBatas 0.3 -> biaya 50,000\nBatas 0.1 -> biaya 200,000\n"
+ },
+ "woe-penghasilan": {
+  "text": "di bawah 3 juta\n  gagal bayar 16.7 %\n  WoE -0.69\n3 sampai 8 juta\n  gagal bayar 8.3 %\n  WoE 0.11\ndi atas 8 juta\n  gagal bayar 4.8 %\n  WoE 0.69\n"
+ },
+ "simulasi-power": {
+  "text": "1000 per kelompok -> ketemu 17 %\n4000 per kelompok -> ketemu 51 %\n8000 per kelompok -> ketemu 81 %\n"
+ },
+ "funnel-pertama": {
+  "columns": [
+   "event",
+   "pengguna"
+  ],
+  "numbers": [
+   false,
+   true
+  ],
+  "rows": [
+   [
+    "open",
+    "6"
+   ],
+   [
+    "cart",
+    "4"
+   ],
+   [
+    "pay",
+    "3"
+   ]
+  ]
+ },
+ "hitung-sampel": {
+  "text": "5% ke 6.0 % -> 8143 per kelompok\n5% ke 5.5 % -> 31217 per kelompok\n5% ke 5.25 % -> 122107 per kelompok\n"
+ },
+ "periksa-srm": {
+  "text": "(5030, 4970) p-value 0.54851 -> wajar\n(5200, 4800) p-value 6e-05 -> curiga\n"
+ },
+ "simulasi-aa": {
+  "text": "Terlihat berbeda: 50 dari 1000 tes\n"
+ },
+ "dua-puluh-metrik": {
+  "text": "Signifikan tanpa koreksi : 2\nSignifikan dengan koreksi: 0\nPeluang minimal satu salah: 0.64\n"
+ },
+ "naive-musiman": {
+  "text": "Ramalan musiman: [22, 23, 24, 26, 33, 47, 52]\nRamalan naive  : [52, 52, 52, 52, 52, 52, 52]\n"
+ },
+ "tanggal-lengkap": {
+  "text": "Sebelum: [2, 1]\nSesudah: [2, 0, 0, 1]\n"
+ },
+ "fitur-lag": {
+  "text": "   pesanan  lag_7  rata_2_hari\n6       50    NaN          NaN\n7       22   20.0          NaN\n8       23   22.0         21.0\n"
+ },
+ "matriks-perkiraan": {
+  "text": "Baris pertama: 11.0\nSemua sekaligus: [11. 30.]\nArah [1, 0] menjadi [3 0]\nArah [1, 1] menjadi [3 1]\n"
+ },
+ "pca-dua-kolom": {
+  "text": "Informasi per komponen: [0.62 0.33 0.05]\nKumulatif             : [0.62 0.95 1.  ]\n"
+ },
+ "knn-tangan": {
+  "text": "[(1.4, 'langganan'), (3.6, 'langganan'), (6.0, 'langganan')]\n"
+ },
+ "jaringan-xor": {
+  "text": "[0. 1. 1. 0.]\n"
+ },
+ "tfidf-ulasan": {
+  "text": "Ulasan pertama:\n  datang 0.58\n  paket 0.58\n  terlambat 0.58\n"
+ },
+ "klasifikasi-ulasan": {
+  "text": "[1 0]\nPaling negatif: [(-0.41, 'rusak'), (-0.37, 'kecewa')]\nPaling positif: [(0.37, 'bagus'), (0.39, 'cepat')]\n"
+ },
+ "graph-pertama": {
+  "text": "X | menerima dari 3 | mengirim ke 1\nAni | menerima dari 0 | mengirim ke 1\nEka | menerima dari 1 | mengirim ke 0\nSatu kelompok: ['Ani', 'Budi', 'Citra', 'X', 'Y']\nSatu kelompok: ['Dedi', 'Eka']\n"
+ },
+ "graph-transaksi": {
+  "text": "C2994 | 8 pengirim\n  fraud 8 dari 8 kiriman\nC2869 | 8 pengirim\n  fraud 0 dari 8 kiriman\nC2992 | 8 pengirim\n  fraud 8 dari 8 kiriman\n"
+ },
+ "logging-pertama": {
+  "text": "WARNING | 1 baris negatif dibuang\nINFO | 2 baris siap dipakai\n[100, 250]\n"
+ },
+ "sidik-jari-data": {
+  "text": "07a045ce2dfc\n07a045ce2dfc\n95f125dde6bd\n"
+ },
+ "psi-pertama": {
+  "text": "minggu ini -> PSI 0.002\nhari raya  -> PSI 0.376\n"
+ },
+ "rag-sederhana": {
+  "text": "Kecocokan: {'A1': 6, 'A2': 1, 'A3': 0}\n\nJawab hanya dari aturan berikut. Sebutkan nomornya.\n[A1] Transfer besar ke penerima baru harus ditahan\nPertanyaan: apakah transfer ke penerima baru harus ditahan\n"
+ },
+ "class-kopi": {
+  "text": "Latte 27000.0\nAmericano 19800.0\n"
+ },
+ "hitung-kata": {
+  "text": "{'kopi': 3, 'susu': 1, 'hitam': 1}\nPaling sering: kopi\n"
+ },
+ "property-suhu": {
+  "text": "91.4\n"
+ },
+ "pewarisan-kendaraan": {
+  "text": "Vespa -> brum\nPolygon -> kring\n"
+ },
+ "stack-dan-queue": {
+  "text": "Tombol kembali: keranjang\nDilayani dulu: Ani\n"
+ },
+ "rekursi-faktorial": {
+  "text": "faktorial(4)\n  faktorial(3)\n    faktorial(2)\n      faktorial(1)\nHasil: 24\n"
+ },
+ "bfs-jarak": {
+  "text": "{'Ani': 0, 'Budi': 1, 'Citra': 1, 'Dedi': 2, 'Eka': 3}\n"
+ }
+}

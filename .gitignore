@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-local/
+.vercel/
+.env*.local
+# Jadwal pribadi dan hasil uji tidak ikut disimpan di Git
+tools/private/
+tests/screenshots/
+
+.vercel
+.env*
+# Hanya berisi alamat localhost untuk pengujian
+!.env.localtest

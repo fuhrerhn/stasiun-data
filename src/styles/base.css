@@ -1,0 +1,111 @@
+/* SISTEM GAYA
+   Ukuran huruf : 14 16 20 28 36
+   Sudut        : 8 12 16
+   Jarak        : kelipatan 4
+   Warna jalur (py, sql, ml, proyek, umum) hanya menandai kategori.
+   Hijau dan merah hanya untuk benar dan salah. */
+
+/* Overpass duduk terlalu tinggi, jadi tinggi hurufnya dikoreksi supaya sejajar dengan ikon. */
+@font-face {
+  font-family: Overpass;
+  src: url('@fontsource-variable/overpass/files/overpass-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+  ascent-override: 97.8%;
+  descent-override: 28.8%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'Overpass Mono';
+  src: url('@fontsource-variable/overpass-mono/files/overpass-mono-latin-wght-normal.woff2') format('woff2');
+  font-weight: 300 700;
+  font-display: swap;
+  ascent-override: 97.8%;
+  descent-override: 28.8%;
+  line-gap-override: 0%;
+}
+
+/* Satu-satunya tempat untuk warna, ukuran, dan jarak. Halaman lain hanya memakai nama di sini.
+   Paduan A: tenang. Paduan B: lebih berwarna.
+   --c  warna jalur untuk teks dan garis    --soft  lambang dan bidang kecil, --stage  bidang luas
+   --fill tombol utama dan rel              --on    teks di atas --fill */
+:root {
+  color-scheme: light;
+  --bg: #faf9f5; --card: #fff; --up: #f0efe8; --ink: #22302b; --sec: #55615b; --mut: #55615b;
+  --line: #dddcd2; --rail: #7d8781; --ok: #1e6b45; --no: #b03a2e; --ok-soft: #e4f1e9; --no-soft: #f9e8e5;
+  --py: #8a5a00; --py-soft: #fbf0d6; --py-stage: #fbf0d6; --py-fill: #8a5a00; --py-on: #fff; --py-edge: #5f3e00;
+  --sql: #1f5fa8; --sql-soft: #e4eef9; --sql-fill: #1f5fa8; --sql-on: #fff; --sql-edge: #144274;
+  --proyek: #9a2f67; --proyek-soft: #f8e6ef; --ml: #0b6b77; --ml-soft: #dff0f1; --umum: #45605a; --umum-soft: #e6ebe7;
+  --mono: 'Overpass Mono', ui-monospace, Consolas, monospace; --ed-select: #bcd3f0; --fill: var(--py-fill); --on: var(--py-on);
+  --page-height: 100vh; /* dihitung ulang di core/display.js */
+  --ed-bg: #fff; --ed-out: #f6f5ef; --ed-ink: #22302b; --ed-sec: #55615b; --ed-num: #6b756f; --ed-edge: #dddcd2; --ed-line: rgba(34, 48, 43, .05); --ed-tab: #f0efe8; --ed-btn: #f0efe8; --ed-btn-hover: #e4e3da; --ed-main: #22302b; --ed-main-ink: #fff; --ed-good: #1e6b45; --ed-bad: #b03a2e;
+  --code-keyword: #1f5fa8; --code-function: #8a5a00; --code-string: #1e6b45; --code-comment: #5f6a64;
+  --r-s: 8px; --r-m: 12px; --r-l: 16px; --bar-top: 64px; --bar-bottom: 80px; --ease: cubic-bezier(.22, 1, .36, 1); --quick: 140ms;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #171c1a; --card: #1f2623; --up: #29312e; --ink: #e8ece8; --sec: #a9b4ae; --mut: #a9b4ae;
+  --line: #36403c; --rail: #7f8a84; --ok: #7ccb9f; --no: #f0958a; --ok-soft: #20382c; --no-soft: #402723;
+  --py: #ebb95a; --py-soft: #3a3018; --py-stage: #25291f; --py-fill: #ebb95a; --py-on: #2a1d00; --py-edge: #a87b22;
+  --sql: #8bb8ec; --sql-soft: #1d2f44; --sql-fill: #8bb8ec; --sql-on: #0c1f35; --sql-edge: #527fb3;
+  --proyek: #e79abf; --proyek-soft: #402332; --ml: #6cc5cf; --ml-soft: #17353a; --umum: #a9c4bb; --umum-soft: #2b3834; --ed-select: #3a4f6b;
+  --ed-bg: #1f2623; --ed-out: #1a201e; --ed-ink: #e8ece8; --ed-sec: #a9b4ae; --ed-num: #8b9690; --ed-edge: #36403c; --ed-line: rgba(255, 255, 255, .04); --ed-tab: #29312e; --ed-btn: #29312e; --ed-btn-hover: #36403c; --ed-main: #e8ece8; --ed-main-ink: #171c1a; --ed-good: #7ccb9f; --ed-bad: #f0958a;
+  --code-keyword: #8bb8ec; --code-function: #ebb95a; --code-string: #7ccb9f; --code-comment: #9aa59f;
+}
+:root[data-warna='b'] {
+  --bg: #fdf9ee; --up: #f5eedb; --line: #e6dcc2; --py: #7d5000; --py-soft: #fde7b0; --py-stage: #fdedc4; --py-fill: #f2b632; --py-on: #2b1d00; --py-edge: #b98310; --sql-soft: #cfe2f8; --proyek-soft: #f6d3e4; --ed-out: #fbf4e2; --ed-edge: #e6dcc2;
+}
+:root[data-warna='b'][data-theme='dark'] {
+  --bg: #1a1a15; --card: #24241d; --up: #302f25; --line: #45432f; --py: #ffcb57; --py-soft: #544113; --py-stage: #353020; --py-fill: #ffc33d; --py-on: #2b1d00; --py-edge: #b98310; --sql-soft: #1c3f66; --proyek-soft: #5a2743; --ed-bg: #24241d; --ed-out: #1e1e18; --ed-edge: #45432f;
+}
+[data-lane='py'] { --c: var(--py); --soft: var(--py-soft); --stage: var(--py-stage); --fill: var(--py-fill); --on: var(--py-on); --edge: var(--py-edge); }
+[data-lane='sql'] { --c: var(--sql); --soft: var(--sql-soft); --stage: var(--sql-soft); --fill: var(--sql-fill); --on: var(--sql-on); --edge: var(--sql-edge); }
+[data-lane='ml'] { --c: var(--ml); --soft: var(--ml-soft); --stage: var(--ml-soft); --fill: var(--ml); --on: var(--bg); --edge: color-mix(in srgb, var(--ml) 72%, #000); }
+[data-lane='proyek'] { --c: var(--proyek); --soft: var(--proyek-soft); --stage: var(--proyek-soft); --fill: var(--proyek); --on: var(--bg); --edge: color-mix(in srgb, var(--proyek) 72%, #000); }
+[data-lane='umum'] { --c: var(--umum); --soft: var(--umum-soft); --stage: var(--umum-soft); --fill: var(--umum); --on: var(--bg); --edge: color-mix(in srgb, var(--umum) 72%, #000); }
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; min-width: 0; }
+html { background: var(--bg); -webkit-text-size-adjust: 100%; }
+body { background: var(--bg); color: var(--ink); font: 16px/24px Overpass, system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+b, strong, h1, h2, h3 { font-weight: 600; }
+h1 { font-size: 36px; line-height: 40px; letter-spacing: -.01em; text-wrap: balance; }
+h1.is-small { font-size: 28px; line-height: 36px; letter-spacing: 0; }
+h1:focus { outline: none; }
+h2 { font-size: 20px; line-height: 28px; }
+h3 { font-size: 16px; line-height: 24px; }
+a { color: inherit; text-decoration: none; }
+button, input, textarea, select { font: inherit; color: inherit; letter-spacing: inherit; }
+button { background: none; border: 0; padding: 0; text-align: inherit; cursor: pointer; }
+button:disabled { cursor: default; }
+ul, ol { padding: 0; list-style: none; }
+table { border-collapse: collapse; }
+svg.icon { width: 20px; height: 20px; flex: none; display: block; stroke-width: 1.75; }
+.button svg.icon, h3 svg.icon, .station svg.icon, .is-bold svg.icon { stroke-width: 2.5; }
+code, .mono { font-family: var(--mono); font-variant-ligatures: none; }
+code { background: var(--up); padding: 2px 4px; border-radius: 4px; overflow-wrap: anywhere; }
+
+.code-keyword { color: var(--code-keyword); }
+.code-function { color: var(--code-function); }
+.code-string { color: var(--code-string); }
+.code-comment { color: var(--code-comment); }
+
+:focus-visible { outline: 3px solid var(--sql); outline-offset: 2px; border-radius: 8px; }
+::selection { background: color-mix(in srgb, var(--sql) 30%, transparent); }
+
+.secondary { color: var(--sec); }
+.muted { color: var(--mut); font-size: 14px; line-height: 20px; }
+.right { text-align: right; }
+.inline { display: flex; align-items: center; gap: 8px; }
+.grow { flex: 1; }
+.nowrap { white-space: nowrap; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.boot { display: grid; place-items: center; height: 100vh; color: var(--mut); }
+[hidden] { display: none !important; }
+
+@media (max-width: 600px) {
+  h1 { font-size: 28px; line-height: 36px; }
+  h1.is-small { font-size: 20px; line-height: 28px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

@@ -1,0 +1,3802 @@
+{
+ "tracks": [
+  {
+   "id": "full-plan",
+   "name": "Rencana Lengkap",
+   "about": "Semua materi berurutan dari Python sampai proyek akhir",
+   "color": "sql",
+   "advice": "Urutannya sama dengan spreadsheet. Disarankan.",
+   "stages": [
+    {
+     "name": "Data Analyst",
+     "about": "Python, SQL, proyek Olist, lalu dashboard",
+     "sessions": [
+      "m1-s1",
+      "m1-s2",
+      "m1-s3",
+      "m2-s1",
+      "m2-s2",
+      "m2-s3",
+      "m2-s4",
+      "m2-s5",
+      "m3-s1",
+      "m3-s2",
+      "m3-s3",
+      "m3-s4",
+      "m4-s1",
+      "m4-s2",
+      "m4-s3",
+      "m4-s4",
+      "m5-s1",
+      "m5-s3"
+     ]
+    },
+    {
+     "name": "Statistik Inti",
+     "about": "Peluang, uji hipotesis, dan regresi",
+     "sessions": [
+      "m6-s1",
+      "m6-s3",
+      "m7-s1",
+      "m7-s3",
+      "m7-s6",
+      "m8-s1",
+      "m8-s2",
+      "m8-s3",
+      "m8-s4",
+      "m8-s5",
+      "m8-s6",
+      "m8-s7"
+     ]
+    },
+    {
+     "name": "Machine Learning Klasik",
+     "about": "Model, evaluasi, dan rekayasa fitur",
+     "sessions": [
+      "m9-s1",
+      "m9-s2",
+      "m9-s3",
+      "m9-s4",
+      "m9-s5",
+      "m9-s6",
+      "m9-s7",
+      "m10-s1",
+      "m10-s2",
+      "m10-s3",
+      "m10-s4",
+      "m10-s5",
+      "m10-s6",
+      "m10-s7",
+      "m11-s1",
+      "m11-s2",
+      "m11-s3",
+      "m11-s4",
+      "m11-s5",
+      "m11-s6",
+      "m11-s7",
+      "m12-s1",
+      "m12-s2",
+      "m12-s3",
+      "m12-s4",
+      "m12-s5",
+      "m12-s6",
+      "m12-s7",
+      "m13-s1",
+      "m13-s2",
+      "m13-s3",
+      "m13-s4",
+      "m13-s5",
+      "m13-s6",
+      "m13-s7",
+      "m14-s1",
+      "m14-s2",
+      "m14-s3",
+      "m14-s4",
+      "m14-s5",
+      "m14-s6",
+      "m14-s7",
+      "m15-s1",
+      "m15-s2",
+      "m15-s3",
+      "m15-s4",
+      "m15-s5",
+      "m15-s6",
+      "m15-s7",
+      "m16-s1",
+      "m16-s2",
+      "m16-s3",
+      "m16-s4",
+      "m16-s5",
+      "m16-s6",
+      "m16-s7"
+     ]
+    },
+    {
+     "name": "Risk and Fraud",
+     "about": "Deteksi fraud, aturan transaksi, dan credit scoring",
+     "sessions": [
+      "m17-s1",
+      "m17-s2",
+      "m17-s3",
+      "m17-s4",
+      "m17-s5",
+      "m17-s6",
+      "m17-s7",
+      "m18-s1",
+      "m18-s2",
+      "m18-s3",
+      "m18-s4",
+      "m18-s5",
+      "m18-s6",
+      "m18-s7",
+      "m19-s1",
+      "m19-s2",
+      "m19-s3",
+      "m19-s4",
+      "m19-s5",
+      "m19-s6",
+      "m19-s7",
+      "m20-s1",
+      "m20-s2",
+      "m20-s3",
+      "m20-s4",
+      "m20-s5",
+      "m20-s6",
+      "m20-s7",
+      "m21-s1",
+      "m21-s2",
+      "m21-s3",
+      "m21-s4",
+      "m21-s5",
+      "m21-s6",
+      "m21-s7",
+      "m22-s1",
+      "m22-s2",
+      "m22-s3",
+      "m22-s4",
+      "m22-s5",
+      "m22-s6",
+      "m22-s7",
+      "m23-s1",
+      "m23-s2",
+      "m23-s3",
+      "m23-s4",
+      "m23-s5",
+      "m23-s6",
+      "m23-s7"
+     ]
+    },
+    {
+     "name": "A/B Testing",
+     "about": "Desain eksperimen dan analisis hasil",
+     "sessions": [
+      "m24-s1",
+      "m24-s2",
+      "m24-s3",
+      "m24-s4",
+      "m24-s5",
+      "m24-s6",
+      "m24-s7",
+      "m25-s1",
+      "m25-s2",
+      "m25-s3",
+      "m25-s4",
+      "m25-s5",
+      "m25-s6",
+      "m25-s7"
+     ]
+    },
+    {
+     "name": "Forecasting",
+     "about": "Metode naive, baseline, dan validasi waktu",
+     "sessions": [
+      "m26-s1",
+      "m26-s2",
+      "m26-s3",
+      "m26-s4",
+      "m26-s5",
+      "m26-s6",
+      "m26-s7"
+     ]
+    },
+    {
+     "name": "Portofolio dan Evaluasi",
+     "about": "Uji ulang proyek dan rencana lanjutan",
+     "sessions": [
+      "m27-s1",
+      "m27-s2",
+      "m27-s3",
+      "m27-s4",
+      "m27-s5",
+      "m27-s6",
+      "m27-s7",
+      "m28-s1",
+      "m28-s2",
+      "m28-s3",
+      "m28-s4",
+      "m28-s5",
+      "m28-s6",
+      "m28-s7"
+     ]
+    },
+    {
+     "name": "Data Science Lanjutan",
+     "about": "Aljabar linear, deep learning, NLP, dan graph",
+     "sessions": [
+      "m29-s1",
+      "m29-s2",
+      "m29-s3",
+      "m29-s4",
+      "m29-s5",
+      "m29-s6",
+      "m29-s7",
+      "f1",
+      "m30-s1",
+      "m30-s2",
+      "m30-s3",
+      "m30-s4",
+      "m30-s5",
+      "m30-s6",
+      "m30-s7",
+      "f2",
+      "m31-s1",
+      "m31-s2",
+      "m31-s3",
+      "m31-s4",
+      "m31-s5",
+      "m31-s6",
+      "m31-s7",
+      "f3",
+      "m32-s1",
+      "m32-s2",
+      "m32-s3",
+      "m32-s4",
+      "m32-s5",
+      "m32-s6",
+      "m32-s7",
+      "f4"
+     ]
+    },
+    {
+     "name": "Rekayasa Machine Learning",
+     "about": "API, Docker, CI/CD, dan pemantauan",
+     "sessions": [
+      "m33-s1",
+      "m33-s2",
+      "m33-s3",
+      "m33-s4",
+      "m33-s5",
+      "m33-s6",
+      "m33-s7",
+      "f5",
+      "m34-s1",
+      "m34-s2",
+      "m34-s3",
+      "m34-s4",
+      "m34-s5",
+      "m34-s6",
+      "m34-s7",
+      "f6",
+      "m35-s1",
+      "m35-s2",
+      "m35-s3",
+      "m35-s4",
+      "m35-s5",
+      "m35-s6",
+      "m35-s7",
+      "f7",
+      "m36-s1",
+      "m36-s2",
+      "m36-s3",
+      "m36-s4",
+      "m36-s5",
+      "m36-s6",
+      "m36-s7",
+      "f8",
+      "m37-s1",
+      "m37-s2",
+      "m37-s3",
+      "m37-s4",
+      "m37-s5",
+      "m37-s6",
+      "m37-s7",
+      "f9",
+      "m38-s1",
+      "m38-s2",
+      "m38-s3",
+      "m38-s4",
+      "m38-s5",
+      "m38-s6",
+      "m38-s7",
+      "f10"
+     ]
+    },
+    {
+     "name": "Penerapan AI",
+     "about": "LLM, RAG, dan pengujiannya",
+     "sessions": [
+      "m39-s1",
+      "m39-s2",
+      "m39-s3",
+      "m39-s4",
+      "m39-s5",
+      "m39-s6",
+      "m39-s7",
+      "f11"
+     ]
+    },
+    {
+     "name": "Proyek Akhir",
+     "about": "Menggabungkan semua bagian menjadi satu sistem",
+     "sessions": [
+      "m40-s1",
+      "m40-s2",
+      "m40-s3",
+      "m40-s4",
+      "m40-s5",
+      "m40-s6",
+      "m40-s7",
+      "f12"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data-analyst",
+   "name": "Data Analyst",
+   "about": "Python, SQL, proyek Olist, lalu dashboard",
+   "color": "py",
+   "advice": "Bagian pertama dari Rencana Lengkap.",
+   "stages": [
+    {
+     "name": "Data Analyst",
+     "about": "Python, SQL, proyek Olist, lalu dashboard",
+     "sessions": [
+      "m1-s1",
+      "m1-s2",
+      "m1-s3",
+      "m2-s1",
+      "m2-s2",
+      "m2-s3",
+      "m2-s4",
+      "m2-s5",
+      "m3-s1",
+      "m3-s2",
+      "m3-s3",
+      "m3-s4",
+      "m4-s1",
+      "m4-s2",
+      "m4-s3",
+      "m4-s4",
+      "m5-s1",
+      "m5-s3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data-scientist",
+   "name": "Data Scientist",
+   "about": "Statistik, machine learning, dan A/B testing",
+   "color": "ml",
+   "advice": "Disarankan setelah jalur Data Analyst.",
+   "stages": [
+    {
+     "name": "Statistik Inti",
+     "about": "Peluang, uji hipotesis, dan regresi",
+     "sessions": [
+      "m6-s1",
+      "m6-s3",
+      "m7-s1",
+      "m7-s3",
+      "m7-s6",
+      "m8-s1",
+      "m8-s2",
+      "m8-s3",
+      "m8-s4",
+      "m8-s5",
+      "m8-s6",
+      "m8-s7"
+     ]
+    },
+    {
+     "name": "Machine Learning Klasik",
+     "about": "Model, evaluasi, dan rekayasa fitur",
+     "sessions": [
+      "m9-s1",
+      "m9-s2",
+      "m9-s3",
+      "m9-s4",
+      "m9-s5",
+      "m9-s6",
+      "m9-s7",
+      "m10-s1",
+      "m10-s2",
+      "m10-s3",
+      "m10-s4",
+      "m10-s5",
+      "m10-s6",
+      "m10-s7",
+      "m11-s1",
+      "m11-s2",
+      "m11-s3",
+      "m11-s4",
+      "m11-s5",
+      "m11-s6",
+      "m11-s7",
+      "m12-s1",
+      "m12-s2",
+      "m12-s3",
+      "m12-s4",
+      "m12-s5",
+      "m12-s6",
+      "m12-s7",
+      "m13-s1",
+      "m13-s2",
+      "m13-s3",
+      "m13-s4",
+      "m13-s5",
+      "m13-s6",
+      "m13-s7",
+      "m14-s1",
+      "m14-s2",
+      "m14-s3",
+      "m14-s4",
+      "m14-s5",
+      "m14-s6",
+      "m14-s7",
+      "m15-s1",
+      "m15-s2",
+      "m15-s3",
+      "m15-s4",
+      "m15-s5",
+      "m15-s6",
+      "m15-s7",
+      "m16-s1",
+      "m16-s2",
+      "m16-s3",
+      "m16-s4",
+      "m16-s5",
+      "m16-s6",
+      "m16-s7"
+     ]
+    },
+    {
+     "name": "A/B Testing",
+     "about": "Desain eksperimen dan analisis hasil",
+     "sessions": [
+      "m24-s1",
+      "m24-s2",
+      "m24-s3",
+      "m24-s4",
+      "m24-s5",
+      "m24-s6",
+      "m24-s7",
+      "m25-s1",
+      "m25-s2",
+      "m25-s3",
+      "m25-s4",
+      "m25-s5",
+      "m25-s6",
+      "m25-s7"
+     ]
+    },
+    {
+     "name": "Forecasting",
+     "about": "Metode naive, baseline, dan validasi waktu",
+     "sessions": [
+      "m26-s1",
+      "m26-s2",
+      "m26-s3",
+      "m26-s4",
+      "m26-s5",
+      "m26-s6",
+      "m26-s7"
+     ]
+    },
+    {
+     "name": "Portofolio dan Evaluasi",
+     "about": "Uji ulang proyek dan rencana lanjutan",
+     "sessions": [
+      "m27-s1",
+      "m27-s2",
+      "m27-s3",
+      "m27-s4",
+      "m27-s5",
+      "m27-s6",
+      "m27-s7",
+      "m28-s1",
+      "m28-s2",
+      "m28-s3",
+      "m28-s4",
+      "m28-s5",
+      "m28-s6",
+      "m28-s7"
+     ]
+    },
+    {
+     "name": "Data Science Lanjutan",
+     "about": "Aljabar linear, deep learning, NLP, dan graph",
+     "sessions": [
+      "m29-s1",
+      "m29-s2",
+      "m29-s3",
+      "m29-s4",
+      "m29-s5",
+      "m29-s6",
+      "m29-s7",
+      "m30-s1",
+      "m30-s2",
+      "m30-s3",
+      "m30-s4",
+      "m30-s5",
+      "m30-s6",
+      "m30-s7",
+      "m31-s1",
+      "m31-s2",
+      "m31-s3",
+      "m31-s4",
+      "m31-s5",
+      "m31-s6",
+      "m31-s7",
+      "m32-s1",
+      "m32-s2",
+      "m32-s3",
+      "m32-s4",
+      "m32-s5",
+      "m32-s6",
+      "m32-s7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "risk-fraud",
+   "name": "Risk and Fraud Analyst",
+   "about": "Deteksi fraud, aturan transaksi, dan credit scoring",
+   "color": "proyek",
+   "advice": "Disarankan setelah tahap Machine Learning Klasik.",
+   "stages": [
+    {
+     "name": "Risk and Fraud",
+     "about": "Deteksi fraud, aturan transaksi, dan credit scoring",
+     "sessions": [
+      "m17-s1",
+      "m17-s2",
+      "m17-s3",
+      "m17-s4",
+      "m17-s5",
+      "m17-s6",
+      "m17-s7",
+      "m18-s1",
+      "m18-s2",
+      "m18-s3",
+      "m18-s4",
+      "m18-s5",
+      "m18-s6",
+      "m18-s7",
+      "m19-s1",
+      "m19-s2",
+      "m19-s3",
+      "m19-s4",
+      "m19-s5",
+      "m19-s6",
+      "m19-s7",
+      "m20-s1",
+      "m20-s2",
+      "m20-s3",
+      "m20-s4",
+      "m20-s5",
+      "m20-s6",
+      "m20-s7",
+      "m21-s1",
+      "m21-s2",
+      "m21-s3",
+      "m21-s4",
+      "m21-s5",
+      "m21-s6",
+      "m21-s7",
+      "m22-s1",
+      "m22-s2",
+      "m22-s3",
+      "m22-s4",
+      "m22-s5",
+      "m22-s6",
+      "m22-s7",
+      "m23-s1",
+      "m23-s2",
+      "m23-s3",
+      "m23-s4",
+      "m23-s5",
+      "m23-s6",
+      "m23-s7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ml-engineer",
+   "name": "Machine Learning Engineer",
+   "about": "API, Docker, MLOps, dan penerapan AI",
+   "color": "umum",
+   "advice": "Opsional, setelah jalur Data Scientist.",
+   "stages": [
+    {
+     "name": "Rekayasa Machine Learning",
+     "about": "API, Docker, CI/CD, dan pemantauan",
+     "sessions": [
+      "m33-s1",
+      "m33-s2",
+      "m33-s3",
+      "m33-s4",
+      "m33-s5",
+      "m33-s6",
+      "m33-s7",
+      "m34-s1",
+      "m34-s2",
+      "m34-s3",
+      "m34-s4",
+      "m34-s5",
+      "m34-s6",
+      "m34-s7",
+      "m35-s1",
+      "m35-s2",
+      "m35-s3",
+      "m35-s4",
+      "m35-s5",
+      "m35-s6",
+      "m35-s7",
+      "m36-s1",
+      "m36-s2",
+      "m36-s3",
+      "m36-s4",
+      "m36-s5",
+      "m36-s6",
+      "m36-s7",
+      "m37-s1",
+      "m37-s2",
+      "m37-s3",
+      "m37-s4",
+      "m37-s5",
+      "m37-s6",
+      "m37-s7",
+      "m38-s1",
+      "m38-s2",
+      "m38-s3",
+      "m38-s4",
+      "m38-s5",
+      "m38-s6",
+      "m38-s7"
+     ]
+    },
+    {
+     "name": "Penerapan AI",
+     "about": "LLM, RAG, dan pengujiannya",
+     "sessions": [
+      "m39-s1",
+      "m39-s2",
+      "m39-s3",
+      "m39-s4",
+      "m39-s5",
+      "m39-s6",
+      "m39-s7"
+     ]
+    },
+    {
+     "name": "Proyek Akhir",
+     "about": "Menggabungkan semua bagian menjadi satu sistem",
+     "sessions": [
+      "m40-s1",
+      "m40-s2",
+      "m40-s3",
+      "m40-s4",
+      "m40-s5",
+      "m40-s6",
+      "m40-s7"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "python-certification",
+   "name": "Sertifikasi Python",
+   "about": "Persiapan ujian freeCodeCamp",
+   "color": "umum",
+   "advice": "Bisa dikerjakan bersama jalur lain.",
+   "stages": [
+    {
+     "name": "Sertifikasi Python",
+     "about": "Persiapan ujian freeCodeCamp",
+     "sessions": [
+      "f1",
+      "f2",
+      "f3",
+      "f4",
+      "f5",
+      "f6",
+      "f7",
+      "f8",
+      "f9",
+      "f10",
+      "f11",
+      "f12"
+     ]
+    }
+   ]
+  }
+ ],
+ "sessions": {
+  "m1-s1": {
+   "title": "Mengolah Data CSV dengan Python",
+   "lane": "py",
+   "minutes": 120
+  },
+  "m1-s2": {
+   "title": "Pembersihan Data dengan pandas",
+   "lane": "py",
+   "minutes": 120
+  },
+  "m1-s3": {
+   "title": "Eksplorasi Dataset Baru",
+   "lane": "py",
+   "minutes": 180
+  },
+  "m2-s1": {
+   "title": "Dasar Query dan Join di SQL",
+   "lane": "sql",
+   "minutes": 180
+  },
+  "m2-s2": {
+   "title": "Join Tanpa Hitung Ganda",
+   "lane": "sql",
+   "minutes": 180
+  },
+  "m2-s3": {
+   "title": "CTE dan Window Function",
+   "lane": "sql",
+   "minutes": 120
+  },
+  "m2-s4": {
+   "title": "Latihan Window Function",
+   "lane": "sql",
+   "minutes": 120
+  },
+  "m2-s5": {
+   "title": "Tes SQL 60 Menit",
+   "lane": "sql",
+   "minutes": 120
+  },
+  "m3-s1": {
+   "title": "Audit Kualitas Data Olist",
+   "lane": "proyek",
+   "minutes": 120
+  },
+  "m3-s2": {
+   "title": "Analisis Bisnis Olist",
+   "lane": "proyek",
+   "minutes": 180
+  },
+  "m3-s3": {
+   "title": "Validasi KPI Olist",
+   "lane": "proyek",
+   "minutes": 180
+  },
+  "m3-s4": {
+   "title": "Keterlambatan dan Skor Ulasan",
+   "lane": "proyek",
+   "minutes": 180
+  },
+  "m4-s1": {
+   "title": "Rancangan Dashboard",
+   "lane": "proyek",
+   "minutes": 120
+  },
+  "m4-s2": {
+   "title": "Dashboard Operasional",
+   "lane": "proyek",
+   "minutes": 120
+  },
+  "m4-s3": {
+   "title": "Dashboard Pelanggan",
+   "lane": "proyek",
+   "minutes": 120
+  },
+  "m4-s4": {
+   "title": "Publikasi Proyek Olist",
+   "lane": "proyek",
+   "minutes": 120
+  },
+  "m5-s1": {
+   "title": "CV, Repositori, dan Lamaran",
+   "lane": "umum",
+   "minutes": 120
+  },
+  "m5-s3": {
+   "title": "Tes Diagnostik dan Evaluasi",
+   "lane": "umum",
+   "minutes": 180
+  },
+  "m6-s1": {
+   "title": "Peluang dan Teorema Bayes",
+   "lane": "ml",
+   "minutes": 120
+  },
+  "m6-s3": {
+   "title": "Base Rate pada Deteksi Fraud",
+   "lane": "ml",
+   "minutes": 120
+  },
+  "m7-s1": {
+   "title": "Statistik: Uji Hipotesis",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari H0, p-value, error tipe I dan II.",
+   "done": "8 soal latihan dikerjakan.",
+   "source": {
+    "name": "OpenIntro Statistics",
+    "part": "Bab 5.3",
+    "url": "https://www.openintro.org/book/os/"
+   },
+   "udemy": "Inferential Stats And Hypothesis Testing"
+  },
+  "m7-s3": {
+   "title": "Statistik: Uji Proporsi, T-Test, Chi-Square",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Jalankan uji proporsi, t-test, chi-square.",
+   "done": "3 uji dengan tafsiran kalimat biasa.",
+   "source": {
+    "name": "SciPy stats",
+    "part": "Ttest_ind, chi2_contingency",
+    "url": "https://docs.scipy.org/doc/scipy/reference/stats.html"
+   },
+   "udemy": "Inferential Stats And Hypothesis Testing"
+  },
+  "m7-s6": {
+   "title": "Proyek: Uji Skor Review Terlambat vs Tepat",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Uji skor review: terlambat vs tepat waktu.",
+   "done": "Laporan 1 halaman berisi effect size dan batasnya.",
+   "source": {
+    "name": "Dataset Olist (Kaggle)",
+    "part": "Orders dan order_reviews",
+    "url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce"
+   }
+  },
+  "m8-s1": {
+   "title": "Statistik: Bootstrap dan Interval Kepercayaan",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pahami CLT dan standard error, lalu buat interval bootstrap untuk on-time rate dan skor review Olist.",
+   "done": "2 KPI punya interval 95% dan tafsirannya ditulis dengan kalimat biasa.",
+   "source": {
+    "name": "OpenIntro Statistics",
+    "part": "Bab 5.1-5.2; lalu SciPy: bootstrap",
+    "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.bootstrap.html"
+   }
+  },
+  "m8-s2": {
+   "title": "Statistik: Regresi Linear",
+   "lane": "ml",
+   "minutes": 90,
+   "goal": "Pelajari regresi linear dan asumsinya.",
+   "done": "6 soal latihan dikerjakan.",
+   "source": {
+    "name": "OpenIntro Statistics",
+    "part": "Bab 8-9.1",
+    "url": "https://www.openintro.org/book/os/"
+   }
+  },
+  "m8-s3": {
+   "title": "Statistik: OLS dan Diagnostik",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Jalankan OLS dan diagnostiknya.",
+   "done": "Plot residual dibaca dan dikomentari.",
+   "source": {
+    "name": "statsmodels",
+    "part": "OLS",
+    "url": "https://www.statsmodels.org/stable/regression.html"
+   }
+  },
+  "m8-s4": {
+   "title": "Bahasa Inggris: Tes Awal dan Rekaman Perkenalan",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Ikut EF SET 50 menit, lalu rekam perkenalan 2 menit.",
+   "done": "Skor EF SET dan 1 rekaman awal tersimpan.",
+   "source": {
+    "name": "EF SET",
+    "part": "Tes 50 menit",
+    "url": "https://www.efset.org/ef-set-50/"
+   }
+  },
+  "m8-s5": {
+   "title": "Statistik: Cari Confounder",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Cari confounder dari beberapa klaim.",
+   "done": "3 klaim, tiap klaim 1 confounder.",
+   "source": {
+    "name": "OpenIntro Statistics",
+    "part": "Bab 1.3-1.4",
+    "url": "https://www.openintro.org/book/os/"
+   }
+  },
+  "m8-s6": {
+   "title": "Proyek: Regresi Skor Review Olist",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Regresikan skor review ke keterlambatan dan harga.",
+   "done": "Laporan 1 halaman, batas kesimpulan tertulis.",
+   "source": {
+    "name": "statsmodels",
+    "part": "OLS",
+    "url": "https://www.statsmodels.org/stable/regression.html"
+   }
+  },
+  "m8-s7": {
+   "title": "Review Minggu 8: Koefisien Regresi, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Apa arti satu koefisien? (2) Sebutkan 1 confounder pada temuan Olist. (3) Kapan butuh eksperimen? Lalu ulangi 3 pertanyaan review minggu 4 dan 7. (B) SQL berbatas waktu: JOIN dan GROUP BY. (C) Rapikan LinkedIn dan tulis 3 cerita untuk interview HR.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m9-s1": {
+   "title": "ML: Framing, Split, Baseline",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari problem framing, split, baseline, leakage.",
+   "done": "Diagram alur ML dari data sampai evaluasi.",
+   "source": {
+    "name": "Google ML Crash Course",
+    "part": "Modul datasets dan generalization",
+    "url": "https://developers.google.com/machine-learning/crash-course/overfitting"
+   }
+  },
+  "m9-s2": {
+   "title": "Bisnis: Biaya Fraud dan Salah Blokir",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Hitung biaya fraud dan biaya salah blokir.",
+   "done": "Tabel biaya dengan asumsi tertulis.",
+   "source": {
+    "name": "Asumsimu sendiri",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m9-s3": {
+   "title": "ML: Baseline vs Model Sederhana",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Bandingkan baseline dummy dengan model sederhana.",
+   "done": "2 dataset, model mengalahkan dummy atau dijelaskan kenapa tidak.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "Bagian data leakage",
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html"
+   }
+  },
+  "m9-s4": {
+   "title": "Bahasa Inggris: Menyimak dan Menjelaskan Baseline",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Simak 1 episode dan catat 8 kosakata, lalu jelaskan gunanya baseline.",
+   "done": "8 kosakata dipakai dalam kalimat; rekaman 2 menit.",
+   "source": {
+    "name": "BBC Learning English",
+    "part": "6 Minute English, 1 episode",
+    "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english"
+   }
+  },
+  "m9-s5": {
+   "title": "ML: Pipeline sklearn dari Nol",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Bangun pipeline sklearn dari file kosong.",
+   "done": "Pipeline.py jalan sekali perintah.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "8.1.1 Pipeline",
+    "url": "https://scikit-learn.org/stable/modules/compose.html"
+   }
+  },
+  "m9-s6": {
+   "title": "Proyek Fraud: Kenali Data PaySim",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Kenali data PaySim dan bagi menurut waktu.",
+   "done": "Kolom saldo dan isFlaggedFraud dibuang; split memakai step.",
+   "source": {
+    "name": "Dataset PaySim (Kaggle)",
+    "part": "Deskripsi kolom",
+    "url": "https://www.kaggle.com/datasets/ealaxi/paysim1"
+   }
+  },
+  "m9-s7": {
+   "title": "Review Minggu 9: Target, Split, Leakage, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Apa target dan unit prediksimu? (2) Kenapa split waktu? (3) Kolom mana bocor? Lalu ulangi 3 pertanyaan review minggu 5 dan 8. (B) SQL berbatas waktu: CASE WHEN dan agregasi bersyarat. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m10-s1": {
+   "title": "ML: Regresi Linear dan Gradient Descent",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari regresi linear, loss, gradient descent.",
+   "done": "Turunan gradien ditulis 1 halaman.",
+   "source": {
+    "name": "Google ML Crash Course",
+    "part": "Seluruh modul",
+    "url": "https://developers.google.com/machine-learning/crash-course/linear-regression"
+   }
+  },
+  "m10-s2": {
+   "title": "Business Analyst: Rumusan Masalah dan Pemangku Kepentingan",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tulis rumusan masalah proyek fraud, petakan pemangku kepentingannya, lalu hitung untung rugi 1 transaksi di Google Sheets.",
+   "done": "1 halaman: masalah, dampak, pihak terkait, dan hitungan dengan asumsi.",
+   "source": {
+    "name": "Atlassian",
+    "part": "Product requirements",
+    "url": "https://www.atlassian.com/agile/product-management/requirements"
+   }
+  },
+  "m10-s3": {
+   "title": "ML: Tulis Gradient Descent",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Tulis gradient descent dengan NumPy.",
+   "done": "Koefisien mendekati hasil sklearn.",
+   "source": {
+    "name": "Google ML Crash Course",
+    "part": "Bagian gradient descent",
+    "url": "https://developers.google.com/machine-learning/crash-course/linear-regression"
+   }
+  },
+  "m10-s4": {
+   "title": "Bahasa Inggris: Kalimat Teknis yang Jelas",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Pelajari cara menulis kalimat teknis, lalu jelaskan bias dan variance.",
+   "done": "Paragraf 100 kata; rekaman 2 menit.",
+   "source": {
+    "name": "Google Technical Writing One",
+    "part": "Words sampai Short sentences",
+    "url": "https://developers.google.com/tech-writing/one"
+   }
+  },
+  "m10-s5": {
+   "title": "ML: Sigmoid dan Log Loss",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari sigmoid dan log loss.",
+   "done": "1 prediksi dihitung manual; efek C ditebak lalu diuji.",
+   "source": {
+    "name": "Google ML Crash Course",
+    "part": "Seluruh modul",
+    "url": "https://developers.google.com/machine-learning/crash-course/logistic-regression"
+   }
+  },
+  "m10-s6": {
+   "title": "Proyek Fraud: Model Logistik v1",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Latih regresi logistik pada PaySim.",
+   "done": "Model v1 dengan fitur type dan amount.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "1.1.11 Logistic regression",
+    "url": "https://scikit-learn.org/stable/modules/linear_model.html"
+   }
+  },
+  "m10-s7": {
+   "title": "Review Minggu 10: Koefisien, Ridge, Lasso, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Apa arti koefisien? (2) Apa beda Ridge dan Lasso? (3) Kenapa bukan regresi linear untuk fraud? Lalu ulangi 3 pertanyaan review minggu 6 dan 9. (B) SQL berbatas waktu: Subquery dan CTE. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m11-s1": {
+   "title": "ML: Precision, Recall, PR-AUC",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari precision, recall, F1, PR-AUC, ROC-AUC.",
+   "done": "Semua metrik dihitung manual dari 1 confusion matrix.",
+   "source": {
+    "name": "Google ML Crash Course",
+    "part": "Seluruh modul",
+    "url": "https://developers.google.com/machine-learning/crash-course/classification"
+   }
+  },
+  "m11-s2": {
+   "title": "Business Analyst: Menggali Kebutuhan Pengguna",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Susun 8 pertanyaan terbuka, lalu wawancarai 1 orang tentang transaksi yang pernah bermasalah.",
+   "done": "8 pertanyaan; 5 kebutuhan tercatat tanpa data pribadi.",
+   "source": {
+    "name": "Nielsen Norman Group",
+    "part": "User Interviews 101",
+    "url": "https://www.nngroup.com/articles/user-interviews/"
+   }
+  },
+  "m11-s3": {
+   "title": "ML: Cross-Validation Berbasis Waktu",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pakai cross-validation dan TimeSeriesSplit.",
+   "done": "Skor dua cara dibandingkan.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "3.1, termasuk TimeSeriesSplit",
+    "url": "https://scikit-learn.org/stable/modules/cross_validation.html"
+   }
+  },
+  "m11-s4": {
+   "title": "Bahasa Inggris: Precision dan Recall untuk Manajer",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Simak 1 episode percakapan kantor, lalu jelaskan precision dan recall untuk manajer.",
+   "done": "5 ungkapan rapat dicatat; rekaman 2 menit tanpa rumus.",
+   "source": {
+    "name": "BBC Learning English",
+    "part": "English at Work, 1 episode",
+    "url": "https://www.bbc.co.uk/learningenglish/english/features/english-at-work"
+   }
+  },
+  "m11-s5": {
+   "title": "ML: Cari Data Leakage",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Cari leakage pada 3 contoh.",
+   "done": "3 sumber bocor dan perbaikannya (leakage.md).",
+   "source": {
+    "name": "scikit-learn",
+    "part": "Bagian data leakage",
+    "url": "https://scikit-learn.org/stable/common_pitfalls.html"
+   }
+  },
+  "m11-s6": {
+   "title": "Proyek Fraud: Evaluasi Ulang Model",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Evaluasi ulang model logistik.",
+   "done": "PR-AUC dengan split waktu dilaporkan.",
+   "source": {
+    "name": "Fraud Detection Handbook",
+    "part": "Bab 4, mulai Introduction",
+    "url": "https://fraud-detection-handbook.github.io/fraud-detection-handbook/Chapter_4_PerformanceMetrics/Introduction.html"
+   }
+  },
+  "m11-s7": {
+   "title": "Review Minggu 11: Metrik, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Kenapa akurasi menipu? (2) Sebutkan 3 jenis leakage. (3) Kapan recall diutamakan? Lalu ulangi 3 pertanyaan review minggu 7 dan 10. (B) SQL berbatas waktu: Top-N per grup dengan ROW_NUMBER dan RANK. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m12-s1": {
+   "title": "ML: Decision Tree dan Bagging",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari decision tree dan bagging.",
+   "done": "1 split Gini dihitung manual.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "1.10, termasuk rumus kriteria",
+    "url": "https://scikit-learn.org/stable/modules/tree.html"
+   }
+  },
+  "m12-s2": {
+   "title": "Business Analyst: User Story dan Acceptance Criteria",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Ubah 5 kebutuhan jadi user story, lalu tulis syarat diterimanya.",
+   "done": "5 user story; tiap satu punya minimal 2 syarat yang bisa diuji.",
+   "source": {
+    "name": "Atlassian",
+    "part": "User stories; lalu Acceptance criteria",
+    "url": "https://www.atlassian.com/agile/project-management/user-stories"
+   }
+  },
+  "m12-s3": {
+   "title": "ML: Eksperimen Parameter Tree",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Uji max_depth dan min_samples_leaf.",
+   "done": "Prediksi ditulis sebelum tiap percobaan.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "Tips on practical use",
+    "url": "https://scikit-learn.org/stable/modules/tree.html"
+   }
+  },
+  "m12-s4": {
+   "title": "Bahasa Inggris: Paragraf dan Tabel Eksperimen",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Pelajari cara menyusun paragraf dan tabel, lalu tulis hasil eksperimenmu.",
+   "done": "Tabel eksperimen dan kesimpulan 80 kata.",
+   "source": {
+    "name": "Google Technical Writing One",
+    "part": "Lists and tables; Paragraphs",
+    "url": "https://developers.google.com/tech-writing/one"
+   }
+  },
+  "m12-s5": {
+   "title": "ML: Bangun Tree dan Forest",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Bangun tree dan forest dari file kosong.",
+   "done": "Rf.py jalan.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "Random forests",
+    "url": "https://scikit-learn.org/stable/modules/ensemble.html"
+   }
+  },
+  "m12-s6": {
+   "title": "Proyek Fraud: Bandingkan 3 Model",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Bandingkan logistik, tree, forest.",
+   "done": "Tabel PR-AUC dan permutation importance.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "5.2",
+    "url": "https://scikit-learn.org/stable/modules/permutation_importance.html"
+   }
+  },
+  "m12-s7": {
+   "title": "Review Minggu 12: Overfitting, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Kenapa forest mengurangi variance? (2) Apa tanda overfitting? (3) Apa bias dari importance bawaan? Lalu ulangi 3 pertanyaan review minggu 8 dan 11. (B) SQL berbatas waktu: LAG, LEAD, dan pertumbuhan bulanan. (C) Studi kasus bisnis lisan 30 menit, lalu lamaran 30 menit.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m13-s1": {
+   "title": "Lebaran: Ulang Soal SQL",
+   "lane": "umum",
+   "minutes": 120,
+   "goal": "Ulangi soal SQL lama.",
+   "done": "10 soal, minimal 8 benar.",
+   "source": {
+    "name": "PostgreSQL Exercises",
+    "part": "Soal yang pernah salah",
+    "url": "https://pgexercises.com/questions/aggregates/"
+   }
+  },
+  "m13-s2": {
+   "title": "Lebaran: Istirahat",
+   "lane": "umum",
+   "minutes": 0,
+   "rest": true
+  },
+  "m13-s3": {
+   "title": "Lebaran: Istirahat",
+   "lane": "umum",
+   "minutes": 0,
+   "rest": true
+  },
+  "m13-s4": {
+   "title": "Lebaran: Istirahat",
+   "lane": "umum",
+   "minutes": 0,
+   "rest": true
+  },
+  "m13-s5": {
+   "title": "Lebaran: Latihan Memilih Uji Statistik",
+   "lane": "umum",
+   "minutes": 120,
+   "goal": "Pilih uji yang tepat untuk 10 kasus, lalu jelaskan alasannya.",
+   "done": "8 dari 10 soal benar.",
+   "source": {
+    "name": "OpenIntro Statistics",
+    "part": "Bab 6-7",
+    "url": "https://www.openintro.org/book/os/"
+   }
+  },
+  "m13-s6": {
+   "title": "Lebaran: Kejar Tunggakan atau Libur",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Kejar yang tertinggal, atau libur.",
+   "done": "Daftar tunggakan diperbarui."
+  },
+  "m13-s7": {
+   "title": "Review Minggu 13: Cara Belajar, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Apa yang paling cepat terlupa? (2) Apa yang sudah otomatis? (3) Apa yang diubah dari cara belajarmu? Lalu ulangi 3 pertanyaan review minggu 9 dan 12. (B) SQL berbatas waktu: Ulang soal yang pernah salah. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m14-s1": {
+   "title": "ML: Encoding, Scaling, Fitur Waktu",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari encoding, scaling, fitur waktu.",
+   "done": "Catatan: kapan tiap teknik dipakai.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "8.3, scaling dan encoding",
+    "url": "https://scikit-learn.org/stable/modules/preprocessing.html"
+   }
+  },
+  "m14-s2": {
+   "title": "Bisnis: Sinyal Perilaku Fraud",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Daftar sinyal perilaku untuk fraud.",
+   "done": "Tabel 10 sinyal.",
+   "source": {
+    "name": "Fraud Detection Handbook",
+    "part": "Bab 3, transformasi fitur",
+    "url": "https://fraud-detection-handbook.github.io/fraud-detection-handbook/Chapter_3_GettingStarted/BaselineFeatureTransformation.html"
+   }
+  },
+  "m14-s3": {
+   "title": "ML: ColumnTransformer dan Pipeline",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Gabungkan ColumnTransformer dan Pipeline.",
+   "done": "Preprocessing hanya fit di data latih.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "8.1.4 ColumnTransformer",
+    "url": "https://scikit-learn.org/stable/modules/compose.html"
+   }
+  },
+  "m14-s4": {
+   "title": "Bahasa Inggris: Kamus Fitur dan Perkenalan Ulang",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tulis kamus fitur, lalu rekam ulang perkenalan 2 menit.",
+   "done": "Kamus fitur lengkap; rekaman dibandingkan dengan rekaman awal.",
+   "source": {
+    "name": "Fitur buatanmu dan rekaman awal",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m14-s5": {
+   "title": "ML: Buat 5 Fitur tanpa Bocor",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Buat 5 fitur tanpa contoh dan cek bocor.",
+   "done": "Features.py; tiap fitur hanya pakai data masa lalu.",
+   "source": {
+    "name": "Fraud Detection Handbook",
+    "part": "Bab 3",
+    "url": "https://fraud-detection-handbook.github.io/fraud-detection-handbook/Chapter_3_GettingStarted/BaselineFeatureTransformation.html"
+   }
+  },
+  "m14-s6": {
+   "title": "Proyek Fraud: Ukur Kontribusi Fitur",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Ukur kontribusi tiap fitur ke PR-AUC.",
+   "done": "Tabel ablation.",
+   "source": {
+    "name": "PaySim",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m14-s7": {
+   "title": "Review Minggu 14: Feature Engineering, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Apa itu point-in-time correctness? (2) Fitur mana paling membantu dan kenapa? (3) Kapan encoding membocorkan target? Lalu ulangi 3 pertanyaan review minggu 10 dan 12. (B) SQL berbatas waktu: Running total dan moving average. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m15-s1": {
+   "title": "ML: Gradient Boosting",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari gradient boosting dan early stopping.",
+   "done": "Catatan beda bagging dan boosting.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "1.11 Gradient boosting",
+    "url": "https://scikit-learn.org/stable/modules/ensemble.html"
+   }
+  },
+  "m15-s2": {
+   "title": "Business Analyst: Analisis KPI di Google Sheets",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Susun KPI tree, lalu hitung KPI Olist dengan SUMIFS, XLOOKUP, dan pivot table.",
+   "done": "Angka di Sheets sama dengan hasil SQL.",
+   "source": {
+    "name": "Google Sheets",
+    "part": "Daftar fungsi; lalu Pivot table",
+    "url": "https://support.google.com/docs/table/25273"
+   }
+  },
+  "m15-s3": {
+   "title": "ML: Percobaan LightGBM",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Coba LightGBM, ubah 1 parameter tiap kali.",
+   "done": "Minimal 5 percobaan tercatat.",
+   "source": {
+    "name": "LightGBM",
+    "part": "Python-package Introduction",
+    "url": "https://lightgbm.readthedocs.io/en/stable/Python-Intro.html"
+   }
+  },
+  "m15-s4": {
+   "title": "Bahasa Inggris: Presentasi Perbandingan Model",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Simak 1 episode, lalu presentasikan perbandingan model.",
+   "done": "Rekaman 5 menit; 3 hal yang perlu diperbaiki dicatat.",
+   "source": {
+    "name": "BBC Learning English",
+    "part": "6 Minute English, 1 episode",
+    "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english"
+   }
+  },
+  "m15-s5": {
+   "title": "ML: Tuning dengan Optuna",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Tuning dengan Optuna, ruang kecil.",
+   "done": "Tiap rentang parameter punya alasan.",
+   "source": {
+    "name": "Optuna",
+    "part": "Tutorial dasar",
+    "url": "https://optuna.readthedocs.io/en/stable/tutorial/index.html"
+   }
+  },
+  "m15-s6": {
+   "title": "Proyek Fraud: Pilih Model Final",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Pilih model final.",
+   "done": "Skor per periode dicek; alasan pilihan tertulis.",
+   "source": {
+    "name": "Hasil minggu 15",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m15-s7": {
+   "title": "Review Minggu 15: Boosting, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Apa beda bagging dan boosting? (2) Kenapa learning rate kecil butuh lebih banyak pohon? (3) Kapan berhenti tuning? Lalu ulangi 3 pertanyaan review minggu 11 dan 14. (B) SQL berbatas waktu: Tanggal dan cohort. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m16-s1": {
+   "title": "ML: Interpretasi dengan SHAP",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari SHAP dan batasnya.",
+   "done": "Catatan beda penjelasan global dan lokal.",
+   "source": {
+    "name": "Interpretable ML (Molnar)",
+    "part": "Bab 18",
+    "url": "https://christophm.github.io/interpretable-ml-book/shap.html"
+   }
+  },
+  "m16-s2": {
+   "title": "Bisnis: UU PDP",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Pelajari kewajiban UU PDP untuk data di model.",
+   "done": "1 halaman.",
+   "source": {
+    "name": "UU 27/2022 (JDIH BPK)",
+    "part": "Bagian asas dan kewajiban pengendali data",
+    "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022"
+   }
+  },
+  "m16-s3": {
+   "title": "ML: Jelaskan 5 Prediksi",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Jelaskan 5 prediksi dengan SHAP.",
+   "done": "5 penjelasan kalimat biasa.",
+   "source": {
+    "name": "SHAP docs",
+    "part": "Contoh model tree",
+    "url": "https://shap.readthedocs.io/en/latest/"
+   }
+  },
+  "m16-s4": {
+   "title": "Bahasa Inggris: Memo untuk Tim Operasional",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Pelajari format memo, tulis memo 1 transaksi, lalu sampaikan intinya secara lisan.",
+   "done": "Memo maksimal 1 halaman; rekaman 1 menit.",
+   "source": {
+    "name": "Purdue OWL",
+    "part": "Memos",
+    "url": "https://owl.purdue.edu/owl/subject_specific_writing/professional_technical_writing/memos/index.html"
+   }
+  },
+  "m16-s5": {
+   "title": "ML: K-Means dan Tes ML",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Coba K-Means, lalu tes ML tanpa AI.",
+   "done": "Skor tes minimal 80%.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "2.3 K-means",
+    "url": "https://scikit-learn.org/stable/modules/clustering.html"
+   }
+  },
+  "m16-s6": {
+   "title": "Proyek Fraud: Rapikan dan Model Card",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Rapikan model, tulis model card, lalu minta 1 orang mencoba atau menilainya.",
+   "done": "Kode jalan dari awal sampai akhir; 1 masukan tercatat.",
+   "source": {
+    "name": "GitHub Docs",
+    "part": "Menulis README",
+    "url": "https://docs.github.com/en/get-started"
+   }
+  },
+  "m16-s7": {
+   "title": "Review Minggu 16: Kelemahan Model, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Kenapa SHAP bukan sebab-akibat? (2) Apakah kamu bisa membangun ulang model dari nol? (3) Apa kelemahan modelmu? Lalu ulangi 3 pertanyaan review minggu 12 dan 15. (B) SQL berbatas waktu: Tes campuran 8 soal. (C) Studi kasus bisnis lisan 30 menit, lalu lamaran 30 menit.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m17-s1": {
+   "title": "Fraud: Siklus Transaksi dan Jenis Fraud",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari siklus transaksi dan jenis fraud.",
+   "done": "Catatan 5 jenis fraud.",
+   "source": {
+    "name": "Fraud Detection Handbook",
+    "part": "Bab 2",
+    "url": "https://fraud-detection-handbook.github.io/fraud-detection-handbook/Chapter_2_Background/CreditCardFraud.html"
+   }
+  },
+  "m17-s2": {
+   "title": "Bisnis: Kontrol COSO Pembayaran",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Petakan kontrol COSO di alur pembayaran.",
+   "done": "Matriks risiko dan kontrol.",
+   "source": {
+    "name": "Materi kuliah MEOTI",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m17-s3": {
+   "title": "Fraud: Petakan Modus ke Sinyal",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Hubungkan 8 modus ke sinyal data.",
+   "done": "Tabel 8 baris.",
+   "source": {
+    "name": "Fraud Detection Handbook",
+    "part": "Bab 2",
+    "url": "https://fraud-detection-handbook.github.io/fraud-detection-handbook/Chapter_2_Background/CreditCardFraud.html"
+   }
+  },
+  "m17-s4": {
+   "title": "Bahasa Inggris: Rangkum Artikel Fraud",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Rangkum 1 artikel fraud, lalu ceritakan ulang tanpa membaca.",
+   "done": "150 kata; rekaman 2 menit.",
+   "source": {
+    "name": "Artikel pilihanmu",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m17-s5": {
+   "title": "Fraud: Baca POJK 12/2024",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Baca POJK 12/2024.",
+   "done": "1 halaman tentang kewajiban deteksi.",
+   "source": {
+    "name": "Situs OJK",
+    "part": "Cari \"POJK 12 Tahun 2024\"",
+    "url": "https://ojk.go.id"
+   }
+  },
+  "m17-s6": {
+   "title": "Proyek Fraud: Tulis Konteks Bisnis",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Tulis konteks bisnis Proyek 2.",
+   "done": "Dokumen berisi peta proses.",
+   "source": {
+    "name": "Hasil Senin sampai Jumat",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m17-s7": {
+   "title": "Review Minggu 17: Fraud vs Kredit, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Apa beda fraud dan risiko kredit? (2) Di titik mana deteksi dipasang? (3) Siapa terdampak salah blokir? Lalu ulangi 3 pertanyaan review minggu 14 dan 16. (B) SQL berbatas waktu: Fact, dimension, dan grain. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m18-s1": {
+   "title": "Fraud: Data Tidak Seimbang",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari class_weight, sampling, SMOTE.",
+   "done": "Catatan risiko tiap cara.",
+   "source": {
+    "name": "Fraud Detection Handbook",
+    "part": "Bab 6",
+    "url": "https://fraud-detection-handbook.github.io/fraud-detection-handbook/Chapter_6_ImbalancedLearning/Introduction.html"
+   }
+  },
+  "m18-s2": {
+   "title": "Bisnis: Pengalaman Transaksi Ditahan",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Gambar pengalaman pelanggan saat transaksi ditahan.",
+   "done": "Journey map."
+  },
+  "m18-s3": {
+   "title": "Fraud: Bandingkan 3 Strategi Sampling",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Bandingkan 3 strategi.",
+   "done": "Resampling hanya di data latih.",
+   "source": {
+    "name": "imbalanced-learn",
+    "part": "Over-sampling dan under-sampling",
+    "url": "https://imbalanced-learn.org/stable/user_guide.html"
+   }
+  },
+  "m18-s4": {
+   "title": "Bahasa Inggris: Jelaskan Trade-Off",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Simak 1 episode, lalu jelaskan trade-off strategi sampling.",
+   "done": "8 kosakata baru; rekaman 3 menit.",
+   "source": {
+    "name": "BBC Learning English",
+    "part": "6 Minute English, 1 episode",
+    "url": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english"
+   }
+  },
+  "m18-s5": {
+   "title": "Fraud: Cari Resampling yang Bocor",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Temukan kesalahan resampling yang bocor.",
+   "done": "Penyebab dan perbaikan tertulis.",
+   "source": {
+    "name": "imbalanced-learn",
+    "part": "Common pitfalls",
+    "url": "https://imbalanced-learn.org/stable/common_pitfalls.html"
+   }
+  },
+  "m18-s6": {
+   "title": "Proyek Fraud: Kalibrasi Model v2",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Terapkan strategi terbaik dan kalibrasi.",
+   "done": "Model v2 dan reliability diagram.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "1.16",
+    "url": "https://scikit-learn.org/stable/modules/calibration.html"
+   }
+  },
+  "m18-s7": {
+   "title": "Review Minggu 18: Resampling, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Kenapa test tidak boleh diresample? (2) Apa efek class_weight pada probabilitas? (3) Kapan resampling tidak diperlukan? Lalu ulangi 3 pertanyaan review minggu 14 dan 17. (B) SQL berbatas waktu: Deduplikasi dan data kotor. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m19-s1": {
+   "title": "Fraud: Deteksi Anomali",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari z-score, IQR, Isolation Forest.",
+   "done": "Catatan kapan tiap cara dipakai.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "2.7, termasuk Isolation Forest",
+    "url": "https://scikit-learn.org/stable/modules/outlier_detection.html"
+   }
+  },
+  "m19-s2": {
+   "title": "Business Analyst: BPMN Alur Investigasi Kasus",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Gambar alur investigasi saat ini (as-is) dan usulan perbaikannya (to-be).",
+   "done": "2 diagram BPMN; perubahan dan alasannya tertulis.",
+   "source": {
+    "name": "Camunda",
+    "part": "BPMN Tutorial",
+    "url": "https://camunda.com/bpmn/"
+   }
+  },
+  "m19-s3": {
+   "title": "Fraud: Anomali Nilai Transaksi",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Cari anomali amount per type.",
+   "done": "Daftar kasus teratas dengan alasan.",
+   "source": {
+    "name": "PaySim",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m19-s4": {
+   "title": "Bahasa Inggris: Menyunting Laporan Kasus",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Pelajari cara menyunting tulisan sendiri, lalu tulis dan perbaiki laporan 1 kasus.",
+   "done": "Maksimal 1 halaman; versi sebelum dan sesudah tersimpan.",
+   "source": {
+    "name": "Google Technical Writing Two",
+    "part": "Self-editing",
+    "url": "https://developers.google.com/tech-writing/two"
+   }
+  },
+  "m19-s5": {
+   "title": "Fraud: Fitur Frekuensi Penerima",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Buat fitur frekuensi per penerima (nameDest).",
+   "done": "Hanya memakai transaksi sebelumnya.",
+   "source": {
+    "name": "Fraud Detection Handbook",
+    "part": "Bab 3, fitur jendela waktu",
+    "url": "https://fraud-detection-handbook.github.io/fraud-detection-handbook/Chapter_3_GettingStarted/BaselineFeatureTransformation.html"
+   }
+  },
+  "m19-s6": {
+   "title": "Proyek Fraud: Isolation Forest vs Model",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Bandingkan Isolation Forest dengan model berlabel.",
+   "done": "Tabel PR-AUC.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "Isolation Forest",
+    "url": "https://scikit-learn.org/stable/modules/outlier_detection.html"
+   }
+  },
+  "m19-s7": {
+   "title": "Review Minggu 19: Anomali, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Kapan anomali bukan fraud? (2) Bagaimana fitur velocity bisa bocor? (3) Apa gunanya tanpa label? Lalu ulangi 3 pertanyaan review minggu 15 dan 18. (B) SQL berbatas waktu: Fitur frekuensi dengan window. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m20-s1": {
+   "title": "Fraud: Aturan Deteksi",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari rule engine dan prioritas aturan.",
+   "done": "Catatan.",
+   "source": {
+    "name": "Fraud Detection Handbook",
+    "part": "Bab 2",
+    "url": "https://fraud-detection-handbook.github.io/fraud-detection-handbook/Chapter_2_Background/CreditCardFraud.html"
+   }
+  },
+  "m20-s2": {
+   "title": "Bisnis: Kapasitas Tim Review",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Hitung kapasitas tim review.",
+   "done": "Jumlah alert per hari dengan asumsi."
+  },
+  "m20-s3": {
+   "title": "Fraud: Tulis 5 Aturan SQL",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Tulis aturan deteksi dalam SQL.",
+   "done": "5 aturan jalan (rules.sql).",
+   "source": {
+    "name": "PaySim",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m20-s4": {
+   "title": "Bahasa Inggris: Usulan Aturan",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Usulkan aturan ke manajer dalam bahasa Inggris.",
+   "done": "Memo 1 halaman.",
+   "source": {
+    "name": "Aturan Rabu",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m20-s5": {
+   "title": "Fraud: Ukur Tiap Aturan",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Ukur tiap aturan.",
+   "done": "Precision, recall, nilai rupiah per aturan.",
+   "source": {
+    "name": "Fraud Detection Handbook",
+    "part": "Bab 4",
+    "url": "https://fraud-detection-handbook.github.io/fraud-detection-handbook/Chapter_4_PerformanceMetrics/Introduction.html"
+   }
+  },
+  "m20-s6": {
+   "title": "Proyek Fraud: Gabungkan Aturan dan Model",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Gabungkan aturan dan model.",
+   "done": "Daftar yang dipakai beserta alasan.",
+   "source": {
+    "name": "Hasil minggu 18-20",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m20-s7": {
+   "title": "Review Minggu 20: Aturan vs ML, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Aturan mana paling berisik? (2) Kapan rules lebih baik dari ML? (3) Bagaimana penipu akan mengakali? Lalu ulangi 3 pertanyaan review minggu 16 dan 19. (B) SQL berbatas waktu: Indeks dan membaca EXPLAIN. (C) Studi kasus bisnis lisan 30 menit, lalu lamaran 30 menit.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m21-s1": {
+   "title": "Fraud: Biaya dan Threshold",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari cost matrix dan expected loss.",
+   "done": "Rumus dan 1 contoh hitung.",
+   "source": {
+    "name": "Fraud Detection Handbook",
+    "part": "Bab 4, metrik berbasis biaya",
+    "url": "https://fraud-detection-handbook.github.io/fraud-detection-handbook/Chapter_4_PerformanceMetrics/Introduction.html"
+   }
+  },
+  "m21-s2": {
+   "title": "Business Analyst: BRD Gesekan vs Keamanan",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tulis BRD singkat: tujuan, ruang lingkup, kebutuhan, aturan bisnis, dan ukuran berhasil.",
+   "done": "2 halaman; tiap kebutuhan punya ukuran berhasil.",
+   "source": {
+    "name": "Atlassian",
+    "part": "Product requirements",
+    "url": "https://www.atlassian.com/agile/product-management/requirements"
+   }
+  },
+  "m21-s3": {
+   "title": "Fraud: Threshold 3 Skenario",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Hitung threshold untuk 3 skenario biaya.",
+   "done": "3 threshold dan kerugiannya.",
+   "source": {
+    "name": "Fraud Detection Handbook",
+    "part": "Bab 4",
+    "url": "https://fraud-detection-handbook.github.io/fraud-detection-handbook/Chapter_4_PerformanceMetrics/Introduction.html"
+   }
+  },
+  "m21-s4": {
+   "title": "Bahasa Inggris: Dua Cerita Interview",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tulis 2 cerita pengalaman dengan format situasi, tugas, tindakan, dan hasil, lalu rekam.",
+   "done": "2 cerita; tiap rekaman maksimal 2 menit.",
+   "source": {
+    "name": "Grow with Google",
+    "part": "Interview tips",
+    "url": "https://grow.google/grow-your-career/articles/interview-tips/"
+   }
+  },
+  "m21-s5": {
+   "title": "Fraud: Latihan Menjawab Sanggahan",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pertahankan pilihanmu saat disanggah.",
+   "done": "5 sanggahan dan jawabannya.",
+   "source": {
+    "name": "Minta teman atau AI jadi penanya",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m21-s6": {
+   "title": "Proyek Fraud: Grafik Dampak Threshold",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Gambar kerugian dicegah vs pelanggan terganggu.",
+   "done": "Grafik dan uji sensitivitas.",
+   "source": {
+    "name": "Model v2",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m21-s7": {
+   "title": "Review Minggu 21: Threshold, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Kenapa 0,5 bukan threshold terbaik? (2) Asumsi mana paling berpengaruh? (3) Siapa yang berhak memutuskan? Lalu ulangi 3 pertanyaan review minggu 17 dan 20. (B) SQL berbatas waktu: Funnel dan retention. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m22-s1": {
+   "title": "Risk: Credit Scoring Dasar",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari PD, scorecard, WoE, keadilan model.",
+   "done": "Catatan; 1 contoh WoE dihitung manual.",
+   "source": {
+    "name": "OptBinning",
+    "part": "Tutorial scorecard, target biner",
+    "url": "https://gnpalencia.org/optbinning/tutorials/tutorial_scorecard_binary_target.html"
+   }
+  },
+  "m22-s2": {
+   "title": "Bisnis: Tata Kelola Model",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Susun checklist tata kelola model.",
+   "done": "Pemilik, jadwal review, dokumen."
+  },
+  "m22-s3": {
+   "title": "Risk: Scorecard Sederhana",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Bangun scorecard sederhana.",
+   "done": "Data kredit publik, sumber dan lisensi dicatat.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "1.1.11",
+    "url": "https://scikit-learn.org/stable/modules/linear_model.html"
+   }
+  },
+  "m22-s4": {
+   "title": "Bahasa Inggris: EF SET Ulang",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Ikut EF SET ulang, lalu tentukan 1 kemampuan yang paling perlu dilatih.",
+   "done": "Skor dibandingkan dengan tes awal.",
+   "source": {
+    "name": "EF SET",
+    "part": "Tes 50 menit",
+    "url": "https://www.efset.org/ef-set-50/"
+   }
+  },
+  "m22-s5": {
+   "title": "Fraud: Dashboard Monitoring",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Buat dashboard monitoring kecil.",
+   "done": "Jumlah alert, precision, nilai.",
+   "source": {
+    "name": "Output model",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m22-s6": {
+   "title": "Proyek Fraud: Finalkan",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Finalkan Proyek 2.",
+   "done": "README berisi keterbatasan; repo jalan.",
+   "source": {
+    "name": "GitHub Docs",
+    "part": "Menulis README",
+    "url": "https://docs.github.com/en/get-started"
+   }
+  },
+  "m22-s7": {
+   "title": "Review Minggu 22: PD, Etika Fitur, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Apa beda PD dan fraud score? (2) Fitur apa tidak etis dipakai? (3) Kapan model harus dilatih ulang? Lalu ulangi 3 pertanyaan review minggu 18 dan 21. (B) SQL berbatas waktu: Mengelompokkan sesi pengguna. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m23-s1": {
+   "title": "Karier: Susun Cerita Proyek",
+   "lane": "umum",
+   "minutes": 120,
+   "goal": "Susun cerita proyek.",
+   "done": "Outline: masalah, cara, hasil, batas.",
+   "source": {
+    "name": "Proyek 2",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m23-s2": {
+   "title": "Karier: Riset 3 Perusahaan",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Riset 3 perusahaan target.",
+   "done": "1 profil tiap perusahaan.",
+   "source": {
+    "name": "Situs dan lowongan resmi",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m23-s3": {
+   "title": "Karier: Buat Slide Presentasi",
+   "lane": "umum",
+   "minutes": 120,
+   "goal": "Buat slide.",
+   "done": "Cukup untuk 10 menit.",
+   "source": {
+    "name": "Outline Senin",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m23-s4": {
+   "title": "Bahasa Inggris: Simulasi Interview",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Simulasikan interview dalam bahasa Inggris dengan 1 orang.",
+   "done": "Rekaman 15 menit; masukan tercatat.",
+   "source": {
+    "name": "2 cerita interview minggu 21",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m23-s5": {
+   "title": "Karier: Simulasi SQL dan Studi Kasus",
+   "lane": "umum",
+   "minutes": 120,
+   "goal": "Simulasikan tes SQL dan studi kasus.",
+   "done": "30 menit; kesalahan dicatat.",
+   "source": {
+    "name": "HackerRank Skills",
+    "part": "Soal SQL berbatas waktu",
+    "url": "https://www.hackerrank.com/skills-verification"
+   }
+  },
+  "m23-s6": {
+   "title": "Proyek Fraud: Presentasi dan Perbaiki",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Presentasikan ke orang lain.",
+   "done": "Minimal 3 masukan ditindaklanjuti.",
+   "source": {
+    "name": "Slide",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m23-s7": {
+   "title": "Review Minggu 23: Kesiapan Interview, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Apakah kamu bisa menjelaskannya tanpa membaca? (2) Pertanyaan apa yang membuatmu blank? (3) Apa perbaikan berikutnya? Lalu ulangi 3 pertanyaan review minggu 19 dan 22. (B) SQL berbatas waktu: Simulasi tes 5 soal. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m24-s1": {
+   "title": "A/B Test: Power dan Ukuran Sampel",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari power, MDE, ukuran sampel.",
+   "done": "Catatan.",
+   "source": {
+    "name": "OpenIntro Statistics",
+    "part": "Bab 5.3.5 dan 7.4",
+    "url": "https://www.openintro.org/book/os/"
+   }
+  },
+  "m24-s2": {
+   "title": "Bisnis: Funnel dan Retention",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Gambar funnel dan retention.",
+   "done": "Diagram."
+  },
+  "m24-s3": {
+   "title": "A/B Test: Hitung Sampel",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Hitung sampel 3 skenario.",
+   "done": "Hasil rumus cocok dengan kalkulator.",
+   "source": {
+    "name": "Evan Miller",
+    "part": "Kalkulator",
+    "url": "https://www.evanmiller.org/ab-testing/sample-size.html"
+   }
+  },
+  "m24-s4": {
+   "title": "Bahasa Inggris: Jelaskan Rancangan dan Jawab Pertanyaan",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Jelaskan rancangan A/B test, lalu jawab 3 pertanyaan tanpa persiapan.",
+   "done": "Rekaman 3 menit dan 3 jawaban spontan.",
+   "source": {
+    "name": "Rancangan eksperimen minggu 24",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m24-s5": {
+   "title": "A/B Test: Metrik dan Guardrail",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Tentukan metrik utama dan guardrail.",
+   "done": "1 halaman, aturan berhenti tertulis.",
+   "source": {
+    "name": "Evan Miller",
+    "part": "Seluruh artikel",
+    "url": "https://www.evanmiller.org/how-not-to-run-an-ab-test.html"
+   }
+  },
+  "m24-s6": {
+   "title": "Proyek A/B: Desain dan PRD",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Tulis desain eksperimen dan PRD fitur.",
+   "done": "Dokumen lengkap.",
+   "source": {
+    "name": "Hasil Senin sampai Jumat",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m24-s7": {
+   "title": "Review Minggu 24: MDE, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Apa itu MDE? (2) Kenapa tidak boleh mengintip? (3) Apa guardrail-mu? Lalu ulangi 3 pertanyaan review minggu 20 dan 23. (B) SQL berbatas waktu: Membandingkan grup A dan B. (C) Studi kasus bisnis lisan 30 menit, lalu lamaran 30 menit.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m25-s1": {
+   "title": "A/B Test: Analisis Hasil dan SRM",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari analisis hasil dan sample ratio mismatch.",
+   "done": "Catatan.",
+   "source": {
+    "name": "OpenIntro Statistics",
+    "part": "Bab 6.2",
+    "url": "https://www.openintro.org/book/os/"
+   }
+  },
+  "m25-s2": {
+   "title": "Business Analyst: Business Case Keputusan Rilis",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Bandingkan biaya, manfaat, dan risiko dari 2 pilihan, lalu putuskan.",
+   "done": "Memo 1 halaman; asumsi dan angkanya bisa ditelusuri.",
+   "source": {
+    "name": "Hasil A/B test minggu 25",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m25-s3": {
+   "title": "A/B Test: Analisis Data Simulasi",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Simulasikan data dan analisis.",
+   "done": "Selisih dengan interval 95% (ab.ipynb).",
+   "source": {
+    "name": "SciPy stats",
+    "part": "Chi2_contingency",
+    "url": "https://docs.scipy.org/doc/scipy/reference/stats.html"
+   }
+  },
+  "m25-s4": {
+   "title": "Bahasa Inggris: Presentasi Hasil",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Presentasikan hasil dalam bahasa Inggris.",
+   "done": "Rekaman 3 menit."
+  },
+  "m25-s5": {
+   "title": "A/B Test: Multiple Testing",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Cek multiple testing dan segmen.",
+   "done": "Koreksi diterapkan.",
+   "source": {
+    "name": "OpenIntro Statistics",
+    "part": "Bab 7.5",
+    "url": "https://www.openintro.org/book/os/"
+   }
+  },
+  "m25-s6": {
+   "title": "Proyek A/B: Tulis Laporan",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Tulis laporan Proyek 3.",
+   "done": "2 halaman; data simulasi disebut jelas."
+  },
+  "m25-s7": {
+   "title": "Review Minggu 25: Keputusan, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Kapan tidak signifikan tetap dirilis? (2) Apa itu SRM? (3) Keputusanmu apa dan kenapa? Lalu ulangi 3 pertanyaan review minggu 21 dan 24. (B) SQL berbatas waktu: Ulang soal yang pernah salah. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m26-s1": {
+   "title": "Forecasting: Tren dan Metode Naive",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari tren, musiman, metode naive.",
+   "done": "Catatan.",
+   "source": {
+    "name": "Forecasting: P&P",
+    "part": "5.2",
+    "url": "https://otexts.com/fpp3/simple-methods.html"
+   }
+  },
+  "m26-s2": {
+   "title": "Business Analyst: Rencana UAT",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tulis skenario uji penerimaan dari user story minggu 12.",
+   "done": "8 skenario: langkah, hasil yang diharapkan, dan status.",
+   "source": {
+    "name": "User story minggu 12",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m26-s3": {
+   "title": "Forecasting: Baseline Order Olist",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Buat baseline order harian Olist.",
+   "done": "Naive dan seasonal naive.",
+   "source": {
+    "name": "Forecasting: P&P",
+    "part": "5.2",
+    "url": "https://otexts.com/fpp3/simple-methods.html"
+   }
+  },
+  "m26-s4": {
+   "title": "Bahasa Inggris: MAE vs MAPE",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Jelaskan MAE vs MAPE dalam bahasa Inggris.",
+   "done": "Rekaman 3 menit.",
+   "source": {
+    "name": "Forecasting: P&P",
+    "part": "5.8",
+    "url": "https://otexts.com/fpp3/accuracy.html"
+   }
+  },
+  "m26-s5": {
+   "title": "Forecasting: Validasi Berbasis Waktu",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Validasi berbasis waktu dengan fitur lag.",
+   "done": "Validasi_ts.ipynb.",
+   "source": {
+    "name": "Forecasting: P&P",
+    "part": "5.10",
+    "url": "https://otexts.com/fpp3/tscv.html"
+   }
+  },
+  "m26-s6": {
+   "title": "Proyek: Bandingkan Model Forecast",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Bandingkan baseline dengan model lag atau Prophet.",
+   "done": "Laporan MAE tiap model.",
+   "source": {
+    "name": "Prophet",
+    "part": "Quick Start",
+    "url": "https://prophet.readthedocs.io/en/latest/"
+   }
+  },
+  "m26-s7": {
+   "title": "Review Minggu 26: Split Data Waktu, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Kenapa baseline naive penting? (2) Kapan MAPE menyesatkan? (3) Bagaimana split data waktu? Lalu ulangi 3 pertanyaan review minggu 22 dan 25. (B) SQL berbatas waktu: Deret waktu dan tanggal kosong. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m27-s1": {
+   "title": "Portofolio: Template Studi Kasus",
+   "lane": "proyek",
+   "minutes": 120,
+   "goal": "Buat template studi kasus.",
+   "done": "Template 1 halaman."
+  },
+  "m27-s2": {
+   "title": "Karier: Masukan Praktisi",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Minta masukan 1 praktisi.",
+   "done": "3 masukan tercatat."
+  },
+  "m27-s3": {
+   "title": "Portofolio: Uji Ulang Proyek 1",
+   "lane": "proyek",
+   "minutes": 120,
+   "goal": "Jalankan ulang Proyek 1 dari nol.",
+   "done": "Jalan tanpa edit manual."
+  },
+  "m27-s4": {
+   "title": "Bahasa Inggris: Posting Studi Kasus",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Posting studi kasus dalam bahasa Inggris.",
+   "done": "1 posting."
+  },
+  "m27-s5": {
+   "title": "Portofolio: Uji Ulang Proyek 2 dan 3",
+   "lane": "proyek",
+   "minutes": 120,
+   "goal": "Jalankan ulang Proyek 2 dan 3.",
+   "done": "Keduanya jalan."
+  },
+  "m27-s6": {
+   "title": "Portofolio: Finalkan",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Finalkan portofolio.",
+   "done": "README dan video tiap proyek.",
+   "source": {
+    "name": "GitHub Docs",
+    "part": "Menulis README",
+    "url": "https://docs.github.com/en/get-started"
+   }
+  },
+  "m27-s7": {
+   "title": "Review Minggu 27: Klaim dan Bukti, SQL, dan Karier",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Tiga bagian, masing-masing 60 menit. (A) Jawab tanpa catatan: (1) Bisakah orang lain menjalankannya? (2) Apa klaim yang belum terbukti? (3) Mana proyek andalanmu? Lalu ulangi 3 pertanyaan review minggu 23 dan 26. (B) SQL berbatas waktu: Simulasi tes 5 soal. (C) Kirim atau tindak lanjuti lamaran; kalau sudah magang, catat dampak kerjamu.",
+   "done": "Minimal 5 dari 6 jawaban benar; skor SQL, jam belajar, dan kegiatan karier tercatat.",
+   "source": {
+    "name": "Soal SQL sesuai topik di DataLemur; catatan minggu terkait",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m28-s1": {
+   "title": "Evaluasi: Rekap Jam dan Skor",
+   "lane": "umum",
+   "minutes": 120,
+   "goal": "Rekap jam dan skor.",
+   "done": "Tabel 6 bulan.",
+   "source": {
+    "name": "Kolom Status",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m28-s2": {
+   "title": "Evaluasi: Tinjau Arah Karier",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tinjau arah: risk, product, atau engineering.",
+   "done": "1 halaman keputusan."
+  },
+  "m28-s3": {
+   "title": "Evaluasi: Tes Siap Magang",
+   "lane": "umum",
+   "minutes": 120,
+   "goal": "Tes akhir siap magang.",
+   "done": "SQL, EDA, aturan, model, presentasi: tiap satu minimal 80%.",
+   "source": {
+    "name": "Proyek 1-3",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m28-s4": {
+   "title": "Bahasa Inggris: Ringkasan 6 Bulan",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tulis ringkasan 6 bulan dalam bahasa Inggris.",
+   "done": "200 kata."
+  },
+  "m28-s5": {
+   "title": "TA: Cari 3 Ide Topik",
+   "lane": "umum",
+   "minutes": 120,
+   "goal": "Cari topik TA fraud atau risk.",
+   "done": "3 ide, tiap ide ada sumber datanya."
+  },
+  "m28-s6": {
+   "title": "Rencana: Susun Fase 2",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Susun rencana Fase 2.",
+   "done": "Roadmap berikutnya."
+  },
+  "m28-s7": {
+   "title": "Review Minggu 28: Keputusan Berikutnya",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Jawab tanpa melihat catatan: (1) Apa yang terbukti bisa? (2) Apa yang kamu nikmati? (3) Apa keputusan berikutnya?",
+   "done": "3 jawaban tertulis; keputusan fase berikutnya tercatat.",
+   "source": {
+    "name": "Catatan 6 bulan",
+    "part": "",
+    "url": ""
+   }
+  },
+  "m29-s1": {
+   "title": "Fondasi: Aljabar Linear untuk ML",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari vektor, dot product, perkalian matriks, dan eigenvector, lalu hubungkan ke regresi dan PCA.",
+   "done": "1 prediksi regresi dihitung dengan matriks; arti komponen PCA dijelaskan.",
+   "source": {
+    "name": "3Blue1Brown",
+    "part": "Linear algebra",
+    "url": "https://www.3blue1brown.com/topics/linear-algebra"
+   },
+   "optional": true
+  },
+  "m29-s2": {
+   "title": "Bisnis: Kapan Model Sederhana",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tentukan kapan model sederhana lebih layak.",
+   "done": "1 halaman.",
+   "optional": true
+  },
+  "m29-s3": {
+   "title": "ML Lanjut: PCA",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Latih reduksi dimensi dengan PCA.",
+   "done": "Variance yang dijelaskan dilaporkan.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "2.5.1 PCA",
+    "url": "https://scikit-learn.org/stable/modules/decomposition.html"
+   },
+   "optional": true
+  },
+  "m29-s4": {
+   "title": "Bahasa Inggris: Jelaskan 1 Algoritma",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Jelaskan 1 algoritma tanpa rumus dalam bahasa Inggris.",
+   "done": "Rekaman 3 menit.",
+   "optional": true
+  },
+  "m29-s5": {
+   "title": "ML Lanjut: KNN, Naive Bayes, dan SVM",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari cara kerja KNN, Naive Bayes, dan SVM, lalu tulis KNN dan Naive Bayes dari nol.",
+   "done": "Hasil KNN dan Naive Bayes mendekati sklearn; kelebihan SVM dijelaskan dengan 1 contoh.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "1.6 Nearest neighbors; 1.9 Naive Bayes; 1.4 SVM",
+    "url": "https://scikit-learn.org/stable/modules/neighbors.html"
+   },
+   "optional": true
+  },
+  "m29-s6": {
+   "title": "Proyek: Benchmark Model",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Bandingkan semua model pada 1 dataset.",
+   "done": "Tabel benchmark.",
+   "optional": true
+  },
+  "m29-s7": {
+   "title": "Review Minggu 29: Model Klasik dan Soal Interview",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Jawab tanpa melihat catatan: (1) Kapan KNN buruk? (2) Apa asumsi Naive Bayes? (3) Apa yang hilang saat PCA? Setelah itu, kerjakan soal SQL atau Python berbatas waktu selama 45 menit.",
+   "done": "Minimal 2 dari 3 benar; jam belajar minggu ini tercatat.",
+   "source": {
+    "name": "Catatan minggu ini",
+    "part": "",
+    "url": ""
+   },
+   "optional": true
+  },
+  "f1": {
+   "title": "freeCodeCamp: Sisa Python Basics",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Tulis 1 class sederhana tanpa contoh, lalu tutup sisa Python Basics.",
+   "done": "Python Basics 149/149.",
+   "source": {
+    "name": "freeCodeCamp Python Certification",
+    "part": "Python Basics",
+    "url": "https://www.freecodecamp.org/learn/python-v9/"
+   }
+  },
+  "m30-s1": {
+   "title": "Deep Learning: Dasar",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari neuron, backpropagation, optimizer.",
+   "done": "Turunan 1 halaman.",
+   "source": {
+    "name": "PyTorch Tutorials",
+    "part": "Learn the Basics",
+    "url": "https://pytorch.org/tutorials/beginner/basics/intro.html"
+   },
+   "optional": true
+  },
+  "m30-s2": {
+   "title": "Bisnis: Kapan Deep Learning Tidak Sepadan",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tentukan kapan deep learning tidak sepadan.",
+   "done": "Catatan.",
+   "optional": true
+  },
+  "m30-s3": {
+   "title": "Deep Learning: MLP di PyTorch",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Latih MLP di PyTorch.",
+   "done": "Mlp.ipynb jalan.",
+   "source": {
+    "name": "PyTorch Tutorials",
+    "part": "Build the Model",
+    "url": "https://pytorch.org/tutorials/beginner/basics/intro.html"
+   },
+   "optional": true
+  },
+  "m30-s4": {
+   "title": "Bahasa Inggris: Backpropagation",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Jelaskan backpropagation dalam bahasa Inggris.",
+   "done": "Rekaman 3 menit.",
+   "optional": true
+  },
+  "m30-s5": {
+   "title": "Deep Learning: Training Loop",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Tulis training loop dari file kosong.",
+   "done": "Grafik loss; overfitting didiagnosis.",
+   "source": {
+    "name": "PyTorch Tutorials",
+    "part": "Optimization loop",
+    "url": "https://pytorch.org/tutorials/beginner/basics/intro.html"
+   },
+   "optional": true
+  },
+  "m30-s6": {
+   "title": "Proyek: MLP vs Boosting",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Bandingkan MLP dengan boosting.",
+   "done": "Tabel PR-AUC.",
+   "source": {
+    "name": "PaySim",
+    "part": "",
+    "url": ""
+   },
+   "optional": true
+  },
+  "m30-s7": {
+   "title": "Review Minggu 30: Deep Learning",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Jawab tanpa melihat catatan: (1) Apa fungsi aktivasi? (2) Tanda learning rate terlalu besar? (3) Siapa pemenangnya dan kenapa?",
+   "done": "Minimal 2 dari 3 benar; jam belajar minggu ini tercatat.",
+   "source": {
+    "name": "Catatan minggu ini",
+    "part": "",
+    "url": ""
+   },
+   "optional": true
+  },
+  "f2": {
+   "title": "freeCodeCamp: Tutup Dictionaries dan Classes",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "3 langkah sisa Dictionaries, Email Simulator (62%), Classes review dan quiz.",
+   "done": "Dictionaries 53/53 dan Classes 73/73.",
+   "source": {
+    "name": "freeCodeCamp Python Certification",
+    "part": "Dictionaries dan Classes",
+    "url": "https://www.freecodecamp.org/learn/python-v9/"
+   }
+  },
+  "m31-s1": {
+   "title": "NLP: TF-IDF dan Embedding",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari tokenisasi, TF-IDF, embedding.",
+   "done": "Catatan.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "8.2 Text feature extraction",
+    "url": "https://scikit-learn.org/stable/modules/feature_extraction.html"
+   },
+   "optional": true
+  },
+  "m31-s2": {
+   "title": "Bisnis: Penanganan Keluhan",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Gambar alur penanganan keluhan.",
+   "done": "Flowchart.",
+   "optional": true
+  },
+  "m31-s3": {
+   "title": "NLP: Klasifikasi Teks",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Klasifikasi teks: TF-IDF dan logistik.",
+   "done": "F1 dilaporkan.",
+   "source": {
+    "name": "scikit-learn",
+    "part": "8.2",
+    "url": "https://scikit-learn.org/stable/modules/feature_extraction.html"
+   },
+   "optional": true
+  },
+  "m31-s4": {
+   "title": "Bahasa Inggris: Ringkas Hasil",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Ringkas hasil dalam bahasa Inggris.",
+   "done": "150 kata.",
+   "optional": true
+  },
+  "m31-s5": {
+   "title": "NLP: Analisis Kesalahan",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Analisis kesalahan model.",
+   "done": "30 contoh dikelompokkan.",
+   "optional": true
+  },
+  "m31-s6": {
+   "title": "Proyek NLP Mini",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Kerjakan mini proyek NLP.",
+   "done": "Review Olist atau pesan penipuan publik; README.",
+   "source": {
+    "name": "Dataset Olist (Kaggle)",
+    "part": "Order_reviews",
+    "url": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce"
+   },
+   "optional": true
+  },
+  "m31-s7": {
+   "title": "Review Minggu 31: NLP dan Soal Interview",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Jawab tanpa melihat catatan: (1) Kapan TF-IDF cukup? (2) Apa risiko data teks pribadi? (3) Apa pola kesalahan terbesar? Setelah itu, kerjakan soal SQL atau Python berbatas waktu selama 45 menit.",
+   "done": "Minimal 2 dari 3 benar; jam belajar minggu ini tercatat.",
+   "source": {
+    "name": "Catatan minggu ini",
+    "part": "",
+    "url": ""
+   },
+   "optional": true
+  },
+  "f3": {
+   "title": "freeCodeCamp: Proyek 2, Budget App",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Kerjakan proyek Budget App.",
+   "done": "Proyek lulus semua tes.",
+   "source": {
+    "name": "freeCodeCamp Python Certification",
+    "part": "Proyek 2",
+    "url": "https://www.freecodecamp.org/learn/python-v9/"
+   }
+  },
+  "m32-s1": {
+   "title": "Graph: Konsep Dasar",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari graph, degree, komponen terhubung.",
+   "done": "Catatan.",
+   "source": {
+    "name": "NetworkX",
+    "part": "Tutorial",
+    "url": "https://networkx.org/documentation/stable/tutorial.html"
+   },
+   "optional": true
+  },
+  "m32-s2": {
+   "title": "Bisnis: Modus Banyak Akun",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Daftar modus yang melibatkan banyak akun.",
+   "done": "Tabel.",
+   "optional": true
+  },
+  "m32-s3": {
+   "title": "Graph: Jaringan Pengirim Penerima",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Bangun graph pengirim dan penerima.",
+   "done": "Graph.ipynb.",
+   "source": {
+    "name": "NetworkX",
+    "part": "Tutorial",
+    "url": "https://networkx.org/documentation/stable/tutorial.html"
+   },
+   "optional": true
+  },
+  "m32-s4": {
+   "title": "Bahasa Inggris: Temuan Jaringan",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Jelaskan temuan jaringan dalam bahasa Inggris.",
+   "done": "Rekaman 3 menit.",
+   "optional": true
+  },
+  "m32-s5": {
+   "title": "Graph: Fitur tanpa Bocor",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Buat fitur graph tanpa melihat masa depan.",
+   "done": "Graph_features.py.",
+   "optional": true
+  },
+  "m32-s6": {
+   "title": "Proyek Fraud: Dampak Fitur Graph",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Ukur dampak fitur graph ke PR-AUC.",
+   "done": "Tabel ablation.",
+   "optional": true
+  },
+  "m32-s7": {
+   "title": "Review Minggu 32: Graph dan Studi Kasus",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Jawab tanpa melihat catatan: (1) Apa yang ditangkap graph? (2) Bagaimana bisa bocor? (3) Apakah manfaatnya sepadan dengan biayanya? Setelah itu, jawab satu studi kasus bisnis secara lisan selama 45 menit.",
+   "done": "Minimal 2 dari 3 benar; jam belajar minggu ini tercatat.",
+   "source": {
+    "name": "Catatan minggu ini",
+    "part": "",
+    "url": ""
+   },
+   "optional": true
+  },
+  "f4": {
+   "title": "freeCodeCamp: OOP Bagian 1",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Kerjakan paruh pertama Object-Oriented Programming.",
+   "done": "Minimal 62 dari 124 langkah.",
+   "source": {
+    "name": "freeCodeCamp Python Certification",
+    "part": "OOP",
+    "url": "https://www.freecodecamp.org/learn/python-v9/"
+   }
+  },
+  "m33-s1": {
+   "title": "Engineering: Struktur Proyek",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Pelajari struktur proyek, modul, logging.",
+   "done": "Template repo.",
+   "source": {
+    "name": "pytest",
+    "part": "Get Started",
+    "url": "https://docs.pytest.org/en/stable/getting-started.html"
+   },
+   "optional": true
+  },
+  "m33-s2": {
+   "title": "Kerja Tim: Issue dan PR",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Pelajari issue, PR, review.",
+   "done": "Catatan.",
+   "source": {
+    "name": "GitHub Docs",
+    "part": "Pull requests",
+    "url": "https://docs.github.com/en/get-started"
+   },
+   "optional": true
+  },
+  "m33-s3": {
+   "title": "Engineering: Pindahkan Notebook ke src",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Pindahkan notebook fraud ke src/.",
+   "done": "Notebook hanya memanggil fungsi.",
+   "optional": true
+  },
+  "m33-s4": {
+   "title": "Bahasa Inggris: Deskripsi PR",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tulis deskripsi PR dalam bahasa Inggris.",
+   "done": "1 PR.",
+   "source": {
+    "name": "GitHub Docs",
+    "part": "Pull requests",
+    "url": "https://docs.github.com/en/get-started"
+   },
+   "optional": true
+  },
+  "m33-s5": {
+   "title": "Engineering: Tulis Tes",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Tulis tes dari kosong.",
+   "done": "10 tes pytest lulus.",
+   "source": {
+    "name": "pytest",
+    "part": "Get Started",
+    "url": "https://docs.pytest.org/en/stable/getting-started.html"
+   },
+   "optional": true
+  },
+  "m33-s6": {
+   "title": "Proyek: Training Sekali Perintah",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Buat training sekali perintah.",
+   "done": "Train.py.",
+   "optional": true
+  },
+  "m33-s7": {
+   "title": "Review Minggu 33: Kode Produksi dan Soal Interview",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Jawab tanpa melihat catatan: (1) Apakah orang lain bisa menjalankannya? (2) Apa yang diuji? (3) Di mana rahasia disimpan? Setelah itu, kerjakan soal SQL atau Python berbatas waktu selama 45 menit.",
+   "done": "Minimal 2 dari 3 benar; jam belajar minggu ini tercatat.",
+   "source": {
+    "name": "Catatan minggu ini",
+    "part": "",
+    "url": ""
+   },
+   "optional": true
+  },
+  "f5": {
+   "title": "freeCodeCamp: OOP Bagian 2",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Selesaikan Object-Oriented Programming.",
+   "done": "OOP 124/124.",
+   "source": {
+    "name": "freeCodeCamp Python Certification",
+    "part": "OOP",
+    "url": "https://www.freecodecamp.org/learn/python-v9/"
+   }
+  },
+  "m34-s1": {
+   "title": "API: Dasar FastAPI",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Pelajari HTTP, endpoint, validasi Pydantic.",
+   "done": "Catatan.",
+   "source": {
+    "name": "FastAPI",
+    "part": "First Steps sampai Request Body",
+    "url": "https://fastapi.tiangolo.com/tutorial/"
+   },
+   "optional": true
+  },
+  "m34-s2": {
+   "title": "Bisnis: Batas Waktu Keputusan",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tentukan batas waktu keputusan transaksi.",
+   "done": "1 halaman.",
+   "optional": true
+  },
+  "m34-s3": {
+   "title": "API: Endpoint Scoring",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Buat endpoint /score.",
+   "done": "App.py jalan.",
+   "source": {
+    "name": "FastAPI",
+    "part": "Request Body",
+    "url": "https://fastapi.tiangolo.com/tutorial/"
+   },
+   "optional": true
+  },
+  "m34-s4": {
+   "title": "Bahasa Inggris: Dokumentasi API",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Dokumentasikan API dalam bahasa Inggris.",
+   "done": "Contoh request dan response.",
+   "source": {
+    "name": "FastAPI",
+    "part": "First Steps, halaman /docs",
+    "url": "https://fastapi.tiangolo.com/tutorial/"
+   },
+   "optional": true
+  },
+  "m34-s5": {
+   "title": "API: Tangani Input Salah",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Tangani input salah.",
+   "done": "3 tes gagal-input lulus.",
+   "source": {
+    "name": "FastAPI",
+    "part": "Handling Errors dan Testing",
+    "url": "https://fastapi.tiangolo.com/tutorial/"
+   },
+   "optional": true
+  },
+  "m34-s6": {
+   "title": "Proyek: Layanan Scoring",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Tambahkan alasan keputusan.",
+   "done": "Layanan jalan lokal.",
+   "optional": true
+  },
+  "m34-s7": {
+   "title": "Review Minggu 34: API",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Jawab tanpa melihat catatan: (1) Status code untuk input salah? (2) Apa yang dicatat di log? (3) Apa yang tidak boleh dicatat?",
+   "done": "Minimal 2 dari 3 benar; jam belajar minggu ini tercatat.",
+   "source": {
+    "name": "Catatan minggu ini",
+    "part": "",
+    "url": ""
+   },
+   "optional": true
+  },
+  "f6": {
+   "title": "freeCodeCamp: Proyek 3, Polygon Area Calculator",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Kerjakan proyek Polygon Area Calculator.",
+   "done": "Proyek lulus semua tes.",
+   "source": {
+    "name": "freeCodeCamp Python Certification",
+    "part": "Proyek 3",
+    "url": "https://www.freecodecamp.org/learn/python-v9/"
+   }
+  },
+  "m35-s1": {
+   "title": "Docker: Konsep Dasar",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Pelajari image, container, volume.",
+   "done": "Catatan.",
+   "source": {
+    "name": "Docker Docs",
+    "part": "Get Started",
+    "url": "https://docs.docker.com/get-started/"
+   },
+   "optional": true
+  },
+  "m35-s2": {
+   "title": "Bisnis: Biaya Layanan",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Hitung biaya menjalankan layanan.",
+   "done": "Estimasi bulanan dengan asumsi.",
+   "optional": true
+  },
+  "m35-s3": {
+   "title": "Docker: Tulis Dockerfile",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Tulis Dockerfile.",
+   "done": "Container API jalan.",
+   "source": {
+    "name": "Docker Docs",
+    "part": "Building images",
+    "url": "https://docs.docker.com/get-started/"
+   },
+   "optional": true
+  },
+  "m35-s4": {
+   "title": "Bahasa Inggris: Panduan Menjalankan",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tulis panduan menjalankan dalam bahasa Inggris.",
+   "done": "README.",
+   "optional": true
+  },
+  "m35-s5": {
+   "title": "Docker: Compose dengan PostgreSQL",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Satukan API dan PostgreSQL.",
+   "done": "Compose.yaml jalan.",
+   "source": {
+    "name": "Docker Compose",
+    "part": "Quickstart",
+    "url": "https://docs.docker.com/compose/gettingstarted/"
+   },
+   "optional": true
+  },
+  "m35-s6": {
+   "title": "Proyek: Jalankan dari Clone Bersih",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Jalankan dari clone bersih.",
+   "done": "Bukti jalan.",
+   "optional": true
+  },
+  "m35-s7": {
+   "title": "Review Minggu 35: Docker dan Soal Interview",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Jawab tanpa melihat catatan: (1) Apa beda image dan container? (2) Kenapa urutan layer penting? (3) Bagaimana menyimpan secret? Setelah itu, kerjakan soal SQL atau Python berbatas waktu selama 45 menit.",
+   "done": "Minimal 2 dari 3 benar; jam belajar minggu ini tercatat.",
+   "source": {
+    "name": "Catatan minggu ini",
+    "part": "",
+    "url": ""
+   },
+   "optional": true
+  },
+  "f7": {
+   "title": "freeCodeCamp: Proyek 4, Hash Table",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Pelajari Linear Data Structures, lalu proyek Hash Table.",
+   "done": "Proyek lulus semua tes.",
+   "source": {
+    "name": "freeCodeCamp Python Certification",
+    "part": "Proyek 4",
+    "url": "https://www.freecodecamp.org/learn/python-v9/"
+   }
+  },
+  "m36-s1": {
+   "title": "MLOps: Versi dan Reproducibility",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari reproducibility dan versi model.",
+   "done": "Catatan.",
+   "source": {
+    "name": "MLflow",
+    "part": "Tracking",
+    "url": "https://mlflow.org/docs/latest/ml/tracking/"
+   },
+   "optional": true
+  },
+  "m36-s2": {
+   "title": "Bisnis: Persetujuan Model",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Gambar alur persetujuan model.",
+   "done": "Diagram.",
+   "optional": true
+  },
+  "m36-s3": {
+   "title": "MLOps: Catat Eksperimen",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Catat eksperimen dengan MLflow.",
+   "done": "Minimal 3 run.",
+   "source": {
+    "name": "MLflow",
+    "part": "Tracking",
+    "url": "https://mlflow.org/docs/latest/ml/tracking/"
+   },
+   "optional": true
+  },
+  "m36-s4": {
+   "title": "Bahasa Inggris: Alasan Pilih Model",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Jelaskan pemilihan model dalam bahasa Inggris.",
+   "done": "Rekaman 3 menit.",
+   "optional": true
+  },
+  "m36-s5": {
+   "title": "MLOps: Ulangi Satu Run",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Ulangi 1 run persis.",
+   "done": "Skor sama.",
+   "source": {
+    "name": "MLflow",
+    "part": "Tracking",
+    "url": "https://mlflow.org/docs/latest/ml/tracking/"
+   },
+   "optional": true
+  },
+  "m36-s6": {
+   "title": "Proyek: Prosedur Rollback",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Buat prosedur rollback.",
+   "done": "Prosedur 1 halaman.",
+   "source": {
+    "name": "MLflow",
+    "part": "Model Registry",
+    "url": "https://mlflow.org/docs/latest/ml/tracking/"
+   },
+   "optional": true
+  },
+  "m36-s7": {
+   "title": "Review Minggu 36: Rilis Model dan Studi Kasus",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Jawab tanpa melihat catatan: (1) Apa yang membuat hasil beda? (2) Kapan rollback? (3) Metrik mana syarat rilis? Setelah itu, jawab satu studi kasus bisnis secara lisan selama 45 menit.",
+   "done": "Minimal 2 dari 3 benar; jam belajar minggu ini tercatat.",
+   "source": {
+    "name": "Catatan minggu ini",
+    "part": "",
+    "url": ""
+   },
+   "optional": true
+  },
+  "f8": {
+   "title": "freeCodeCamp: Recursion dan Algorithms",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Kerjakan Recursion dan Algorithms.",
+   "done": "Kedua bagian tertandai selesai.",
+   "source": {
+    "name": "freeCodeCamp Python Certification",
+    "part": "Recursion dan Algorithms",
+    "url": "https://www.freecodecamp.org/learn/python-v9/"
+   }
+  },
+  "m37-s1": {
+   "title": "CI/CD: Konsep",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Pelajari CI, pemicu, artefak.",
+   "done": "Catatan.",
+   "source": {
+    "name": "GitHub Actions",
+    "part": "Quickstart",
+    "url": "https://docs.github.com/en/actions/get-started/quickstart"
+   },
+   "optional": true
+  },
+  "m37-s2": {
+   "title": "Bisnis: Risiko Rilis tanpa Uji",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tulis risiko rilis tanpa uji.",
+   "done": "1 halaman.",
+   "optional": true
+  },
+  "m37-s3": {
+   "title": "CI/CD: GitHub Actions",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Jalankan tes di GitHub Actions.",
+   "done": "Workflow hijau.",
+   "source": {
+    "name": "GitHub Actions",
+    "part": "Quickstart",
+    "url": "https://docs.github.com/en/actions/get-started/quickstart"
+   },
+   "optional": true
+  },
+  "m37-s4": {
+   "title": "Bahasa Inggris: Runbook",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tulis runbook dalam bahasa Inggris.",
+   "done": "1 halaman.",
+   "optional": true
+  },
+  "m37-s5": {
+   "title": "CI/CD: Validasi Data",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Validasi skema dan rentang data.",
+   "done": "Skrip cek data.",
+   "optional": true
+  },
+  "m37-s6": {
+   "title": "Proyek: Quality Gate",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Gagalkan rilis jika PR-AUC turun.",
+   "done": "Quality gate terbukti gagal saat skor turun.",
+   "source": {
+    "name": "GitHub Actions",
+    "part": "Workflow syntax",
+    "url": "https://docs.github.com/en/actions/get-started/quickstart"
+   },
+   "optional": true
+  },
+  "m37-s7": {
+   "title": "Review Minggu 37: CI/CD dan Soal Interview",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Jawab tanpa melihat catatan: (1) Apa yang dicek sebelum rilis? (2) Bagaimana perubahan skema terdeteksi? (3) Siapa yang harus diberi tahu? Setelah itu, kerjakan soal SQL atau Python berbatas waktu selama 45 menit.",
+   "done": "Minimal 2 dari 3 benar; jam belajar minggu ini tercatat.",
+   "source": {
+    "name": "Catatan minggu ini",
+    "part": "",
+    "url": ""
+   },
+   "optional": true
+  },
+  "f9": {
+   "title": "freeCodeCamp: Proyek 5, Tower of Hanoi",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Kerjakan proyek Tower of Hanoi.",
+   "done": "Proyek lulus semua tes.",
+   "source": {
+    "name": "freeCodeCamp Python Certification",
+    "part": "Proyek 5",
+    "url": "https://www.freecodecamp.org/learn/python-v9/"
+   }
+  },
+  "m38-s1": {
+   "title": "Monitoring: Drift",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari data drift, concept drift, label telat.",
+   "done": "Catatan.",
+   "source": {
+    "name": "Evidently",
+    "part": "Halaman pengantar",
+    "url": "https://docs.evidentlyai.com/"
+   },
+   "optional": true
+  },
+  "m38-s2": {
+   "title": "Bisnis: Respons Lonjakan Fraud",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tulis respons saat fraud melonjak.",
+   "done": "Prosedur insiden.",
+   "optional": true
+  },
+  "m38-s3": {
+   "title": "Monitoring: Simulasi Drift",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Simulasikan drift.",
+   "done": "Drift.ipynb.",
+   "source": {
+    "name": "Evidently",
+    "part": "Quickstart",
+    "url": "https://docs.evidentlyai.com/"
+   },
+   "optional": true
+  },
+  "m38-s4": {
+   "title": "Bahasa Inggris: Laporan Insiden",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Tulis laporan insiden dalam bahasa Inggris.",
+   "done": "1 halaman.",
+   "optional": true
+  },
+  "m38-s5": {
+   "title": "Monitoring: Ambang Alert",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pilih ambang alert.",
+   "done": "Aturan alert tertulis.",
+   "optional": true
+  },
+  "m38-s6": {
+   "title": "Proyek: Dashboard Monitoring",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Buat dashboard monitoring.",
+   "done": "Dashboard jalan.",
+   "source": {
+    "name": "Evidently",
+    "part": "Quickstart",
+    "url": "https://docs.evidentlyai.com/"
+   },
+   "optional": true
+  },
+  "m38-s7": {
+   "title": "Review Minggu 38: Latih Ulang",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Jawab tanpa melihat catatan: (1) Apa beda data dan concept drift? (2) Kapan latih ulang? (3) Bagaimana tanpa label baru?",
+   "done": "Minimal 2 dari 3 benar; jam belajar minggu ini tercatat.",
+   "source": {
+    "name": "Catatan minggu ini",
+    "part": "",
+    "url": ""
+   },
+   "optional": true
+  },
+  "f10": {
+   "title": "freeCodeCamp: Graphs, Trees, DP, dan Review",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Kerjakan Graphs and Trees, Dynamic Programming, dan Python Review.",
+   "done": "Ketiga bagian tertandai selesai.",
+   "source": {
+    "name": "freeCodeCamp Python Certification",
+    "part": "Graphs, Trees, DP, Review",
+    "url": "https://www.freecodecamp.org/learn/python-v9/"
+   }
+  },
+  "m39-s1": {
+   "title": "AI: LLM dan RAG Dasar",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Pelajari LLM API, prompting, structured output, RAG.",
+   "done": "Catatan.",
+   "source": {
+    "name": "Claude Docs",
+    "part": "Dokumentasi pengantar",
+    "url": "https://platform.claude.com/docs/en/home"
+   },
+   "optional": true
+  },
+  "m39-s2": {
+   "title": "Etika: Data Sensitif",
+   "lane": "ml",
+   "minutes": 90,
+   "goal": "Tulis kebijakan data sensitif.",
+   "done": "1 halaman.",
+   "optional": true
+  },
+  "m39-s3": {
+   "title": "AI: Ringkas Kasus Sintetis",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Ringkas kasus fraud sintetis dengan LLM.",
+   "done": "Prototipe jalan.",
+   "source": {
+    "name": "Claude Docs",
+    "part": "Quickstart",
+    "url": "https://platform.claude.com/docs/en/home"
+   },
+   "optional": true
+  },
+  "m39-s4": {
+   "title": "Bahasa Inggris: Risiko AI",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Presentasikan risiko AI dalam bahasa Inggris.",
+   "done": "Rekaman 5 menit.",
+   "optional": true
+  },
+  "m39-s5": {
+   "title": "AI: Uji dengan Golden Set",
+   "lane": "ml",
+   "minutes": 120,
+   "goal": "Buat golden set.",
+   "done": "30 kasus; tingkat salah dihitung.",
+   "source": {
+    "name": "Claude Docs",
+    "part": "Evaluation",
+    "url": "https://platform.claude.com/docs/en/home"
+   },
+   "optional": true
+  },
+  "m39-s6": {
+   "title": "Proyek: Asisten Investigasi",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Buat asisten investigasi atas aturan buatanmu.",
+   "done": "Demo dan hasil evaluasi.",
+   "source": {
+    "name": "Claude Docs",
+    "part": "RAG",
+    "url": "https://platform.claude.com/docs/en/home"
+   },
+   "optional": true
+  },
+  "m39-s7": {
+   "title": "Review Minggu 39: Halusinasi dan Soal Interview",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Jawab tanpa melihat catatan: (1) Bagaimana mengukur halusinasi? (2) Data apa tidak boleh dikirim? (3) Siapa pemutus akhir? Setelah itu, kerjakan soal SQL atau Python berbatas waktu selama 45 menit.",
+   "done": "Minimal 2 dari 3 benar; jam belajar minggu ini tercatat.",
+   "source": {
+    "name": "Catatan minggu ini",
+    "part": "",
+    "url": ""
+   },
+   "optional": true
+  },
+  "f11": {
+   "title": "freeCodeCamp: Ujian Python Certification",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Ikuti ujian sertifikasi. Syaratnya 5 proyek sudah lulus.",
+   "done": "Ujian lulus; sertifikat ditambahkan ke LinkedIn.",
+   "source": {
+    "name": "freeCodeCamp Python Certification",
+    "part": "Ujian",
+    "url": "https://www.freecodecamp.org/learn/python-v9/"
+   }
+  },
+  "m40-s1": {
+   "title": "Capstone: Desain Arsitektur",
+   "lane": "proyek",
+   "minutes": 120,
+   "goal": "Gambar arsitektur dan trade-off.",
+   "done": "Diagram desain.",
+   "optional": true
+  },
+  "m40-s2": {
+   "title": "Capstone: Nilai Bisnis",
+   "lane": "proyek",
+   "minutes": 90,
+   "goal": "Tulis nilai bisnis dan batas sistem.",
+   "done": "1 halaman.",
+   "optional": true
+  },
+  "m40-s3": {
+   "title": "Capstone: Integrasi",
+   "lane": "proyek",
+   "minutes": 120,
+   "goal": "Gabungkan model, API, Docker, CI.",
+   "done": "Jalan dari clone bersih.",
+   "optional": true
+  },
+  "m40-s4": {
+   "title": "Bahasa Inggris: Presentasi 10 Menit",
+   "lane": "umum",
+   "minutes": 90,
+   "goal": "Presentasikan dalam bahasa Inggris.",
+   "done": "Rekaman 10 menit.",
+   "optional": true
+  },
+  "m40-s5": {
+   "title": "Karier: Simulasi System Design",
+   "lane": "umum",
+   "minutes": 120,
+   "goal": "Simulasikan interview system design.",
+   "done": "Catatan perbaikan.",
+   "optional": true
+  },
+  "m40-s6": {
+   "title": "Capstone: Rilis Demo",
+   "lane": "proyek",
+   "minutes": 180,
+   "goal": "Rilis proyek capstone.",
+   "done": "Demo, README, video.",
+   "source": {
+    "name": "GitHub Docs",
+    "part": "Menulis README",
+    "url": "https://docs.github.com/en/get-started"
+   },
+   "optional": true
+  },
+  "m40-s7": {
+   "title": "Review Minggu 40: Arah Berikutnya dan Studi Kasus",
+   "lane": "umum",
+   "minutes": 180,
+   "goal": "Jawab tanpa melihat catatan: (1) Apa titik lemah sistem? (2) Apa yang berubah di skala besar? (3) Arah berikutnya: DS atau MLE? Setelah itu, jawab satu studi kasus bisnis secara lisan selama 45 menit.",
+   "done": "Minimal 2 dari 3 benar; jam belajar minggu ini tercatat.",
+   "source": {
+    "name": "Catatan minggu ini",
+    "part": "",
+    "url": ""
+   },
+   "optional": true
+  },
+  "f12": {
+   "title": "freeCodeCamp: Cadangan",
+   "lane": "py",
+   "minutes": 120,
+   "goal": "Kejar bagian yang tertunda atau ulang ujian.",
+   "done": "Sertifikat sudah didapat.",
+   "source": {
+    "name": "freeCodeCamp Python Certification",
+    "part": "Cadangan",
+    "url": "https://www.freecodecamp.org/learn/python-v9/"
+   }
+  }
+ },
+ "reviews": {
+  "1": [
+   "Topik mana yang skornya paling rendah?",
+   "Apa tiga syarat yang paling sering muncul di lowongan incaranmu?",
+   "Jam belajar mana yang paling realistis?"
+  ],
+  "2": [
+   "Apa itu grain?",
+   "Kenapa LEFT JOIN bisa menambah baris?",
+   "Apa beda WHERE dan HAVING?"
+  ],
+  "3": [
+   "Apa beda RANK dan ROW_NUMBER?",
+   "Kapan CTE membantu?",
+   "Kenapa rasio pusat bukan rata-rata persentase?"
+  ],
+  "4": [
+   "Kapan baris duplikat itu sah?",
+   "Apa risiko mengisi missing dengan 0?",
+   "Apakah keterlambatan menyebabkan review buruk?"
+  ],
+  "5": [
+   "Apa temuan terpenting?",
+   "Apa yang tidak bisa disimpulkan?",
+   "Apa yang akan kamu lakukan dengan data tambahan?"
+  ],
+  "6": [
+   "Kenapa detektor 99% akurat masih banyak salah tuduh?",
+   "Apa arti interval 95%?",
+   "Kapan median lebih baik?"
+  ],
+  "7": [
+   "Apa yang tidak dikatakan p-value?",
+   "Error mana lebih mahal di fraud?",
+   "Apakah hasil yang signifikan selalu penting?"
+  ],
+  "8": [
+   "Apa arti satu koefisien?",
+   "Sebutkan 1 confounder pada temuan Olist.",
+   "Kapan butuh eksperimen?"
+  ],
+  "9": [
+   "Apa target dan unit prediksimu?",
+   "Kenapa split waktu?",
+   "Kolom mana bocor?"
+  ],
+  "10": [
+   "Apa arti koefisien?",
+   "Apa beda Ridge dan Lasso?",
+   "Kenapa bukan regresi linear untuk fraud?"
+  ],
+  "11": [
+   "Kenapa akurasi menipu?",
+   "Sebutkan 3 jenis leakage.",
+   "Kapan recall diutamakan?"
+  ],
+  "12": [
+   "Kenapa forest mengurangi variance?",
+   "Apa tanda overfitting?",
+   "Apa bias dari importance bawaan?"
+  ],
+  "13": [
+   "Apa yang paling cepat terlupa?",
+   "Apa yang sudah otomatis?",
+   "Apa yang diubah dari cara belajarmu?"
+  ],
+  "14": [
+   "Apa itu point-in-time correctness?",
+   "Fitur mana paling membantu dan kenapa?",
+   "Kapan encoding membocorkan target?"
+  ],
+  "15": [
+   "Apa beda bagging dan boosting?",
+   "Kenapa learning rate kecil butuh lebih banyak pohon?",
+   "Kapan berhenti tuning?"
+  ],
+  "16": [
+   "Kenapa SHAP bukan sebab-akibat?",
+   "Apakah kamu bisa membangun ulang model dari nol?",
+   "Apa kelemahan modelmu?"
+  ],
+  "17": [
+   "Apa beda fraud dan risiko kredit?",
+   "Di titik mana deteksi dipasang?",
+   "Siapa terdampak salah blokir?"
+  ],
+  "18": [
+   "Kenapa test tidak boleh diresample?",
+   "Apa efek class_weight pada probabilitas?",
+   "Kapan resampling tidak diperlukan?"
+  ],
+  "19": [
+   "Kapan anomali bukan fraud?",
+   "Bagaimana fitur velocity bisa bocor?",
+   "Apa gunanya tanpa label?"
+  ],
+  "20": [
+   "Aturan mana paling berisik?",
+   "Kapan rules lebih baik dari ML?",
+   "Bagaimana penipu akan mengakali?"
+  ],
+  "21": [
+   "Kenapa 0,5 bukan threshold terbaik?",
+   "Asumsi mana paling berpengaruh?",
+   "Siapa yang berhak memutuskan?"
+  ],
+  "22": [
+   "Apa beda PD dan fraud score?",
+   "Fitur apa tidak etis dipakai?",
+   "Kapan model harus dilatih ulang?"
+  ],
+  "23": [
+   "Apakah kamu bisa menjelaskannya tanpa membaca?",
+   "Pertanyaan apa yang membuatmu blank?",
+   "Apa perbaikan berikutnya?"
+  ],
+  "24": [
+   "Apa itu MDE?",
+   "Kenapa tidak boleh mengintip?",
+   "Apa guardrail-mu?"
+  ],
+  "25": [
+   "Kapan tidak signifikan tetap dirilis?",
+   "Apa itu SRM?",
+   "Keputusanmu apa dan kenapa?"
+  ],
+  "26": [
+   "Kenapa baseline naive penting?",
+   "Kapan MAPE menyesatkan?",
+   "Bagaimana split data waktu?"
+  ],
+  "27": [
+   "Bisakah orang lain menjalankannya?",
+   "Apa klaim yang belum terbukti?",
+   "Mana proyek andalanmu?"
+  ],
+  "28": [
+   "Apa yang terbukti bisa?",
+   "Apa yang kamu nikmati?",
+   "Apa keputusan berikutnya?"
+  ],
+  "29": [
+   "Kapan KNN buruk?",
+   "Apa asumsi Naive Bayes?",
+   "Apa yang hilang saat PCA?"
+  ],
+  "30": [
+   "Apa fungsi aktivasi?",
+   "Tanda learning rate terlalu besar?",
+   "Siapa pemenangnya dan kenapa?"
+  ],
+  "31": [
+   "Kapan TF-IDF cukup?",
+   "Apa risiko data teks pribadi?",
+   "Apa pola kesalahan terbesar?"
+  ],
+  "32": [
+   "Apa yang ditangkap graph?",
+   "Bagaimana bisa bocor?",
+   "Apakah manfaatnya sepadan dengan biayanya?"
+  ],
+  "33": [
+   "Apakah orang lain bisa menjalankannya?",
+   "Apa yang diuji?",
+   "Di mana rahasia disimpan?"
+  ],
+  "34": [
+   "Status code untuk input salah?",
+   "Apa yang dicatat di log?",
+   "Apa yang tidak boleh dicatat?"
+  ],
+  "35": [
+   "Apa beda image dan container?",
+   "Kenapa urutan layer penting?",
+   "Bagaimana menyimpan secret?"
+  ],
+  "36": [
+   "Apa yang membuat hasil beda?",
+   "Kapan rollback?",
+   "Metrik mana syarat rilis?"
+  ],
+  "37": [
+   "Apa yang dicek sebelum rilis?",
+   "Bagaimana perubahan skema terdeteksi?",
+   "Siapa yang harus diberi tahu?"
+  ],
+  "38": [
+   "Apa beda data dan concept drift?",
+   "Kapan latih ulang?",
+   "Bagaimana tanpa label baru?"
+  ],
+  "39": [
+   "Bagaimana mengukur halusinasi?",
+   "Data apa tidak boleh dikirim?",
+   "Siapa pemutus akhir?"
+  ],
+  "40": [
+   "Apa titik lemah sistem?",
+   "Apa yang berubah di skala besar?",
+   "Arah berikutnya: DS atau MLE?"
+  ]
+ }
+}

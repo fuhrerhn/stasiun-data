@@ -1,0 +1,241 @@
+transaction_id,date,hour,store,product,category,quantity,unit_price,payment
+T0001,2024-03-01,16,Gubeng,Americano,Kopi,2,18000,Kartu
+T0002,2024-03-01,18,Darmo,Cappuccino,Kopi,2,25000,QRIS
+T0003,2024-03-01,11,Keputih,Teh Tarik,Teh,1,17000,QRIS
+T0004,2024-03-01,10,Darmo,Croissant,Makanan,4,24000,QRIS
+T0005,2024-03-01,10,Darmo,Cappuccino,Kopi,4,25000,QRIS
+T0006,2024-03-01,8,Keputih,Kopi Susu,Kopi,1,22000,QRIS
+T0007,2024-03-01,11,Gubeng,Kopi Susu,Kopi,1,22000,QRIS
+T0008,2024-03-01,12,Keputih,Cappuccino,Kopi,1,25000,Kartu
+T0009,2024-03-01,15,Gubeng,Kopi Susu,Kopi,1,22000,Tunai
+T0010,2024-03-01,12,Keputih,Croissant,Makanan,2,24000,QRIS
+T0011,2024-03-02,15,Gubeng,Croissant,Makanan,1,24000,Kartu
+T0012,2024-03-02,12,Keputih,Teh Tarik,Teh,3,17000,Kartu
+T0013,2024-03-02,18,Keputih,Croissant,Makanan,1,24000,QRIS
+T0014,2024-03-02,18,Keputih,Cappuccino,Kopi,1,25000,QRIS
+T0015,2024-03-02,7,Darmo,Cappuccino,Kopi,2,25000,QRIS
+T0016,2024-03-02,10,Keputih,Kopi Susu,Kopi,1,22000,Kartu
+T0017,2024-03-02,17,Gubeng,Cappuccino,Kopi,2,25000,QRIS
+T0018,2024-03-02,18,Keputih,Kopi Susu,Kopi,1,22000,
+T0019,2024-03-02,9,Keputih,Kopi Susu,Kopi,1,22000,Tunai
+T0020,2024-03-02,10,Keputih,Croissant,Makanan,1,24000,Tunai
+T0021,2024-03-02,17,Darmo,Kopi Susu,Kopi,2,22000,QRIS
+T0022,2024-03-02,17,Gubeng,Matcha Latte,Teh,1,28000,QRIS
+T0023,2024-03-02,20,Darmo,Roti Bakar,Makanan,2,20000,QRIS
+T0024,2024-03-02,7,Darmo,Americano,Kopi,1,18000,QRIS
+T0025,2024-03-03,17,Keputih,Kopi Susu,Kopi,1,22000,Tunai
+T0026,2024-03-03,15,Darmo,Kopi Susu,Kopi,2,22000,
+T0027,2024-03-03,17,Darmo,Americano,Kopi,2,18000,Kartu
+T0028,2024-03-03,9,Keputih,Teh Tarik,Teh,1,17000,Tunai
+T0029,2024-03-03,16,Keputih,Roti Bakar,Makanan,1,20000,Kartu
+T0030,2024-03-03,9,Keputih,Teh Tarik,Teh,1,17000,QRIS
+T0031,2024-03-03,16,Gubeng,Americano,Kopi,1,18000,QRIS
+T0032,2024-03-03,12,Keputih,Kopi Susu,Kopi,3,22000,QRIS
+T0033,2024-03-03,17,Gubeng,Kopi Susu,Kopi,2,22000,Tunai
+T0034,2024-03-03,9,Keputih,Croissant,Makanan,1,24000,QRIS
+T0035,2024-03-03,18,Darmo,Croissant,Makanan,1,24000,QRIS
+T0036,2024-03-03,8,Keputih,Teh Tarik,Teh,1,17000,QRIS
+T0037,2024-03-03,7,Keputih,Kopi Susu,Kopi,1,22000,Kartu
+T0038,2024-03-04,12,Keputih,Roti Bakar,Makanan,1,20000,Tunai
+T0039,2024-03-04,16,Gubeng,Kopi Susu,Kopi,2,22000,QRIS
+T0040,2024-03-04,15,Gubeng,Teh Tarik,Teh,1,17000,Tunai
+T0041,2024-03-04,10,Keputih,Kopi Susu,Kopi,3,22000,Kartu
+T0042,2024-03-04,10,Gubeng,Roti Bakar,Makanan,1,20000,QRIS
+T0043,2024-03-04,17,Keputih,Kopi Susu,Kopi,2,22000,Tunai
+T0044,2024-03-04,19,Keputih,Matcha Latte,Teh,3,28000,QRIS
+T0045,2024-03-04,13,Keputih,Croissant,Makanan,3,24000,
+T0046,2024-03-04,17,Keputih,Kopi Susu,Kopi,4,22000,Tunai
+T0047,2024-03-05,17,Keputih,Cappuccino,Kopi,1,25000,Kartu
+T0048,2024-03-05,17,Darmo,Croissant,Makanan,1,24000,QRIS
+T0049,2024-03-05,13,Keputih,Kopi Susu,Kopi,1,22000,Kartu
+T0050,2024-03-05,8,Keputih,Kopi Susu,Kopi,1,22000,Kartu
+T0051,2024-03-05,8,Keputih,Kopi Susu,Kopi,1,22000,Kartu
+T0052,2024-03-05,16,Keputih,Americano,Kopi,3,18000,QRIS
+T0053,2024-03-05,11,Gubeng,Kopi Susu,Kopi,1,22000,
+T0054,2024-03-05,8,Gubeng,Teh Tarik,Teh,2,17000,QRIS
+T0055,2024-03-05,13,Gubeng,Roti Bakar,Makanan,1,20000,QRIS
+T0056,2024-03-06,19,Keputih,Teh Tarik,Teh,1,17000,Tunai
+T0057,2024-03-06,15,Gubeng,Cappuccino,Kopi,1,25000,QRIS
+T0058,2024-03-06,20,Gubeng,Teh Tarik,Teh,4,17000,QRIS
+T0059,2024-03-06,13,Keputih,Americano,Kopi,1,18000,QRIS
+T0060,2024-03-06,12,Keputih,Kopi Susu,Kopi,1,22000,QRIS
+T0061,2024-03-06,13,Keputih,Matcha Latte,Teh,2,28000,QRIS
+T0062,2024-03-06,11,Keputih,Americano,Kopi,2,18000,QRIS
+T0063,2024-03-06,14,Gubeng,Americano,Kopi,1,18000,QRIS
+T0064,2024-03-06,16,Darmo,Kopi Susu,Kopi,2,22000,QRIS
+T0065,2024-03-06,17,Gubeng,Kopi Susu,Kopi,2,22000,Tunai
+T0066,2024-03-07,15,Darmo,Kopi Susu,Kopi,1,22000,QRIS
+T0067,2024-03-07,8,Gubeng,Americano,Kopi,1,18000,QRIS
+T0068,2024-03-07,18,Darmo,Teh Tarik,Teh,1,17000,QRIS
+T0069,2024-03-07,7,Keputih,Matcha Latte,Teh,3,28000,QRIS
+T0070,2024-03-07,15,Gubeng,Kopi Susu,Kopi,1,22000,QRIS
+T0071,2024-03-07,15,Darmo,Americano,Kopi,1,18000,
+T0072,2024-03-07,16,Keputih,Kopi Susu,Kopi,1,22000,QRIS
+T0073,2024-03-07,12,Gubeng,Americano,Kopi,1,18000,QRIS
+T0074,2024-03-07,9,Darmo,Kopi Susu,Kopi,1,22000,QRIS
+T0075,2024-03-08,20,Gubeng,Roti Bakar,Makanan,1,20000,Kartu
+T0076,2024-03-08,12,Darmo,Matcha Latte,Teh,1,28000,QRIS
+T0077,2024-03-08,9,Gubeng,Croissant,Makanan,2,24000,QRIS
+T0078,2024-03-08,17,Keputih,Americano,Kopi,1,18000,Kartu
+T0079,2024-03-08,15,Keputih,Americano,Kopi,1,18000,Kartu
+T0080,2024-03-08,7,Keputih,Kopi Susu,Kopi,2,22000,Kartu
+T0081,2024-03-08,17,Gubeng,Kopi Susu,Kopi,1,22000,Kartu
+T0082,2024-03-09,15,Keputih,Americano,Kopi,1,18000,Tunai
+T0083,2024-03-09,18,Keputih,Kopi Susu,Kopi,1,22000,Kartu
+T0084,2024-03-09,15,Keputih,Teh Tarik,Teh,1,17000,QRIS
+T0085,2024-03-09,16,Darmo,Americano,Kopi,1,18000,Kartu
+T0086,2024-03-09,8,Darmo,Kopi Susu,Kopi,1,22000,QRIS
+T0087,2024-03-09,12,Darmo,Kopi Susu,Kopi,2,22000,QRIS
+T0088,2024-03-09,10,Keputih,Cappuccino,Kopi,1,25000,Kartu
+T0089,2024-03-09,9,Keputih,Cappuccino,Kopi,2,25000,QRIS
+T0090,2024-03-09,13,Gubeng,Kopi Susu,Kopi,2,22000,
+T0091,2024-03-09,10,Gubeng,Kopi Susu,Kopi,2,22000,QRIS
+T0092,2024-03-09,17,Keputih,Teh Tarik,Teh,1,17000,QRIS
+T0093,2024-03-09,19,Gubeng,Kopi Susu,Kopi,1,22000,QRIS
+T0094,2024-03-09,9,Darmo,Teh Tarik,Teh,2,17000,Tunai
+T0095,2024-03-10,12,Keputih,Kopi Susu,Kopi,2,22000,QRIS
+T0096,2024-03-10,15,Gubeng,Teh Tarik,Teh,4,17000,Tunai
+T0097,2024-03-10,18,Darmo,Kopi Susu,Kopi,1,22000,QRIS
+T0098,2024-03-10,11,Gubeng,Kopi Susu,Kopi,1,22000,Tunai
+T0099,2024-03-10,18,Keputih,Cappuccino,Kopi,2,25000,Tunai
+T0100,2024-03-10,16,Keputih,Kopi Susu,Kopi,4,22000,QRIS
+T0101,2024-03-10,8,Darmo,Teh Tarik,Teh,120,17000,Kartu
+T0102,2024-03-10,8,Keputih,Cappuccino,Kopi,2,25000,QRIS
+T0103,2024-03-10,8,Keputih,Kopi Susu,Kopi,1,22000,QRIS
+T0104,2024-03-10,12,Darmo,Matcha Latte,Teh,1,28000,QRIS
+T0105,2024-03-10,8,Darmo,Kopi Susu,Kopi,1,22000,
+T0106,2024-03-10,14,Darmo,Kopi Susu,Kopi,1,22000,QRIS
+T0107,2024-03-11,9,Darmo,Cappuccino,Kopi,1,25000,QRIS
+T0108,2024-03-11,19,Darmo,Cappuccino,Kopi,1,25000,QRIS
+T0109,2024-03-11,16,Gubeng,Cappuccino,Kopi,1,25000,QRIS
+T0110,2024-03-11,9,Keputih,Kopi Susu,Kopi,1,22000,Tunai
+T0111,2024-03-11,16,Gubeng,Americano,Kopi,2,18000,QRIS
+T0112,2024-03-11,13,Gubeng,Kopi Susu,Kopi,3,22000,QRIS
+T0113,2024-03-11,9,Gubeng,Cappuccino,Kopi,2,25000,Kartu
+T0114,2024-03-11,12,Darmo,Americano,Kopi,1,18000,Kartu
+T0115,2024-03-11,9,Gubeng,Kopi Susu,Kopi,1,22000,Kartu
+T0116,2024-03-11,8,Keputih,Americano,Kopi,1,18000,
+T0117,2024-03-12,8,Keputih,Kopi Susu,Kopi,2,22000,QRIS
+T0118,2024-03-12,14,Keputih,Kopi Susu,Kopi,2,22000,Kartu
+T0119,2024-03-12,17,Keputih,Americano,Kopi,1,18000,Kartu
+T0120,2024-03-12,8,Darmo,Americano,Kopi,1,18000,QRIS
+T0121,2024-03-12,11,Gubeng,Kopi Susu,Kopi,2,22000,Tunai
+T0122,2024-03-12,15,Darmo,Americano,Kopi,1,18000,QRIS
+T0123,2024-03-12,18,Gubeng,Americano,Kopi,3,18000,Kartu
+T0124,2024-03-12,9,Keputih,Americano,Kopi,1,18000,QRIS
+T0125,2024-03-12,11,Keputih,Kopi Susu,Kopi,1,22000,QRIS
+T0126,2024-03-13,17,Keputih,Americano,Kopi,1,18000,Tunai
+T0127,2024-03-13,12,Keputih,Croissant,Makanan,1,24000,QRIS
+T0128,2024-03-13,8,Keputih,Croissant,Makanan,1,24000,QRIS
+T0129,2024-03-13,15,Keputih,Teh Tarik,Teh,1,17000,QRIS
+T0130,2024-03-13,9,Gubeng,Cappuccino,Kopi,1,25000,QRIS
+T0131,2024-03-13,9,Gubeng,Cappuccino,Kopi,1,25000,QRIS
+T0132,2024-03-13,13,Gubeng,Kopi Susu,Kopi,2,22000,Kartu
+T0133,2024-03-13,15,Gubeng,Americano,Kopi,1,18000,QRIS
+T0134,2024-03-13,13,Darmo,Kopi Susu,Kopi,1,22000,QRIS
+T0135,2024-03-14,11,Darmo,Americano,Kopi,1,18000,Tunai
+T0136,2024-03-14,9,Keputih,Americano,Kopi,2,18000,Kartu
+T0137,2024-03-14,15,Darmo,Teh Tarik,Teh,2,17000,Kartu
+T0138,2024-03-14,10,Gubeng,Kopi Susu,Kopi,1,22000,QRIS
+T0139,2024-03-14,13,Keputih,Americano,Kopi,2,18000,QRIS
+T0140,2024-03-14,7,Gubeng,Matcha Latte,Teh,2,28000,QRIS
+T0141,2024-03-14,7,Keputih,Roti Bakar,Makanan,1,20000,
+T0142,2024-03-14,16,Gubeng,Cappuccino,Kopi,4,25000,Kartu
+T0143,2024-03-15,11,Darmo,Cappuccino,Kopi,1,25000,QRIS
+T0144,2024-03-15,8,Keputih,Cappuccino,Kopi,2,25000,Kartu
+T0145,2024-03-15,9,Darmo,Kopi Susu,Kopi,2,22000,Kartu
+T0146,2024-03-15,9,Darmo,Roti Bakar,Makanan,2,20000,QRIS
+T0147,2024-03-15,8,Gubeng,Americano,Kopi,1,18000,QRIS
+T0148,2024-03-15,19,Gubeng,Matcha Latte,Teh,1,28000,Kartu
+T0149,2024-03-15,11,Keputih,Americano,Kopi,2,18000,QRIS
+T0150,2024-03-15,16,Darmo,Matcha Latte,Teh,1,28000,Kartu
+T0151,2024-03-15,19,Keputih,Americano,Kopi,1,18000,QRIS
+T0152,2024-03-16,12,Keputih,Kopi Susu,Kopi,2,22000,
+T0153,2024-03-16,12,Darmo,Teh Tarik,Teh,1,17000,QRIS
+T0154,2024-03-16,11,Keputih,Teh Tarik,Teh,1,17000,Kartu
+T0155,2024-03-16,11,Keputih,Kopi Susu,Kopi,1,22000,Tunai
+T0156,2024-03-16,9,Keputih,Roti Bakar,Makanan,1,20000,
+T0157,2024-03-16,17,Gubeng,Cappuccino,Kopi,1,25000,QRIS
+T0158,2024-03-16,9,Keputih,Teh Tarik,Teh,1,17000,QRIS
+T0159,2024-03-16,9,Darmo,Kopi Susu,Kopi,1,22000,QRIS
+T0160,2024-03-16,12,Gubeng,Kopi Susu,Kopi,2,22000,QRIS
+T0161,2024-03-16,17,Gubeng,Americano,Kopi,1,18000,Tunai
+T0162,2024-03-16,17,Keputih,Kopi Susu,Kopi,2,22000,Tunai
+T0163,2024-03-16,9,Gubeng,Kopi Susu,Kopi,2,22000,QRIS
+T0164,2024-03-17,8,Keputih,Kopi Susu,Kopi,1,22000,Tunai
+T0165,2024-03-17,19,Keputih,Cappuccino,Kopi,1,25000,Kartu
+T0166,2024-03-17,17,Keputih,Kopi Susu,Kopi,3,22000,QRIS
+T0167,2024-03-17,15,Keputih,Roti Bakar,Makanan,4,20000,QRIS
+T0168,2024-03-17,13,Gubeng,Matcha Latte,Teh,2,28000,QRIS
+T0169,2024-03-17,12,Darmo,Roti Bakar,Makanan,3,20000,QRIS
+T0170,2024-03-17,14,Darmo,Croissant,Makanan,1,24000,Tunai
+T0171,2024-03-17,17,Keputih,Kopi Susu,Kopi,1,22000,QRIS
+T0172,2024-03-17,9,Darmo,Kopi Susu,Kopi,2,22000,QRIS
+T0173,2024-03-17,8,Gubeng,Teh Tarik,Teh,1,17000,Kartu
+T0174,2024-03-17,19,Keputih,Americano,Kopi,2,18000,QRIS
+T0175,2024-03-17,7,Gubeng,Croissant,Makanan,1,24000,QRIS
+T0176,2024-03-17,8,Keputih,Kopi Susu,Kopi,1,22000,Kartu
+T0177,2024-03-17,7,Keputih,Americano,Kopi,1,18000,Tunai
+T0178,2024-03-18,12,Darmo,Kopi Susu,Kopi,2,22000,QRIS
+T0179,2024-03-18,17,Gubeng,Kopi Susu,Kopi,2,22000,
+T0180,2024-03-18,9,Gubeng,Roti Bakar,Makanan,1,20000,QRIS
+T0181,2024-03-18,7,Gubeng,Cappuccino,Kopi,3,25000,QRIS
+T0182,2024-03-18,8,Keputih,Kopi Susu,Kopi,1,22000,Kartu
+T0183,2024-03-18,15,Keputih,Cappuccino,Kopi,3,25000,QRIS
+T0184,2024-03-18,10,Keputih,Kopi Susu,Kopi,1,22000,Tunai
+T0185,2024-03-19,16,Keputih,Americano,Kopi,3,18000,QRIS
+T0186,2024-03-19,9,Darmo,Kopi Susu,Kopi,1,22000,QRIS
+T0187,2024-03-19,10,Gubeng,Kopi Susu,Kopi,1,22000,Tunai
+T0188,2024-03-19,12,Keputih,Americano,Kopi,3,18000,QRIS
+T0189,2024-03-19,12,Keputih,Cappuccino,Kopi,1,25000,QRIS
+T0190,2024-03-19,15,Gubeng,Kopi Susu,Kopi,2,22000,QRIS
+T0191,2024-03-19,14,Darmo,Americano,Kopi,1,18000,QRIS
+T0192,2024-03-19,18,Keputih,Kopi Susu,Kopi,1,22000,Kartu
+T0193,2024-03-20,18,Keputih,Cappuccino,Kopi,1,25000,QRIS
+T0194,2024-03-20,13,Keputih,Matcha Latte,Teh,1,28000,QRIS
+T0195,2024-03-20,8,Keputih,Americano,Kopi,1,18000,QRIS
+T0196,2024-03-20,19,Darmo,Teh Tarik,Teh,3,17000,QRIS
+T0197,2024-03-20,9,Darmo,Teh Tarik,Teh,1,17000,Tunai
+T0198,2024-03-20,11,Keputih,Kopi Susu,Kopi,2,22000,Tunai
+T0199,2024-03-20,9,Darmo,Americano,Kopi,1,18000,QRIS
+T0200,2024-03-21,7,Gubeng,Matcha Latte,Teh,1,28000,QRIS
+T0201,2024-03-21,10,Gubeng,Matcha Latte,Teh,1,28000,Tunai
+T0202,2024-03-21,18,Gubeng,Americano,Kopi,1,18000,Tunai
+T0203,2024-03-21,10,Gubeng,Kopi Susu,Kopi,1,22000,QRIS
+T0204,2024-03-21,12,Darmo,Teh Tarik,Teh,1,17000,Tunai
+T0205,2024-03-21,15,Keputih,Kopi Susu,Kopi,2,22000,QRIS
+T0206,2024-03-21,7,Keputih,Matcha Latte,Teh,1,28000,Kartu
+T0207,2024-03-21,12,Keputih,Croissant,Makanan,2,24000,Tunai
+T0208,2024-03-22,12,Keputih,Americano,Kopi,2,18000,QRIS
+T0209,2024-03-22,16,Keputih,Americano,Kopi,4,18000,Tunai
+T0210,2024-03-22,14,Darmo,Cappuccino,Kopi,1,25000,QRIS
+T0211,2024-03-22,8,Gubeng,Matcha Latte,Teh,4,28000,Tunai
+T0212,2024-03-22,8,Keputih,Matcha Latte,Teh,4,28000,QRIS
+T0213,2024-03-22,9,Darmo,Croissant,Makanan,1,24000,QRIS
+T0214,2024-03-22,9,Gubeng,Americano,Kopi,1,18000,Kartu
+T0215,2024-03-22,15,Gubeng,Kopi Susu,Kopi,1,22000,QRIS
+T0216,2024-03-22,9,Darmo,Cappuccino,Kopi,2,25000,Tunai
+T0217,2024-03-23,8,Gubeng,Teh Tarik,Teh,1,17000,Kartu
+T0218,2024-03-23,19,Keputih,Kopi Susu,Kopi,1,22000,QRIS
+T0219,2024-03-23,8,Keputih,Kopi Susu,Kopi,1,22000,QRIS
+T0220,2024-03-23,18,Keputih,Croissant,Makanan,1,24000,QRIS
+T0221,2024-03-23,16,Keputih,Kopi Susu,Kopi,1,22000,QRIS
+T0222,2024-03-23,7,Gubeng,Cappuccino,Kopi,2,25000,Kartu
+T0223,2024-03-23,12,Darmo,Kopi Susu,Kopi,1,22000,Tunai
+T0224,2024-03-23,8,Gubeng,Americano,Kopi,1,18000,QRIS
+T0225,2024-03-23,7,Darmo,Teh Tarik,Teh,1,17000,QRIS
+T0226,2024-03-23,17,Gubeng,Kopi Susu,Kopi,1,22000,QRIS
+T0227,2024-03-23,8,Gubeng,Kopi Susu,Kopi,2,22000,Tunai
+T0228,2024-03-23,9,Gubeng,Americano,Kopi,1,18000,Tunai
+T0229,2024-03-24,9,Keputih,Kopi Susu,Kopi,4,22000,QRIS
+T0230,2024-03-24,8,Keputih,Roti Bakar,Makanan,3,20000,Tunai
+T0231,2024-03-24,8,Keputih,Kopi Susu,Kopi,1,22000,QRIS
+T0232,2024-03-24,8,Keputih,Kopi Susu,Kopi,2,22000,Kartu
+T0233,2024-03-24,14,Darmo,Kopi Susu,Kopi,1,22000,Kartu
+T0234,2024-03-24,9,Keputih,Kopi Susu,Kopi,2,22000,Kartu
+T0235,2024-03-24,12,Darmo,Matcha Latte,Teh,3,28000,QRIS
+T0236,2024-03-24,12,Keputih,Americano,Kopi,2,18000,QRIS
+T0237,2024-03-24,17,Darmo,Kopi Susu,Kopi,1,22000,QRIS
+T0031,2024-03-03,16,Gubeng,Americano,Kopi,1,18000,QRIS
+T0089,2024-03-09,9,Keputih,Cappuccino,Kopi,2,25000,QRIS
+T0191,2024-03-19,14,Darmo,Americano,Kopi,1,18000,QRIS

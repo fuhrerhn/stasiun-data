@@ -1,0 +1,9 @@
+# Hanya bahan yang dibutuhkan untuk membangun situs yang dikirim ke Vercel
+node_modules
+dist
+dist-local
+tools
+tests
+supabase
+docs
+.env*

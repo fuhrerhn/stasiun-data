@@ -1,0 +1,2122 @@
+[
+ {
+  "no": 1,
+  "name": "Kenalan dengan Data",
+  "about": "Kamu mulai tanpa kode sama sekali. Dua topik ini membuatmu paham seperti apa pekerjaan data, dan mengenal tabel melalui Google Sheets.",
+  "lane": "umum",
+  "optional": false,
+  "topics": [
+   {
+    "id": "kerja-data",
+    "no": "1.1",
+    "title": "Apa itu kerja data, dan tabel pertamamu di Google Sheets",
+    "out": "Menjelaskan alur dari pertanyaan, data, sampai keputusan. Mengurutkan dan menyaring tabel",
+    "hours": 3.0,
+    "needs": []
+   },
+   {
+    "id": "menghitung-di-google-she",
+    "no": "1.2",
+    "title": "Menghitung di Google Sheets",
+    "out": "Menghitung total, rata-rata, persentase, dan ringkasan per kelompok dengan pivot",
+    "hours": 2.0,
+    "needs": [
+     "1.1"
+    ]
+   }
+  ]
+ },
+ {
+  "no": 2,
+  "name": "Dasar Python",
+  "about": "Setelah mengenal tabel, kamu belajar memberi perintah kepada komputer. Tahap ini dimulai dari satu baris kode dan berakhir dengan sebuah laporan kecil buatanmu.",
+  "lane": "py",
+  "optional": false,
+  "topics": [
+   {
+    "id": "variable",
+    "no": "2.1",
+    "title": "Baris Python pertama: number, string, dan variable",
+    "out": "Menyimpan nilai, menghitung, dan mencetak hasil",
+    "hours": 2.0,
+    "needs": []
+   },
+   {
+    "id": "if",
+    "no": "2.2",
+    "title": "Memilih dengan if",
+    "out": "Membuat program yang mengambil keputusan",
+    "hours": 2.0,
+    "needs": [
+     "2.1"
+    ]
+   },
+   {
+    "id": "latihan-variable-dan-if",
+    "no": "2.3",
+    "title": "Latihan variable dan if",
+    "out": "Menulis tiga program kecil tanpa contoh",
+    "hours": 2.0,
+    "needs": [
+     "2.1",
+     "2.2"
+    ]
+   },
+   {
+    "id": "list-for",
+    "no": "2.4",
+    "title": "Banyak nilai sekaligus: list dan for loop",
+    "out": "Mengulang satu perintah untuk semua isi daftar",
+    "hours": 3.0,
+    "needs": [
+     "2.1",
+     "2.2"
+    ]
+   },
+   {
+    "id": "latihan-list-dan-for-loo",
+    "no": "2.5",
+    "title": "Latihan list dan for loop",
+    "out": "Menghitung total, mencari yang terbesar, dan menyaring",
+    "hours": 3.0,
+    "needs": [
+     "2.2",
+     "2.4"
+    ]
+   },
+   {
+    "id": "dictionary",
+    "no": "2.6",
+    "title": "Catatan berlabel: dictionary",
+    "out": "Menyimpan dan menjumlahkan data per nama",
+    "hours": 3.0,
+    "needs": [
+     "2.4"
+    ]
+   },
+   {
+    "id": "membuat-perintah-sendiri",
+    "no": "2.7",
+    "title": "Membuat perintah sendiri: function",
+    "out": "Membungkus langkah menjadi function, lalu membuat struk belanja",
+    "hours": 2.0,
+    "needs": [
+     "2.4",
+     "2.6"
+    ]
+   },
+   {
+    "id": "string-cleaning-dan-erro",
+    "no": "2.8",
+    "title": "String cleaning dan error handling",
+    "out": "Mengubah \"Rp20.000\" menjadi angka dan membaca pesan error",
+    "hours": 2.0,
+    "needs": [
+     "2.7"
+    ]
+   },
+   {
+    "id": "membaca-file-csv",
+    "no": "2.9",
+    "title": "Membaca file CSV",
+    "out": "Membuka file data dan menghitung isinya",
+    "hours": 2.0,
+    "needs": [
+     "2.6",
+     "2.7",
+     "2.8"
+    ]
+   },
+   {
+    "id": "proyek-mini-1-laporan-pe",
+    "no": "2.10",
+    "title": "Proyek mini 1: laporan penjualan kedai",
+    "out": "Dari file mentah menjadi laporan. Sekaligus tes lulus Python dasar",
+    "hours": 2.0,
+    "needs": [
+     "2.8",
+     "2.9"
+    ]
+   }
+  ]
+ },
+ {
+  "no": 3,
+  "name": "Dasar SQL",
+  "about": "Data perusahaan biasanya tersimpan di database. Di tahap ini kamu belajar bertanya kepada database, dari pertanyaan sederhana sampai menggabungkan dua tabel.",
+  "lane": "sql",
+  "optional": false,
+  "topics": [
+   {
+    "id": "bertanya-ke-database-sel",
+    "no": "3.1",
+    "title": "Bertanya ke database: SELECT, WHERE, ORDER BY",
+    "out": "Mengambil baris dan kolom yang dibutuhkan",
+    "hours": 2.0,
+    "needs": [
+     "1.1"
+    ]
+   },
+   {
+    "id": "meringkas-count-sum-grou",
+    "no": "3.2",
+    "title": "Meringkas: COUNT, SUM, GROUP BY",
+    "out": "Menjawab \"berapa per kelompok\"",
+    "hours": 2.0,
+    "needs": [
+     "1.2",
+     "3.1"
+    ]
+   },
+   {
+    "id": "menggabungkan-tabel-join",
+    "no": "3.3",
+    "title": "Menggabungkan tabel: JOIN dan NULL",
+    "out": "Menggabungkan dua tabel dan mengenali NULL",
+    "hours": 3.0,
+    "needs": [
+     "3.1",
+     "3.2"
+    ]
+   },
+   {
+    "id": "sepuluh-soal-sql-dasar",
+    "no": "3.4",
+    "title": "Sepuluh soal SQL dasar",
+    "out": "Memilih sendiri perintah yang tepat",
+    "hours": 2.0,
+    "needs": [
+     "3.2",
+     "3.3"
+    ]
+   },
+   {
+    "id": "tes-gabungan-python-dan",
+    "no": "3.5",
+    "title": "Tes gabungan Python dan SQL",
+    "out": "Tahu bagian mana yang sudah dan belum kuat",
+    "hours": 2.0,
+    "needs": [
+     "2.9",
+     "3.3"
+    ]
+   }
+  ]
+ },
+ {
+  "no": 4,
+  "name": "SQL Lanjut",
+  "about": "Pertanyaan di pekerjaan jarang selesai dengan satu perintah. Kamu akan belajar memecah pertanyaan sulit, membandingkan baris, dan memeriksa apakah angkanya benar.",
+  "lane": "sql",
+  "optional": false,
+  "topics": [
+   {
+    "id": "double-counting-jebakan",
+    "no": "4.1",
+    "title": "Double counting: jebakan saat JOIN",
+    "out": "Memeriksa jumlah baris sebelum percaya pada totalnya",
+    "hours": 2.0,
+    "needs": [
+     "3.2",
+     "3.3"
+    ]
+   },
+   {
+    "id": "query-bertahap-dengan-ct",
+    "no": "4.2",
+    "title": "Query bertahap dengan CTE",
+    "out": "Memecah pertanyaan sulit menjadi langkah kecil",
+    "hours": 3.0,
+    "needs": [
+     "3.2",
+     "3.3"
+    ]
+   },
+   {
+    "id": "peringkat-row-number-dan",
+    "no": "4.3",
+    "title": "Peringkat: ROW_NUMBER dan RANK",
+    "out": "Mengambil yang teratas di setiap kelompok",
+    "hours": 2.0,
+    "needs": [
+     "4.2"
+    ]
+   },
+   {
+    "id": "membandingkan-baris-lag",
+    "no": "4.4",
+    "title": "Membandingkan baris: LAG dan running total",
+    "out": "Menghitung perubahan antarbaris",
+    "hours": 2.0,
+    "needs": [
+     "4.3"
+    ]
+   },
+   {
+    "id": "date-functions-dan-pertu",
+    "no": "4.5",
+    "title": "Date functions dan pertumbuhan bulanan",
+    "out": "Mengelompokkan per bulan dan menghitung pertumbuhan",
+    "hours": 2.0,
+    "needs": [
+     "1.2",
+     "4.4"
+    ]
+   },
+   {
+    "id": "tes-sql-60-menit-dan-pem",
+    "no": "4.6",
+    "title": "Tes SQL 60 menit dan pembahasan",
+    "out": "Menyelesaikan 6 soal tanpa diberi tahu tekniknya",
+    "hours": 3.0,
+    "needs": [
+     "4.1",
+     "4.2",
+     "4.4",
+     "4.5"
+    ]
+   }
+  ]
+ },
+ {
+  "no": 5,
+  "name": "Pandas",
+  "about": "Kamu sudah mengenal Python dan SQL. Pandas menggabungkan keduanya, sehingga kamu bisa mengolah tabel besar dengan cara yang terasa tidak asing.",
+  "lane": "py",
+  "optional": false,
+  "topics": [
+   {
+    "id": "tabel-di-python-datafram",
+    "no": "5.1",
+    "title": "Tabel di Python: DataFrame",
+    "out": "Memilih kolom dan menyaring baris",
+    "hours": 2.0,
+    "needs": [
+     "1.1",
+     "2.9"
+    ]
+   },
+   {
+    "id": "kolom-baru-dan-groupby",
+    "no": "5.2",
+    "title": "Kolom baru dan groupby",
+    "out": "Meringkas per kelompok seperti GROUP BY",
+    "hours": 2.0,
+    "needs": [
+     "3.2",
+     "5.1"
+    ]
+   },
+   {
+    "id": "data-cleaning-missing-va",
+    "no": "5.3",
+    "title": "Data cleaning: missing value, duplicate, data type",
+    "out": "Menemukan dan memperbaiki tiga masalah data",
+    "hours": 2.0,
+    "needs": [
+     "3.3",
+     "5.1"
+    ]
+   },
+   {
+    "id": "proyek-mini-2-gabungkan",
+    "no": "5.4",
+    "title": "Proyek mini 2: gabungkan dan rapikan",
+    "out": "Merge tanpa baris berlipat, lalu tabel siap pakai",
+    "hours": 3.0,
+    "needs": [
+     "3.3",
+     "4.1",
+     "5.3"
+    ]
+   }
+  ]
+ },
+ {
+  "no": 6,
+  "name": "Membaca Data dan Grafik",
+  "about": "Setelah bisa mengolah data, kamu perlu memahami apa yang dikatakannya. Tahap ini melatihmu memilih angka dan grafik yang tidak menipu pembaca.",
+  "lane": "umum",
+  "optional": false,
+  "topics": [
+   {
+    "id": "mean-median-dan-outlier",
+    "no": "6.1",
+    "title": "Mean, median, dan outlier",
+    "out": "Memilih ringkasan yang tidak menipu",
+    "hours": 2.0,
+    "needs": [
+     "5.1"
+    ]
+   },
+   {
+    "id": "data-visualization-memil",
+    "no": "6.2",
+    "title": "Data visualization: memilih grafik yang tepat",
+    "out": "Mencocokkan pertanyaan dengan jenis grafik",
+    "hours": 2.0,
+    "needs": [
+     "6.1"
+    ]
+   },
+   {
+    "id": "membuat-grafik-dengan-py",
+    "no": "6.3",
+    "title": "Membuat grafik dengan Python",
+    "out": "Membuat grafik berjudul jelas",
+    "hours": 2.0,
+    "needs": [
+     "5.1",
+     "6.2"
+    ]
+   },
+   {
+    "id": "proyek-mini-3-eda-pada-d",
+    "no": "6.4",
+    "title": "Proyek mini 3: EDA pada dataset baru",
+    "out": "Lima langkah kerja dan lima temuan",
+    "hours": 3.0,
+    "needs": [
+     "5.3",
+     "6.1",
+     "6.3"
+    ]
+   }
+  ]
+ },
+ {
+  "no": 7,
+  "name": "Kenali Fraud",
+  "about": "Sebelum menganalisis fraud, kamu perlu mengetahui bagaimana uang berpindah dan di mana penipu masuk. Pengetahuan ini langsung digunakan di pekan berikutnya, saat kamu mulai menjawab pertanyaan tim fraud.",
+  "lane": "umum",
+  "optional": false,
+  "topics": [
+   {
+    "id": "payment-lifecycle-perjal",
+    "no": "7.1",
+    "title": "Payment lifecycle: perjalanan satu transaksi",
+    "out": "Menggambar authorization sampai settlement",
+    "hours": 2.0,
+    "needs": []
+   },
+   {
+    "id": "fraud-typology-enam-modu",
+    "no": "7.2",
+    "title": "Fraud typology: enam modus pembayaran",
+    "out": "Menjelaskan modus dan sinyalnya",
+    "hours": 2.0,
+    "needs": [
+     "7.1"
+    ]
+   },
+   {
+    "id": "kenali-dompet-digital-ta",
+    "no": "7.3",
+    "title": "Kenali dompet digital, tabelnya, dan fraud metrics",
+    "out": "Menulis enam metrik dengan rumus yang jelas",
+    "hours": 2.0,
+    "needs": [
+     "1.1",
+     "1.2",
+     "3.3",
+     "6.4",
+     "7.2"
+    ]
+   },
+   {
+    "id": "periksa-kualitas-data",
+    "no": "7.4",
+    "title": "Periksa kualitas data",
+    "out": "Menemukan masalah sebelum menghitung",
+    "hours": 3.0,
+    "needs": [
+     "5.3",
+     "7.2",
+     "7.3"
+    ]
+   }
+  ]
+ },
+ {
+  "no": 8,
+  "name": "Portofolio 1: Pusat Pantau Fraud",
+  "about": "Semua yang sudah kamu pelajari sekarang digunakan untuk satu masalah nyata. Kamu berperan sebagai analis fraud di dompet digital, menulis temuan, lalu mengubahnya menjadi dashboard yang bisa dicoba orang lain.",
+  "lane": "proyek",
+  "optional": false,
+  "topics": [
+   {
+    "id": "fraud-loss-laporan-nasab",
+    "no": "8.1",
+    "title": "Fraud loss, laporan nasabah, dan alert",
+    "out": "Menjawab delapan pertanyaan tim fraud",
+    "hours": 2.0,
+    "needs": [
+     "4.5",
+     "5.2",
+     "7.2",
+     "7.3"
+    ]
+   },
+   {
+    "id": "tulis-temuan-dan-rekomen",
+    "no": "8.2",
+    "title": "Tulis temuan dan rekomendasi",
+    "out": "Memo dua halaman untuk kepala tim fraud",
+    "hours": 2.0,
+    "needs": [
+     "6.2",
+     "7.2",
+     "7.3"
+    ]
+   },
+   {
+    "id": "dashboard-design-di-kert",
+    "no": "8.3",
+    "title": "Dashboard design di kertas",
+    "out": "Satu halaman untuk satu pertanyaan",
+    "hours": 2.0,
+    "needs": [
+     "6.2",
+     "7.3"
+    ]
+   },
+   {
+    "id": "tableau-dari-nol-halaman",
+    "no": "8.4",
+    "title": "Tableau dari nol: halaman ringkasan",
+    "out": "Halaman pertama bisa difilter",
+    "hours": 3.0,
+    "needs": [
+     "8.3"
+    ]
+   },
+   {
+    "id": "halaman-operasional",
+    "no": "8.5",
+    "title": "Halaman operasional",
+    "out": "Halaman kedua selesai",
+    "hours": 2.0,
+    "needs": [
+     "8.3",
+     "8.4"
+    ]
+   },
+   {
+    "id": "cocokkan-angka-terbitkan",
+    "no": "8.6",
+    "title": "Cocokkan angka, terbitkan, dan jelaskan",
+    "out": "Dashboard sama dengan SQL dan punya README",
+    "hours": 3.0,
+    "needs": [
+     "4.1",
+     "8.2",
+     "8.4"
+    ]
+   },
+   {
+    "id": "tes-lulus-data-analyst",
+    "no": "8.7",
+    "title": "Tes lulus data analyst",
+    "out": "Nilai minimal 80 sebelum tahap berikutnya",
+    "hours": 2.0,
+    "needs": []
+   }
+  ]
+ },
+ {
+  "no": 9,
+  "name": "Git dan Bekerja dengan AI",
+  "about": "Portofolio pertamamu sudah jadi, dan sekarang kamu belajar bekerja seperti orang di tim data. Kamu mencatat perubahan dengan Git, memeriksa hasil kerja AI dengan kritis, lalu menggunakan masukan orang lain.",
+  "lane": "umum",
+  "optional": false,
+  "topics": [
+   {
+    "id": "terminal-git-dan-github",
+    "no": "9.1",
+    "title": "Terminal, Git, dan GitHub",
+    "out": "Menyimpan proyek dan riwayatnya",
+    "hours": 2.0,
+    "needs": [
+     "8.6"
+    ]
+   },
+   {
+    "id": "memeriksa-sql-buatan-ai",
+    "no": "9.2",
+    "title": "Memeriksa SQL buatan AI",
+    "out": "Menemukan kesalahan yang tidak menimbulkan error",
+    "hours": 2.0,
+    "needs": [
+     "3.3",
+     "4.1"
+    ]
+   },
+   {
+    "id": "memeriksa-kode-python-bu",
+    "no": "9.3",
+    "title": "Memeriksa kode Python buatan AI",
+    "out": "Memperbaiki kode yang gagal pada data berantakan",
+    "hours": 2.0,
+    "needs": [
+     "2.7",
+     "2.8",
+     "5.3"
+    ]
+   },
+   {
+    "id": "terapkan-masukan-dari-or",
+    "no": "9.4",
+    "title": "Terapkan masukan dari orang luar",
+    "out": "Memperbaiki proyek dari masukan satu orang luar",
+    "hours": 3.0,
+    "needs": [
+     "8.6",
+     "9.1"
+    ]
+   }
+  ]
+ },
+ {
+  "no": 10,
+  "name": "Statistik",
+  "about": "Sampai di sini kamu bisa menghitung dan membuat grafik. Statistik menjawab pertanyaan berikutnya, yaitu apakah perbedaan yang kamu lihat itu nyata atau hanya kebetulan.",
+  "lane": "ml",
+  "optional": false,
+  "topics": [
+   {
+    "id": "peluang-dan-peluang-bers",
+    "no": "10.1",
+    "title": "Peluang dan peluang bersyarat",
+    "out": "Menghitung peluang dari tabel",
+    "hours": 2.0,
+    "needs": [
+     "1.2"
+    ]
+   },
+   {
+    "id": "bayes-theorem-dengan-con",
+    "no": "10.2",
+    "title": "Bayes' theorem dengan contoh fraud",
+    "out": "Paham mengapa alert sering salah saat fraud langka",
+    "hours": 2.0,
+    "needs": [
+     "10.1"
+    ]
+   },
+   {
+    "id": "distribusi-peluang-norma",
+    "no": "10.3",
+    "title": "Distribusi peluang: normal dan binomial",
+    "out": "Mengenali bentuk data dan peluangnya",
+    "hours": 2.0,
+    "needs": [
+     "6.1",
+     "10.1"
+    ]
+   },
+   {
+    "id": "simulasi-berapa-alert-ya",
+    "no": "10.4",
+    "title": "Simulasi: berapa alert yang false positive?",
+    "out": "Membuktikan rumus Bayes dengan program",
+    "hours": 3.0,
+    "needs": [
+     "2.7",
+     "10.2",
+     "10.3"
+    ]
+   },
+   {
+    "id": "sampling-dan-confidence",
+    "no": "10.5",
+    "title": "Sampling dan confidence interval",
+    "out": "Menulis perkiraan beserta rentangnya",
+    "hours": 2.0,
+    "needs": [
+     "10.3"
+    ]
+   },
+   {
+    "id": "hypothesis-testing-dari",
+    "no": "10.6",
+    "title": "Hypothesis testing dari nol",
+    "out": "Membaca p-value dengan benar",
+    "hours": 2.0,
+    "needs": [
+     "10.5"
+    ]
+   },
+   {
+    "id": "memilih-uji-proporsi-t-t",
+    "no": "10.7",
+    "title": "Memilih uji: proporsi, t-test, chi-square, ANOVA",
+    "out": "Mencocokkan data dengan uji",
+    "hours": 2.0,
+    "needs": [
+     "10.6"
+    ]
+   },
+   {
+    "id": "proyek-apakah-penerima-b",
+    "no": "10.8",
+    "title": "Proyek: apakah penerima baru lebih berisiko?",
+    "out": "Laporan dengan besar efek dan kapan data kurang",
+    "hours": 3.0,
+    "needs": [
+     "7.3",
+     "10.7"
+    ]
+   },
+   {
+    "id": "linear-regression",
+    "no": "10.9",
+    "title": "Linear regression",
+    "out": "Menarik garis dan membaca kemiringannya",
+    "hours": 2.0,
+    "needs": [
+     "6.1",
+     "10.5"
+    ]
+   },
+   {
+    "id": "multiple-regression-dan",
+    "no": "10.10",
+    "title": "Multiple regression dan confounder",
+    "out": "Membedakan hubungan dan sebab",
+    "hours": 2.0,
+    "needs": [
+     "10.9"
+    ]
+   },
+   {
+    "id": "latihan-membaca-regressi",
+    "no": "10.11",
+    "title": "Latihan membaca regression",
+    "out": "Menjelaskan koefisien dengan kalimat biasa",
+    "hours": 2.0,
+    "needs": [
+     "10.10"
+    ]
+   },
+   {
+    "id": "proyek-apa-yang-membuat",
+    "no": "10.12",
+    "title": "Proyek: apa yang membuat penanganan kasus lama?",
+    "out": "Model tiga faktor beserta batasannya",
+    "hours": 3.0,
+    "needs": [
+     "7.3",
+     "10.10"
+    ]
+   },
+   {
+    "id": "vector-dan-matrix",
+    "no": "10.13",
+    "title": "Vector dan matrix",
+    "out": "Menghitung banyak perkiraan sekaligus",
+    "hours": 2.0,
+    "needs": [
+     "2.4",
+     "10.9"
+    ]
+   },
+   {
+    "id": "derivative-turunan-sebag",
+    "no": "10.14",
+    "title": "Derivative (turunan) sebagai kemiringan",
+    "out": "Paham arah naik dan turun sebuah kurva",
+    "hours": 2.0,
+    "needs": [
+     "10.9"
+    ]
+   },
+   {
+    "id": "gradient-descent",
+    "no": "10.15",
+    "title": "Gradient descent",
+    "out": "Menulis cara mesin mencari garis terbaik",
+    "hours": 2.0,
+    "needs": [
+     "10.13",
+     "10.14"
+    ]
+   },
+   {
+    "id": "latihan-gabungan-statist",
+    "no": "10.16",
+    "title": "Latihan gabungan statistik",
+    "out": "Memilih alat yang tepat untuk sepuluh kasus",
+    "hours": 3.0,
+    "needs": [
+     "10.7",
+     "10.8",
+     "10.10"
+    ]
+   },
+   {
+    "id": "tes-lulus-statistik",
+    "no": "10.17",
+    "title": "Tes lulus statistik",
+    "out": "Nilai minimal 80 sebelum tahap berikutnya",
+    "hours": 2.0,
+    "needs": []
+   }
+  ]
+ },
+ {
+  "no": 11,
+  "name": "Machine Learning",
+  "about": "Dengan dasar statistik, kamu siap membuat komputer belajar dari data. Setiap pekan memiliki satu gagasan utama, dan hasilnya langsung digunakan di proyek Penyaring Transaksi.",
+  "lane": "ml",
+  "optional": false,
+  "topics": [
+   {
+    "id": "problem-framing-apa-yang",
+    "no": "11.1",
+    "title": "Problem framing: apa yang ditebak, dari data apa?",
+    "out": "Merumuskan masalah sebelum memilih model",
+    "hours": 2.0,
+    "needs": [
+     "10.9"
+    ]
+   },
+   {
+    "id": "train-test-split-dan-bas",
+    "no": "11.2",
+    "title": "Train-test split dan baseline",
+    "out": "Menguji model dengan adil",
+    "hours": 2.0,
+    "needs": [
+     "11.1"
+    ]
+   },
+   {
+    "id": "model-pertama-dengan-sci",
+    "no": "11.3",
+    "title": "Model pertama dengan scikit-learn",
+    "out": "Melatih, menilai, dan merangkai langkahnya",
+    "hours": 2.0,
+    "needs": [
+     "5.1",
+     "11.2"
+    ]
+   },
+   {
+    "id": "portofolio-2-dimulai-dat",
+    "no": "11.4",
+    "title": "Portofolio 2 dimulai: data transaksi dan batas pemakaiannya",
+    "out": "Tahu pola dasar fraud dan data pribadi yang boleh dipakai",
+    "hours": 3.0,
+    "needs": [
+     "6.4",
+     "11.2"
+    ]
+   },
+   {
+    "id": "logistic-regression",
+    "no": "11.5",
+    "title": "Logistic regression",
+    "out": "Mengubah skor menjadi peluang",
+    "hours": 2.0,
+    "needs": [
+     "10.1",
+     "10.15",
+     "11.3"
+    ]
+   },
+   {
+    "id": "confusion-matrix",
+    "no": "11.6",
+    "title": "Confusion matrix",
+    "out": "Membaca hasil tebakan dan akibatnya",
+    "hours": 2.0,
+    "needs": [
+     "11.5"
+    ]
+   },
+   {
+    "id": "precision-recall-dan-thr",
+    "no": "11.7",
+    "title": "Precision, recall, dan threshold",
+    "out": "Memilih metric dan threshold untuk fraud",
+    "hours": 2.0,
+    "needs": [
+     "11.6"
+    ]
+   },
+   {
+    "id": "portofolio-2-model-perta",
+    "no": "11.8",
+    "title": "Portofolio 2: model pertama",
+    "out": "Model logistic regression dengan catatan hasilnya",
+    "hours": 3.0,
+    "needs": [
+     "11.4",
+     "11.5",
+     "11.7"
+    ]
+   },
+   {
+    "id": "cross-validation-satu-uj",
+    "no": "11.9",
+    "title": "Cross-validation: satu ujian tidak cukup",
+    "out": "Menguji berkali-kali, termasuk dengan time-based split",
+    "hours": 2.0,
+    "needs": [
+     "11.2",
+     "11.7"
+    ]
+   },
+   {
+    "id": "data-leakage",
+    "no": "11.10",
+    "title": "Data leakage",
+    "out": "Menemukan informasi yang seharusnya belum ada",
+    "hours": 2.0,
+    "needs": [
+     "11.3",
+     "11.9"
+    ]
+   },
+   {
+    "id": "detektif-data-leakage",
+    "no": "11.11",
+    "title": "Detektif data leakage",
+    "out": "Menemukan lima data leakage",
+    "hours": 2.0,
+    "needs": [
+     "11.10"
+    ]
+   },
+   {
+    "id": "portofolio-2-nilai-ulang",
+    "no": "11.12",
+    "title": "Portofolio 2: nilai ulang model",
+    "out": "Skor yang jujur beserta daftar kesalahannya",
+    "hours": 3.0,
+    "needs": [
+     "11.4",
+     "11.9",
+     "11.10"
+    ]
+   },
+   {
+    "id": "encoding-dan-feature-sca",
+    "no": "11.13",
+    "title": "Encoding dan feature scaling",
+    "out": "Mengubah data mentah menjadi angka yang tepat",
+    "hours": 2.0,
+    "needs": [
+     "11.3"
+    ]
+   },
+   {
+    "id": "feature-engineering-dari",
+    "no": "11.14",
+    "title": "Feature engineering dari kebiasaan nasabah",
+    "out": "Membuat fitur \"tidak biasa untuk orang ini\"",
+    "hours": 2.0,
+    "needs": [
+     "5.2",
+     "7.2",
+     "11.4",
+     "11.10"
+    ]
+   },
+   {
+    "id": "latihan-feature-engineer",
+    "no": "11.15",
+    "title": "Latihan feature engineering",
+    "out": "Lima fitur tanpa data leakage",
+    "hours": 2.0,
+    "needs": [
+     "11.14"
+    ]
+   },
+   {
+    "id": "portofolio-2-tambah-fitu",
+    "no": "11.16",
+    "title": "Portofolio 2: tambah fitur",
+    "out": "Mengukur manfaat setiap fitur",
+    "hours": 3.0,
+    "needs": [
+     "11.13",
+     "11.14"
+    ]
+   },
+   {
+    "id": "decision-tree",
+    "no": "11.17",
+    "title": "Decision tree",
+    "out": "Membaca dan membuat decision tree",
+    "hours": 2.0,
+    "needs": [
+     "11.7",
+     "11.13"
+    ]
+   },
+   {
+    "id": "overfitting-menghafal-at",
+    "no": "11.18",
+    "title": "Overfitting: menghafal atau memahami?",
+    "out": "Mengenali model yang menghafal",
+    "hours": 2.0,
+    "needs": [
+     "11.9",
+     "11.17"
+    ]
+   },
+   {
+    "id": "random-forest-gabungan-b",
+    "no": "11.19",
+    "title": "Random forest: gabungan banyak tree",
+    "out": "Tahu mengapa banyak suara lebih baik",
+    "hours": 2.0,
+    "needs": [
+     "11.18"
+    ]
+   },
+   {
+    "id": "portofolio-2-bandingkan",
+    "no": "11.20",
+    "title": "Portofolio 2: bandingkan tiga model",
+    "out": "Memilih dengan alasan, bukan hanya skor",
+    "hours": 3.0,
+    "needs": [
+     "11.5",
+     "11.19"
+    ]
+   },
+   {
+    "id": "cara-kerja-gradient-boos",
+    "no": "11.21",
+    "title": "Cara kerja gradient boosting",
+    "out": "Paham mengapa boosting kuat",
+    "hours": 2.0,
+    "needs": [
+     "11.19"
+    ]
+   },
+   {
+    "id": "lightgbm-dan-early-stopp",
+    "no": "11.22",
+    "title": "LightGBM dan early stopping",
+    "out": "Melatih tanpa kebablasan",
+    "hours": 2.0,
+    "needs": [
+     "11.21"
+    ]
+   },
+   {
+    "id": "hyperparameter-tuning",
+    "no": "11.23",
+    "title": "Hyperparameter tuning",
+    "out": "Tuning dengan ruang kecil",
+    "hours": 2.0,
+    "needs": [
+     "11.9",
+     "11.22"
+    ]
+   },
+   {
+    "id": "portofolio-2-pilih-model",
+    "no": "11.24",
+    "title": "Portofolio 2: pilih model final",
+    "out": "Catatan keputusan satu halaman",
+    "hours": 3.0,
+    "needs": [
+     "11.23"
+    ]
+   },
+   {
+    "id": "explainability-dengan-sh",
+    "no": "11.25",
+    "title": "Explainability dengan SHAP",
+    "out": "Memberi alasan untuk satu keputusan",
+    "hours": 2.0,
+    "needs": [
+     "11.22"
+    ]
+   },
+   {
+    "id": "unsupervised-learning-k",
+    "no": "11.26",
+    "title": "Unsupervised learning: K-Means dan PCA",
+    "out": "Mengelompokkan dan meringkas data",
+    "hours": 2.0,
+    "needs": [
+     "10.13",
+     "11.13"
+    ]
+   },
+   {
+    "id": "model-card",
+    "no": "11.27",
+    "title": "Model card",
+    "out": "Menulis kegunaan dan batasan model",
+    "hours": 2.0,
+    "needs": [
+     "11.25"
+    ]
+   },
+   {
+    "id": "portofolio-2-jelaskan-li",
+    "no": "11.28",
+    "title": "Portofolio 2: jelaskan lima keputusan",
+    "out": "Alasan yang dipahami pemeriksa",
+    "hours": 3.0,
+    "needs": [
+     "11.25",
+     "11.27"
+    ]
+   },
+   {
+    "id": "tes-lulus-machine-learni",
+    "no": "11.29",
+    "title": "Tes lulus machine learning",
+    "out": "Nilai minimal 80 sebelum tahap berikutnya",
+    "hours": 2.0,
+    "needs": []
+   }
+  ]
+ },
+ {
+  "no": 12,
+  "name": "Fraud dan Keuangan",
+  "about": "Inilah keahlian utamamu. Kamu akan memahami bagaimana uang bergerak, bagaimana penipu bekerja, apa aturannya, dan bagaimana mengambil keputusan yang menguntungkan sekaligus adil.",
+  "lane": "umum",
+  "optional": false,
+  "topics": [
+   {
+    "id": "latihan-ikuti-uang-dan-t",
+    "no": "12.1",
+    "title": "Latihan: ikuti uang dan temukan modusnya",
+    "out": "Menjelaskan alur dan modus dari lima kasus baru",
+    "hours": 2.0,
+    "needs": [
+     "7.1",
+     "7.2"
+    ]
+   },
+   {
+    "id": "financial-statements-mem",
+    "no": "12.2",
+    "title": "Financial statements: membaca laporan keuangan",
+    "out": "Paham aset, utang, laba, dan arus kas",
+    "hours": 2.0,
+    "needs": [
+     "1.2"
+    ]
+   },
+   {
+    "id": "financial-statement-frau",
+    "no": "12.3",
+    "title": "Financial statement fraud",
+    "out": "Mengenali tanda pendapatan palsu",
+    "hours": 2.0,
+    "needs": [
+     "12.2"
+    ]
+   },
+   {
+    "id": "periksa-angka-dengan-ben",
+    "no": "12.4",
+    "title": "Periksa angka dengan Benford's law",
+    "out": "Menemukan angka yang tidak wajar",
+    "hours": 3.0,
+    "needs": [
+     "10.3",
+     "12.3"
+    ]
+   },
+   {
+    "id": "latihan-dari-modus-ke-si",
+    "no": "12.5",
+    "title": "Latihan: dari modus ke sinyal data",
+    "out": "Menulis sinyal yang bisa dicari dengan SQL untuk setiap modus",
+    "hours": 2.0,
+    "needs": [
+     "3.2",
+     "7.2",
+     "7.3"
+    ]
+   },
+   {
+    "id": "internal-control-mencega",
+    "no": "12.6",
+    "title": "Internal control: mencegah dan mendeteksi",
+    "out": "Menempatkan kontrol di alur pembayaran",
+    "hours": 2.0,
+    "needs": [
+     "7.1",
+     "7.2"
+    ]
+   },
+   {
+    "id": "fraud-risk-assessment",
+    "no": "12.7",
+    "title": "Fraud risk assessment",
+    "out": "Memberi nilai kemungkinan, dampak, dan residual risk",
+    "hours": 2.0,
+    "needs": [
+     "12.6"
+    ]
+   },
+   {
+    "id": "aturan-ojk-dan-risk-asse",
+    "no": "12.8",
+    "title": "Aturan OJK dan risk assessment dompet digital",
+    "out": "Tabel risiko lengkap yang merujuk aturan",
+    "hours": 3.0,
+    "needs": [
+     "12.7"
+    ]
+   },
+   {
+    "id": "money-laundering-tiga-ta",
+    "no": "12.9",
+    "title": "Money laundering: tiga tahapnya",
+    "out": "Menjelaskan placement, layering, dan integration",
+    "hours": 2.0,
+    "needs": [
+     "7.1"
+    ]
+   },
+   {
+    "id": "kyc-mengenal-nasabah",
+    "no": "12.10",
+    "title": "KYC: mengenal nasabah",
+    "out": "Menentukan tingkat risiko nasabah",
+    "hours": 2.0,
+    "needs": [
+     "12.9"
+    ]
+   },
+   {
+    "id": "red-flags-tanda-transaks",
+    "no": "12.11",
+    "title": "Red flags: tanda transaksi mencurigakan",
+    "out": "Mengenali structuring dan mule account",
+    "hours": 2.0,
+    "needs": [
+     "7.2",
+     "12.9"
+    ]
+   },
+   {
+    "id": "portofolio-3-dimulai-rul",
+    "no": "12.12",
+    "title": "Portofolio 3 dimulai: rule untuk mule account",
+    "out": "Lima rule SQL, daftar kasus, dan ringkasannya",
+    "hours": 3.0,
+    "needs": [
+     "4.4",
+     "12.10",
+     "12.11"
+    ]
+   },
+   {
+    "id": "imbalanced-data-dan-resa",
+    "no": "12.13",
+    "title": "Imbalanced data dan resampling",
+    "out": "Memilih cara dan tahu efek sampingnya",
+    "hours": 2.0,
+    "needs": [
+     "7.2",
+     "11.7"
+    ]
+   },
+   {
+    "id": "calibration-skor-yang-bi",
+    "no": "12.14",
+    "title": "Calibration: skor yang bisa dipercaya",
+    "out": "Memperbaiki skor supaya bisa dihitung",
+    "hours": 2.0,
+    "needs": [
+     "12.13"
+    ]
+   },
+   {
+    "id": "bandingkan-tiga-strategi",
+    "no": "12.15",
+    "title": "Bandingkan tiga strategi",
+    "out": "Memilih yang paling sederhana dan bebas data leakage",
+    "hours": 2.0,
+    "needs": [
+     "11.10",
+     "12.13"
+    ]
+   },
+   {
+    "id": "portofolio-2-calibrated",
+    "no": "12.16",
+    "title": "Portofolio 2: calibrated model",
+    "out": "Model versi dua",
+    "hours": 3.0,
+    "needs": [
+     "12.14"
+    ]
+   },
+   {
+    "id": "anomaly-detection",
+    "no": "12.17",
+    "title": "Anomaly detection",
+    "out": "Deteksi tanpa label, sampai Isolation Forest",
+    "hours": 2.0,
+    "needs": [
+     "6.1",
+     "11.17"
+    ]
+   },
+   {
+    "id": "rule-engine-yang-bisa-di",
+    "no": "12.18",
+    "title": "Rule engine yang bisa dirawat",
+    "out": "Menulis rule, pemilik, dan tanggal tinjau",
+    "hours": 2.0,
+    "needs": [
+     "7.2"
+    ]
+   },
+   {
+    "id": "ukur-setiap-rule",
+    "no": "12.19",
+    "title": "Ukur setiap rule",
+    "out": "Memutuskan simpan, perbaiki, atau matikan",
+    "hours": 2.0,
+    "needs": [
+     "11.7",
+     "12.18"
+    ]
+   },
+   {
+    "id": "portofolio-2-gabungkan-r",
+    "no": "12.20",
+    "title": "Portofolio 2: gabungkan rule dan model",
+    "out": "Satu alur keputusan",
+    "hours": 3.0,
+    "needs": [
+     "12.14",
+     "12.17",
+     "12.18"
+    ]
+   },
+   {
+    "id": "expected-cost-biaya-seti",
+    "no": "12.21",
+    "title": "Expected cost: biaya setiap kesalahan",
+    "out": "Menghitung perkiraan kerugian",
+    "hours": 2.0,
+    "needs": [
+     "11.6",
+     "12.14"
+    ]
+   },
+   {
+    "id": "threshold-dan-review-cap",
+    "no": "12.22",
+    "title": "Threshold dan review capacity",
+    "out": "Memilih threshold yang sanggup ditangani",
+    "hours": 2.0,
+    "needs": [
+     "11.7",
+     "12.21"
+    ]
+   },
+   {
+    "id": "case-investigation-dan-t",
+    "no": "12.23",
+    "title": "Case investigation dan tiga skenario",
+    "out": "Keputusan yang tahan terhadap asumsi",
+    "hours": 2.0,
+    "needs": [
+     "12.12",
+     "12.22"
+    ]
+   },
+   {
+    "id": "portofolio-2-selesai-kep",
+    "no": "12.24",
+    "title": "Portofolio 2 selesai: keputusan akhir",
+    "out": "Grafik kerugian dicegah dan nasabah terganggu",
+    "hours": 3.0,
+    "needs": [
+     "12.22",
+     "12.23"
+    ]
+   },
+   {
+    "id": "pd-dan-credit-scorecard",
+    "no": "12.25",
+    "title": "PD dan credit scorecard",
+    "out": "Membuat scorecard sederhana",
+    "hours": 2.0,
+    "needs": [
+     "11.5"
+    ]
+   },
+   {
+    "id": "expected-loss-pd-lgd-ead",
+    "no": "12.26",
+    "title": "Expected loss: PD, LGD, EAD",
+    "out": "Menghitung kerugian satu pinjaman",
+    "hours": 2.0,
+    "needs": [
+     "12.21",
+     "12.25"
+    ]
+   },
+   {
+    "id": "fairness-dan-stabilitas",
+    "no": "12.27",
+    "title": "Fairness dan stabilitas skor",
+    "out": "Memeriksa perbedaan kelompok, Gini, dan PSI",
+    "hours": 2.0,
+    "needs": [
+     "11.7",
+     "12.25"
+    ]
+   },
+   {
+    "id": "proyek-credit-scorecard",
+    "no": "12.28",
+    "title": "Proyek: credit scorecard dan stress test",
+    "out": "Scorecard, model validation, dan stress test sederhana",
+    "hours": 3.0,
+    "needs": [
+     "12.26",
+     "12.27"
+    ]
+   },
+   {
+    "id": "graph-akun-yang-saling-t",
+    "no": "12.29",
+    "title": "Graph: akun yang saling terhubung",
+    "out": "Mengenali bentuk bintang, rantai, dan lingkaran",
+    "hours": 2.0,
+    "needs": [
+     "12.11"
+    ]
+   },
+   {
+    "id": "graph-features-tanpa-dat",
+    "no": "12.30",
+    "title": "Graph features tanpa data leakage",
+    "out": "Menghitung hubungan hanya dari masa lalu",
+    "hours": 2.0,
+    "needs": [
+     "11.10",
+     "12.29"
+    ]
+   },
+   {
+    "id": "bandingkan-rule-model-da",
+    "no": "12.31",
+    "title": "Bandingkan rule, model, dan graph",
+    "out": "Tahu tambahan tangkapan dari tiap cara",
+    "hours": 2.0,
+    "needs": [
+     "8.6",
+     "11.7",
+     "11.27",
+     "12.29"
+    ]
+   },
+   {
+    "id": "portofolio-3-selesai-pel",
+    "no": "12.32",
+    "title": "Portofolio 3 selesai: Pelacak Rekening Penampung",
+    "out": "Siap ditunjukkan ke perekrut",
+    "hours": 3.0,
+    "needs": [
+     "12.22",
+     "12.30"
+    ]
+   },
+   {
+    "id": "tes-lulus-fraud-dan-keua",
+    "no": "12.33",
+    "title": "Tes lulus fraud dan keuangan",
+    "out": "Nilai minimal 80 sebelum tahap berikutnya",
+    "hours": 2.0,
+    "needs": []
+   }
+  ]
+ },
+ {
+  "no": 13,
+  "name": "Karier Fraud",
+  "about": "Kamu sudah memiliki tiga proyek. Sekarang kamu berlatih menceritakannya, menjawab studi kasus, dan melamar posisi fraud serta risiko.",
+  "lane": "proyek",
+  "optional": false,
+  "topics": [
+   {
+    "id": "cerita-proyek-dalam-30-d",
+    "no": "13.1",
+    "title": "Cerita proyek dalam 30 detik, 2 menit, 10 menit",
+    "out": "Punya tiga versi cerita",
+    "hours": 2.0,
+    "needs": [
+     "12.22"
+    ]
+   },
+   {
+    "id": "studi-kasus-fraud-lisan",
+    "no": "13.2",
+    "title": "Studi kasus fraud lisan",
+    "out": "Menjawab dengan susunan yang jelas",
+    "hours": 2.0,
+    "needs": [
+     "12.7",
+     "13.1"
+    ]
+   },
+   {
+    "id": "tes-sql-dan-statistik-ca",
+    "no": "13.3",
+    "title": "Tes SQL dan statistik campuran",
+    "out": "Lima soal dalam 45 menit",
+    "hours": 2.0,
+    "needs": [
+     "4.3",
+     "10.7"
+    ]
+   },
+   {
+    "id": "presentasikan-proyek-kep",
+    "no": "13.4",
+    "title": "Presentasikan proyek kepada orang lain",
+    "out": "Menjelaskan proyek dan memperbaikinya dari pertanyaan pendengar",
+    "hours": 3.0,
+    "needs": [
+     "13.1"
+    ]
+   }
+  ]
+ },
+ {
+  "no": 14,
+  "name": "Eksperimen dan Peramalan",
+  "about": "Perusahaan selalu ingin tahu apakah sebuah perubahan berhasil dan apa yang akan terjadi pekan depan. Tahap ini memberimu cara menjawab keduanya dengan bukti.",
+  "lane": "umum",
+  "optional": false,
+  "topics": [
+   {
+    "id": "funnel-dan-retention",
+    "no": "14.1",
+    "title": "Funnel dan retention",
+    "out": "Menemukan langkah terlemah",
+    "hours": 2.0,
+    "needs": [
+     "7.3"
+    ]
+   },
+   {
+    "id": "a-b-test-cara-membuktika",
+    "no": "14.2",
+    "title": "A/B test: cara membuktikan perubahan",
+    "out": "Merancang pembagian acak dan metriknya",
+    "hours": 2.0,
+    "needs": [
+     "10.6",
+     "10.10"
+    ]
+   },
+   {
+    "id": "sample-size-berapa-orang",
+    "no": "14.3",
+    "title": "Sample size: berapa orang yang dibutuhkan?",
+    "out": "Menghitung sampel dan lama tes",
+    "hours": 2.0,
+    "needs": [
+     "10.8",
+     "14.2"
+    ]
+   },
+   {
+    "id": "rancangan-verifikasi-tam",
+    "no": "14.4",
+    "title": "Rancangan: verifikasi tambahan",
+    "out": "Eksperimen untuk mengurangi fraud",
+    "hours": 3.0,
+    "needs": [
+     "7.2",
+     "14.1",
+     "14.2",
+     "14.3"
+    ]
+   },
+   {
+    "id": "membaca-hasil-a-b-test",
+    "no": "14.5",
+    "title": "Membaca hasil A/B test",
+    "out": "Memeriksa pembagian dan intervalnya",
+    "hours": 2.0,
+    "needs": [
+     "10.5",
+     "14.3"
+    ]
+   },
+   {
+    "id": "peeking-dan-multiple-tes",
+    "no": "14.6",
+    "title": "Peeking dan multiple testing",
+    "out": "Menghindari temuan palsu",
+    "hours": 2.0,
+    "needs": [
+     "14.5"
+    ]
+   },
+   {
+    "id": "business-case-hitung-unt",
+    "no": "14.7",
+    "title": "Business case: hitung untung rugi",
+    "out": "Membandingkan dua pilihan",
+    "hours": 2.0,
+    "needs": [
+     "12.21",
+     "14.5"
+    ]
+   },
+   {
+    "id": "laporan-keputusan",
+    "no": "14.8",
+    "title": "Laporan keputusan",
+    "out": "Laporan tiga halaman",
+    "hours": 3.0,
+    "needs": [
+     "14.6",
+     "14.7"
+    ]
+   },
+   {
+    "id": "time-series-dan-naive-fo",
+    "no": "14.9",
+    "title": "Time series dan naive forecast",
+    "out": "Membuat baseline forecast",
+    "hours": 2.0,
+    "needs": [
+     "4.5",
+     "6.1",
+     "11.2"
+    ]
+   },
+   {
+    "id": "forecasting-dengan-lag-f",
+    "no": "14.10",
+    "title": "Forecasting dengan lag features",
+    "out": "Memakai machine learning untuk ramalan",
+    "hours": 2.0,
+    "needs": [
+     "11.9",
+     "14.9"
+    ]
+   },
+   {
+    "id": "kapan-forecast-gagal",
+    "no": "14.11",
+    "title": "Kapan forecast gagal",
+    "out": "Menjelaskan hari yang meleset jauh",
+    "hours": 2.0,
+    "needs": [
+     "14.10"
+    ]
+   },
+   {
+    "id": "proyek-forecast-jumlah-a",
+    "no": "14.12",
+    "title": "Proyek: forecast jumlah alert",
+    "out": "Meramal jumlah alert untuk mengatur tim",
+    "hours": 3.0,
+    "needs": [
+     "12.22",
+     "14.10"
+    ]
+   }
+  ]
+ },
+ {
+  "no": 15,
+  "name": "Model ke Dunia Nyata",
+  "about": "Model yang hanya hidup di laptop belum berguna bagi orang lain. Kamu akan belajar merapikan kode, menjadikannya layanan, dan memantaunya.",
+  "lane": "ml",
+  "optional": false,
+  "topics": [
+   {
+    "id": "project-structure-dari-n",
+    "no": "15.1",
+    "title": "Project structure: dari notebook ke kode rapi",
+    "out": "Memindahkan kode ke file terpisah",
+    "hours": 2.0,
+    "needs": [
+     "2.7",
+     "11.3"
+    ]
+   },
+   {
+    "id": "unit-test-untuk-kode-dat",
+    "no": "15.2",
+    "title": "Unit test untuk kode data",
+    "out": "Menulis tes yang menangkap kesalahan",
+    "hours": 2.0,
+    "needs": [
+     "11.10",
+     "15.1"
+    ]
+   },
+   {
+    "id": "pull-request-dan-ci-cd",
+    "no": "15.3",
+    "title": "Pull request dan CI/CD",
+    "out": "Tes berjalan setiap ada perubahan",
+    "hours": 2.0,
+    "needs": [
+     "9.1",
+     "15.2"
+    ]
+   },
+   {
+    "id": "reproducibility-training",
+    "no": "15.4",
+    "title": "Reproducibility: training dengan satu perintah",
+    "out": "Hasil sama setiap kali, berjalan terjadwal",
+    "hours": 3.0,
+    "needs": [
+     "15.1",
+     "15.3"
+    ]
+   },
+   {
+    "id": "apa-itu-api",
+    "no": "15.5",
+    "title": "Apa itu API",
+    "out": "Membaca dan mengirim permintaan",
+    "hours": 2.0,
+    "needs": [
+     "15.1"
+    ]
+   },
+   {
+    "id": "layanan-skor-dengan-fast",
+    "no": "15.6",
+    "title": "Layanan skor dengan FastAPI",
+    "out": "Memberi skor, alasan, dan menolak input salah",
+    "hours": 2.0,
+    "needs": [
+     "11.25",
+     "15.5"
+    ]
+   },
+   {
+    "id": "docker-jalan-di-komputer",
+    "no": "15.7",
+    "title": "Docker: jalan di komputer mana pun",
+    "out": "Membungkus layanan beserta database-nya",
+    "hours": 2.0,
+    "needs": [
+     "15.6"
+    ]
+   },
+   {
+    "id": "layanan-skor-fraud-dari",
+    "no": "15.8",
+    "title": "Layanan skor fraud, dari laptop ke cloud",
+    "out": "Jalan dari komputer kosong, biayanya terkendali",
+    "hours": 3.0,
+    "needs": [
+     "15.5",
+     "15.7"
+    ]
+   },
+   {
+    "id": "model-registry-dan-rollb",
+    "no": "15.9",
+    "title": "Model registry dan rollback",
+    "out": "Prosedur yang bisa dijalankan saat panik",
+    "hours": 2.0,
+    "needs": [
+     "15.4"
+    ]
+   },
+   {
+    "id": "data-drift-dan-concept-d",
+    "no": "15.10",
+    "title": "Data drift dan concept drift",
+    "out": "Memantau perubahan data",
+    "hours": 2.0,
+    "needs": [
+     "12.27"
+    ]
+   },
+   {
+    "id": "alert-threshold",
+    "no": "15.11",
+    "title": "Alert threshold",
+    "out": "Alert yang tidak diabaikan",
+    "hours": 2.0,
+    "needs": [
+     "15.10"
+    ]
+   },
+   {
+    "id": "pantau-model-fraud",
+    "no": "15.12",
+    "title": "Pantau model fraud",
+    "out": "Halaman pemantauan sederhana",
+    "hours": 3.0,
+    "needs": [
+     "8.4",
+     "15.9",
+     "15.10"
+    ]
+   }
+  ]
+ },
+ {
+  "no": 16,
+  "name": "AI Engineer",
+  "about": "Setelah mampu menjalankan model sendiri, kamu belajar membangun aplikasi dengan LLM. Semuanya digunakan untuk satu tujuan, yaitu membantu pemeriksa memahami kasus fraud lebih cepat.",
+  "lane": "ml",
+  "optional": true,
+  "topics": [
+   {
+    "id": "neural-network-neuron-la",
+    "no": "16.1",
+    "title": "Neural network: neuron, layer, dan loss",
+    "out": "Menghitung satu putaran belajar dengan tangan",
+    "hours": 2.0,
+    "needs": [
+     "10.13",
+     "10.15",
+     "11.5"
+    ]
+   },
+   {
+    "id": "melatih-jaringan-dengan",
+    "no": "16.2",
+    "title": "Melatih jaringan dengan PyTorch di Colab",
+    "out": "Menulis training loop dan mengenal model urutan transaksi",
+    "hours": 2.0,
+    "needs": [
+     "11.18",
+     "11.22",
+     "16.1"
+    ]
+   },
+   {
+    "id": "token-attention-dan-tran",
+    "no": "16.3",
+    "title": "Token, attention, dan transformer",
+    "out": "Menjelaskan cara model bahasa memilih kata berikutnya",
+    "hours": 2.0,
+    "needs": [
+     "16.1"
+    ]
+   },
+   {
+    "id": "text-classification-kelu",
+    "no": "16.4",
+    "title": "Text classification: keluhan nasabah",
+    "out": "Membandingkan TF-IDF dan model terlatih",
+    "hours": 3.0,
+    "needs": [
+     "11.3",
+     "11.7",
+     "16.2"
+    ]
+   },
+   {
+    "id": "llm-model-token-dan-biay",
+    "no": "16.5",
+    "title": "LLM: model, token, dan biaya",
+    "out": "Menghitung biaya sebelum membangun",
+    "hours": 2.0,
+    "needs": [
+     "16.3"
+    ]
+   },
+   {
+    "id": "prompt-engineering",
+    "no": "16.6",
+    "title": "Prompt engineering",
+    "out": "Menulis peran, konteks, contoh, dan batasan",
+    "hours": 2.0,
+    "needs": [
+     "16.5"
+    ]
+   },
+   {
+    "id": "structured-output-lewat",
+    "no": "16.7",
+    "title": "Structured output melalui API",
+    "out": "Mendapat JSON yang selalu sesuai bentuk",
+    "hours": 2.0,
+    "needs": [
+     "15.5",
+     "16.6"
+    ]
+   },
+   {
+    "id": "ringkas-case-report",
+    "no": "16.8",
+    "title": "Ringkas case report",
+    "out": "Program yang meringkas 20 kasus buatan",
+    "hours": 3.0,
+    "needs": [
+     "11.4",
+     "12.12",
+     "16.7"
+    ]
+   },
+   {
+    "id": "embedding-dan-vector-sea",
+    "no": "16.9",
+    "title": "Embedding dan vector search",
+    "out": "Mencari dokumen yang mirip artinya",
+    "hours": 2.0,
+    "needs": [
+     "10.13",
+     "16.4"
+    ]
+   },
+   {
+    "id": "rag-menjawab-dari-dokume",
+    "no": "16.10",
+    "title": "RAG: menjawab dari dokumenmu",
+    "out": "Memotong dokumen, mencari, dan mengutip",
+    "hours": 2.0,
+    "needs": [
+     "16.6",
+     "16.9"
+    ]
+   },
+   {
+    "id": "retrieval-evaluation",
+    "no": "16.11",
+    "title": "Retrieval evaluation",
+    "out": "Menguji ukuran potongan dan pengurutan ulang",
+    "hours": 2.0,
+    "needs": [
+     "11.7",
+     "16.10"
+    ]
+   },
+   {
+    "id": "portofolio-4-dimulai-tan",
+    "no": "16.12",
+    "title": "Portofolio 4 dimulai: tanya jawab aturan anti-fraud",
+    "out": "Jawaban selalu menyebut pasalnya",
+    "hours": 3.0,
+    "needs": [
+     "12.8",
+     "16.10",
+     "16.11"
+    ]
+   },
+   {
+    "id": "golden-set-dan-llm-evalu",
+    "no": "16.13",
+    "title": "Golden set dan LLM evaluation",
+    "out": "Mengukur mutu jawaban, bukan menebak",
+    "hours": 2.0,
+    "needs": [
+     "16.10"
+    ]
+   },
+   {
+    "id": "prompt-injection-dan-ai",
+    "no": "16.14",
+    "title": "Prompt injection dan AI guardrails",
+    "out": "Menangkal prompt injection dan menyaring data pribadi",
+    "hours": 2.0,
+    "needs": [
+     "11.4",
+     "16.10"
+    ]
+   },
+   {
+    "id": "serang-asistenmu-sendiri",
+    "no": "16.15",
+    "title": "Serang asistenmu sendiri",
+    "out": "Menemukan dan menutup lima celah",
+    "hours": 2.0,
+    "needs": [
+     "16.14"
+    ]
+   },
+   {
+    "id": "portofolio-4-laporan-mut",
+    "no": "16.16",
+    "title": "Portofolio 4: laporan mutu asisten",
+    "out": "Skor sebelum dan sesudah perbaikan",
+    "hours": 3.0,
+    "needs": [
+     "16.13"
+    ]
+   },
+   {
+    "id": "tool-use-memberi-alat-ke",
+    "no": "16.17",
+    "title": "Tool use: memberi alat kepada model",
+    "out": "Model memilih fungsi, program yang menjalankan",
+    "hours": 2.0,
+    "needs": [
+     "2.7",
+     "16.7"
+    ]
+   },
+   {
+    "id": "ai-agent-alur-dan-memory",
+    "no": "16.18",
+    "title": "AI agent: alur dan memory",
+    "out": "Merancang langkah, batas, dan multi-agent",
+    "hours": 2.0,
+    "needs": [
+     "16.14",
+     "16.17"
+    ]
+   },
+   {
+    "id": "mcp-dan-human-in-the-loo",
+    "no": "16.19",
+    "title": "MCP dan human-in-the-loop",
+    "out": "Menyambung alat dan berhenti sebelum tindakan berisiko",
+    "hours": 2.0,
+    "needs": [
+     "12.23",
+     "16.18"
+    ]
+   },
+   {
+    "id": "portofolio-4-ai-agent-pe",
+    "no": "16.20",
+    "title": "Portofolio 4: AI agent pemeriksa transaksi",
+    "out": "Mengumpulkan bukti dari SQL, rule, dan graph",
+    "hours": 3.0,
+    "needs": [
+     "12.30",
+     "16.18",
+     "16.19"
+    ]
+   },
+   {
+    "id": "observability-mutu-biaya",
+    "no": "16.21",
+    "title": "Observability: mutu, biaya, dan latency",
+    "out": "Menemukan sebab jawaban buruk atau mahal",
+    "hours": 2.0,
+    "needs": [
+     "15.10",
+     "16.5"
+    ]
+   },
+   {
+    "id": "rag-prompt-atau-fine-tun",
+    "no": "16.22",
+    "title": "RAG, prompt, atau fine-tuning?",
+    "out": "Memilih cara dengan alasan, termasuk model kecil",
+    "hours": 2.0,
+    "needs": [
+     "16.10",
+     "16.13"
+    ]
+   },
+   {
+    "id": "ai-governance",
+    "no": "16.23",
+    "title": "AI governance",
+    "out": "Menulis batas, tanggung jawab, dan cara banding",
+    "hours": 2.0,
+    "needs": [
+     "12.7",
+     "12.27",
+     "16.14"
+    ]
+   },
+   {
+    "id": "portofolio-4-selesai-asi",
+    "no": "16.24",
+    "title": "Portofolio 4 selesai: Asisten Investigasi",
+    "out": "Berjalan di Docker dan terpantau",
+    "hours": 3.0,
+    "needs": [
+     "15.7",
+     "16.21",
+     "16.22"
+    ]
+   },
+   {
+    "id": "tes-lulus-ai-engineer",
+    "no": "16.25",
+    "title": "Tes lulus AI engineer",
+    "out": "Nilai minimal 80 sebelum tahap berikutnya",
+    "hours": 2.0,
+    "needs": []
+   }
+  ]
+ },
+ {
+  "no": 17,
+  "name": "Capstone",
+  "about": "Semua proyekmu bertemu menjadi satu sistem. Di akhir tahap ini, orang lain bisa mencoba dan memahami hasil kerjamu selama hampir setahun.",
+  "lane": "proyek",
+  "optional": true,
+  "topics": [
+   {
+    "id": "gambar-sistem-dan-nilai",
+    "no": "17.1",
+    "title": "Gambar sistem dan nilai bisnisnya",
+    "out": "Menjelaskan perjalanan transaksi dan manfaat bersih",
+    "hours": 2.0,
+    "needs": [
+     "12.22",
+     "14.7",
+     "15.6",
+     "15.10"
+    ]
+   },
+   {
+    "id": "satukan-model-rule-dan-a",
+    "no": "17.2",
+    "title": "Satukan model, rule, dan asisten",
+    "out": "Transaksi masuk, keputusan dan alasannya keluar",
+    "hours": 2.0,
+    "needs": [
+     "15.3",
+     "15.7",
+     "16.21",
+     "16.23"
+    ]
+   },
+   {
+    "id": "simulasi-wawancara-ranca",
+    "no": "17.3",
+    "title": "Simulasi wawancara rancangan sistem",
+    "out": "Menjawab 45 menit",
+    "hours": 2.0,
+    "needs": [
+     "13.1",
+     "15.6"
+    ]
+   },
+   {
+    "id": "portofolio-5-dirilis-dan",
+    "no": "17.4",
+    "title": "Portofolio 5 dirilis dan dipresentasikan",
+    "out": "Orang lain bisa mencobanya",
+    "hours": 3.0,
+    "needs": [
+     "15.7"
+    ]
+   },
+   {
+    "id": "evaluasi-akhir-dan-renca",
+    "no": "17.5",
+    "title": "Evaluasi akhir dan rencana berikutnya",
+    "out": "Nilai minimal 80 sebelum tahap berikutnya",
+    "hours": 2.0,
+    "needs": []
+   }
+  ]
+ }
+]

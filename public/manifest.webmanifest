@@ -1,0 +1,10 @@
+{
+  "name": "Stasiun Data",
+  "short_name": "Stasiun Data",
+  "lang": "id",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fcfcfb",
+  "theme_color": "#17201b",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,0 +1,17 @@
+order_id,customer,city,status,purchase_date,total,updated_at
+A01,Ani,Jakarta,delivered,2024-01-05,120000,2024-01-09
+A02,Budi,Bandung,Delivered,2024-01-07,85000,2024-01-11
+A03,Citra,Surabaya, shipped,09/01/2024,Rp230.000,2024-01-10
+A03,Citra,Surabaya,delivered,09/01/2024,Rp230.000,2024-01-14
+A04,Dodi,,delivered,2024-01-12,64000,2024-01-15
+A05,Eka,Jakarta,CANCELED,13/01/2024,150000,2024-01-13
+A06,Fajar,Medan,delivered ,2024-01-15,,2024-01-19
+A07,Gita,Bandung,delivered,2024-01-18,Rp99.500,2024-01-22
+A08,Hana,,shipped,19/01/2024,175000,2024-01-20
+A09,Indra,Jakarta,Delivered,2024-01-21,45000,2024-01-25
+A10,Joko,Surabaya,delivered,2024-01-24,310000,2024-01-29
+A10,Joko,Surabaya,shipped,2024-01-24,310000,2024-01-25
+A11,Kiki,Medan,canceled,2024-01-26,88000,2024-01-26
+A12,Lala,Jakarta,delivered,tidak ada,72000,2024-02-01
+A13,Mira,Bandung,DELIVERED,2024-01-30,Rp1.250.000,2024-02-03
+A14,Nanda,Jakarta,shipped,2024-02-02,56000,2024-02-03
