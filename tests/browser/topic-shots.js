@@ -17,6 +17,8 @@ await Promise.all(Object.entries(sizes).map(async ([size, view], n) => {
     if (await t.page.$('[data-begin]')) { await t.click('[data-begin]'); await t.settle(); }
     const wide = await t.page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
     if (wide > 1) console.log(size, path, 'melebar', wide);
+    const cut = await t.page.evaluate(() => [...document.querySelectorAll('.data-scroll')].filter((e) => e.scrollWidth > e.clientWidth + 1).map((e) => `${e.previousElementSibling?.textContent ?? 'hasil'} ${e.scrollWidth - e.clientWidth}px`).join(', '));
+    if (cut) console.log(size, path, 'tabel terpotong:', cut);
     await t.page.screenshot({ path: `${out}/${String(i).padStart(2, '0')}-${size}.png` });
   }
   if (t.problems.length) console.log(size, t.problems);

@@ -15,6 +15,7 @@ const CONTENT = {
   'string-cleaning-dan-erro': () => import('./content/cleaning-and-errors.js'),
   'membaca-file-csv': () => import('./content/csv-files.js'),
   'proyek-mini-1-laporan-pe': () => import('./content/first-project.js'),
+  'bertanya-ke-database-sel': () => import('./content/select-and-where.js'),
 };
 // Hasil contoh dan kunci topik ini dihitung oleh tools/build-topic-results.js dengan mesin yang sama seperti di situs.
 const RESULTS = {
@@ -24,6 +25,7 @@ const RESULTS = {
   'string-cleaning-dan-erro': () => import('./content/results/string-cleaning-dan-erro.js'),
   'membaca-file-csv': () => import('./content/results/membaca-file-csv.js'),
   'proyek-mini-1-laporan-pe': () => import('./content/results/proyek-mini-1-laporan-pe.js'),
+  'bertanya-ke-database-sel': () => import('./content/results/bertanya-ke-database-sel.js'),
 };
 export const STAGES = CATALOG;
 export const TOPICS = STAGES.flatMap((stage) => stage.topics.map((topic) => ({ ...topic, stage })));

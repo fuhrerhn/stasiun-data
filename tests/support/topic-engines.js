@@ -43,7 +43,7 @@ export async function createEngines() {
       found[name] = r.rows.map(([v]) => number(v));
     }
     const at = x.by === undefined ? -1 : out.cols.indexOf(x.by);
-    return { marks: found, ...(at >= 0 ? { outMarks: out.rows.map((r) => number(r[at] === null ? null : String(r[at]))) } : {}) };
+    return { marks: found, ...(at >= 0 ? { outMarks: out.rows.map((r) => (r[at] === null ? -1 : labels.includes(String(r[at])) ? labels.indexOf(String(r[at])) : null)) } : {}) };
   }
   return { run, passes, marks, pythonRun };
 }

@@ -17,3 +17,10 @@ export const explain = (strong, weak, weakWhy, rubric, q = 'Pewawancara bertanya
 // File latihan: ditampilkan di layar, dan ditulis oleh persiapan sebelum kode dijalankan.
 export const writeFile = (name, text) => `with open("${name}", "w", encoding="utf-8", newline="") as _f:\n    _f.write(${JSON.stringify(text)})`;
 export const withFile = (name, text) => ({ file: { name, text }, setup: writeFile(name, text) });
+// Subtopik SQL. see: [pertanyaan, tabel yang tampil, [[tombol, query, {tabel: ekspresi kelompok}, keterangan, kolom hasil pembawa kelompok]]].
+// Ekspresi yang bernilai NULL berarti barisnya tidak ikut.
+export const sqlLesson = (need, id, name, core, story, code, mean, task, fix, quiz, [ask, show, tries], more = {}) => ({ id, need, name, core, story, code, mean, task, fix, quiz: { q: quiz[0], a: quiz.slice(1) }, ...more,
+  see: { ask, show, tries: tries.map(([chip, sql, key, say, by]) => ({ chip, sql, say, ...(key ? { key } : {}), ...(by ? { by } : {}) })) } });
+// Soal SQL. tests: [[nama, {tabel: baris pengganti}, keterangan jika salah]]. Tanpa pengganti, tabel di soal yang digunakan.
+export const sqlTask = (id, level, name, story, ask, tests, hints, answer, why, more = {}) => task(id, level, name, story, null, ask, more.start ?? '', tests.map(([title, data, hidden]) => [title, data ? { data } : {}, hidden]), hints, answer, why, more);
+export const sqlExam = (name, minutes, story, ask, tests, answer, why, more) => { const { id, level, hints, start, ...rest } = sqlTask('', '', name, story, ask, tests, [], answer, why, more); return { ...rest, minutes }; };
