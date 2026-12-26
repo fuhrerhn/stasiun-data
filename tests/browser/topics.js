@@ -35,7 +35,7 @@ async function play(name, view, port, group) {
   };
   const arrive = async (path) => { await t.until((p) => location.hash.slice(2) === p, path).catch(async () => { throw new Error(`seharusnya ${path}, sekarang ${await hash()}`); }); await page.waitForSelector('h1'); await t.settle(); };
   const frame = () => page.evaluate(() => ['.learn-top', '.learn-foot', '.foot-in > :last-child', '.steps'].map((s) => { const r = document.querySelector(s)?.getBoundingClientRect(); const rolled = s === '.steps' ? document.querySelector('.learn-main').scrollTop + scrollY : 0; return r && [r.x, r.y + rolled, r.width].map(Math.round).join(); }).join('|'));
-  const noOverflow = async () => { const wide = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth); expect(wide <= 0, `melebar ${wide}px di ${await hash()}`); };
+  const noOverflow = async () => { const wide = await page.evaluate(() => { const main = document.querySelector('.learn-main'); return Math.max(document.documentElement.scrollWidth - innerWidth, main ? main.scrollWidth - main.clientWidth : 0); }); expect(wide <= 0, `melebar ${wide}px di ${await hash()}`); };
   // Tanda backtick atau bintang ganda yang tampil apa adanya. Isi editor dan pesan Python tidak ikut diperiksa.
   const noRawMarks = async () => { const found = await page.evaluate(() => { const copy = document.querySelector('.t')?.cloneNode(true); copy?.querySelectorAll('.cm-editor, pre, code, textarea').forEach((n) => n.remove()); return copy?.textContent.match(/.{0,30}(`|\*\*).{0,30}/)?.[0]; }); expect(!found, `tanda mentah: ${found} di ${await hash()}`); };
   const right = (quiz) => quiz.a.findIndex((a) => a[1]);

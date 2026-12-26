@@ -11,11 +11,19 @@ const CONTENT = {
   dictionary: () => import('./content/dictionary.js'),
   'latihan-variable-dan-if': () => import('./content/practice-conditions.js'),
   'latihan-list-dan-for-loo': () => import('./content/practice-lists.js'),
+  'membuat-perintah-sendiri': () => import('./content/functions.js'),
+  'string-cleaning-dan-erro': () => import('./content/cleaning-and-errors.js'),
+  'membaca-file-csv': () => import('./content/csv-files.js'),
+  'proyek-mini-1-laporan-pe': () => import('./content/first-project.js'),
 };
 // Hasil contoh dan kunci topik ini dihitung oleh tools/build-topic-results.js dengan mesin yang sama seperti di situs.
 const RESULTS = {
   'latihan-variable-dan-if': () => import('./content/results/latihan-variable-dan-if.js'),
   'latihan-list-dan-for-loo': () => import('./content/results/latihan-list-dan-for-loo.js'),
+  'membuat-perintah-sendiri': () => import('./content/results/membuat-perintah-sendiri.js'),
+  'string-cleaning-dan-erro': () => import('./content/results/string-cleaning-dan-erro.js'),
+  'membaca-file-csv': () => import('./content/results/membaca-file-csv.js'),
+  'proyek-mini-1-laporan-pe': () => import('./content/results/proyek-mini-1-laporan-pe.js'),
 };
 export const STAGES = CATALOG;
 export const TOPICS = STAGES.flatMap((stage) => stage.topics.map((topic) => ({ ...topic, stage })));

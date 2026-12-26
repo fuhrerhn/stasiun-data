@@ -10,7 +10,9 @@ export const prepareCode = (lang) => { RUNNERS[lang].prepare().catch(() => {}); 
 // Hasilnya selalu { out, grid, error, line, slow }. grid hanya ada untuk SQL.
 export async function runCode(item, code, test) {
   if (item.lang === 'sql') return readSql(await sql.send({ type: 'topic', setup: toSql(withRows(item.tables, test?.data)), sql: code }));
-  const result = await python.send({ type: 'run', code, setup: test?.setup ?? item.setup ?? '', tests: [] });
+  // Soal function: hasil pemanggilan pertama ikut ditampilkan.
+  const program = test?.call ? `${code}\nprint(repr(${test.call}))` : code;
+  const result = await python.send({ type: 'run', code: program, setup: test?.setup ?? item.setup ?? '', tests: [] });
   return readPython(result);
 }
 function readPython(result) {

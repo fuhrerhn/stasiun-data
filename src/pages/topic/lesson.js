@@ -228,6 +228,9 @@ function tryCalc(topic, lesson, answers) {
   };
 }
 
+// Tinggi editor dihitung dengan baris panjang yang dilipat.
+const tall = (code) => code.split('\n').reduce((sum, line) => sum + Math.max(1, Math.ceil(line.length / 46)), 0);
+
 function tryCode(topic, lesson, answers) {
   const isSql = lesson.lang === 'sql';
   const shown = isSql ? (lesson.show ?? lesson.see.show).map((name) => lesson.tables.find((t) => t.name === name)) : [];
@@ -235,7 +238,7 @@ function tryCode(topic, lesson, answers) {
   const isStart = (out) => (typeof out === 'string' || typeof lesson.out === 'string' ? out === lesson.out : sameGrid(out, lesson.out, true));
   return {
     kind: isSql ? 'is-sql' : '',
-    view: html`<div class="code-side"><div class="code-box"><div data-editor style="--lines:${Math.max(lesson.code.split('\n').length, lesson.fix.split('\n').length)}"></div><div class="code-result"><div data-out aria-live="polite"><pre><span class="secondary">Menurutmu, apa hasilnya?</span></pre></div></div>
+    view: html`<div class="code-side"><div class="code-box"><div data-editor style="--lines:${Math.max(tall(lesson.code), tall(lesson.fix))}"></div><div class="code-result"><div data-out aria-live="polite"><pre><span class="secondary">Menurutmu, apa hasilnya?</span></pre></div></div>
         <div class="code-tools"><button type="button" class="link-button" data-peek>Tampilkan hasil</button><button type="button" class="button is-run is-main" data-run>${icon('play')}<span>Jalankan kode</span></button></div></div>${taskLine(lesson, answers)}</div>
       <div class="mean-side">${shown.map((t) => grid(asGrid(t), { name: t.name }))}${lesson.file && html`<p class="grid-name"><code>${lesson.file.name}</code></p><pre class="expect">${lesson.file.text.trimEnd()}</pre>`}${meaning(lesson)}</div>`,
     mount(root, ready) {

@@ -47,13 +47,12 @@ export function createEditor({ parent, language, value, tables = {}, label, onCh
     { key: 'Mod-Enter', run: () => { onRun?.(); return true; } },
     { key: 'Mod-Shift-Enter', run: () => { onSubmit?.(); return true; } },
   ]));
-  // Di ponsel, baris panjang dilipat supaya tidak perlu digeser ke samping.
-  const narrow = matchMedia('(max-width: 600px)').matches ? EditorView.lineWrapping : [];
+  // Baris panjang dilipat supaya tidak ada kode yang tersembunyi di sisi kanan.
   const view = new EditorView({
     parent,
     state: EditorState.create({
       doc: value,
-      extensions: [shortcuts, basicSetup, keymap.of([indentWithTab]), lang, theme, syntaxHighlighting(colors), narrow,
+      extensions: [shortcuts, basicSetup, keymap.of([indentWithTab]), lang, theme, syntaxHighlighting(colors), EditorView.lineWrapping,
         EditorView.contentAttributes.of({ 'aria-label': label, autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false' }),
         EditorView.updateListener.of((update) => { if (update.docChanged) onChange?.(update.state.doc.toString()); })],
     }),
