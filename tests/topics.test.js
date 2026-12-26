@@ -77,6 +77,9 @@ test('kedua tes tabel: isian sesuai dengan data', () => {
 const CASUAL = /\b(cek|dicek|mengecek|pengecekan|kalau|kenapa|walau|walaupun|pakai|dipakai|memakai|dulu|ketemu|macet|mau|bingung|oke|tebak|tebakan|sempat|aku|tapi|gimana|nggak|cuma|udah|bikin|Anda)\b/i;
 const NOT_PROSE = new Set(['id', 'code', 'out', 'fix', 'want', 'py', 'run', 'expr', 'setup', 'answer', 'start', 'weak', 'stage']);
 const prose = (x, key) => (NOT_PROSE.has(key) ? [] : typeof x === 'string' ? [x] : x && typeof x === 'object' ? Object.entries(x).flatMap(([k, v]) => prose(v, Number.isNaN(Number(k)) ? k : key)) : []);
+test('id topik muat di kolom session_id database, paling panjang 30 huruf', () => {
+  for (const { id } of READY) assert.ok(`t-${id}`.length <= 30, id);
+});
 test('bahasa: materi topik dan daftar topik memakai register formal', () => {
   for (const text of [...topics.flatMap((t) => prose(t)), ...prose(JSON.parse(readFileSync(new URL('../src/topics/catalog.json', import.meta.url), 'utf8')))]) assert.doesNotMatch(text, CASUAL);
 });

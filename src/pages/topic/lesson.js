@@ -127,7 +127,9 @@ function seePairs(visual, lesson) {
         say(root, shown.say);
         tried.add(i);
         if (tried.size >= Math.min(2, chips.length)) ready();
-        $('.stage-mid').scrollIntoView({ block: 'nearest' });
+        // Di layar pendek, hasil bisa berada di balik pilihan yang menempel. Gulir hanya jika memang tertutup.
+        const hidden = $('.stage-mid').getBoundingClientRect().bottom - $('.tries').getBoundingClientRect().top;
+        if (hidden > 0 && $('.tries').getBoundingClientRect().left < $('.stage-mid').getBoundingClientRect().right) $('.learn-main').scrollBy(0, hidden + 8);
       });
     },
   };

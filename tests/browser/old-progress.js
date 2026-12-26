@@ -19,7 +19,7 @@ await step('akun dengan progres lama masuk dari perangkat baru', async () => {
   page.on('pageerror', (e) => t.problems.push(e.message));
   await open('masuk', '[name="username"]'); await page.type('[name="username"]', 'penguji'); await page.type('[name="password"]', PASSWORD); await page.keyboard.press('Enter');
   await page.waitForSelector('.now');
-  expect((await text('.home-bottom')).includes('Progres dan jawaban lamamu masih ada'), await text('.home-bottom'));
+  expect((await text('.home-bottom')).includes('Progres dan jawaban sebelumnya tetap tersimpan'), await text('.home-bottom'));
 });
 await step('sesi lama melanjutkan langkah terakhir', async () => {
   await open('materi-lama'); expect((await text('.old-note')).includes('Materi lama'), 'penanda materi lama tidak ada');
