@@ -7,7 +7,7 @@ import { icon } from '../components/icons.js';
 import { raw } from '../core/html.js';
 import { isReady, loadTopic, STAGES } from '../topics/index.js';
 import { answersOf, currentTopic, hasOldProgress, lastPlace, startedTopics, stateOf } from '../topics/progress.js';
-import { countDone, parts, toRepeat } from '../topics/rules.js';
+import { countDone, firstPlace, parts, toRepeat } from '../topics/rules.js';
 import { listGo, mark, offlineNote, pairs, plainTable } from './topic/shared.js';
 
 const face = () => raw(`<svg class="face" viewBox="0 0 66 66" aria-hidden="true"><circle cx="33" cy="33" r="33" fill="var(--ink)"/><svg x="3" y="3" width="60" height="60" viewBox="0 0 66 66"><clipPath id="muka"><circle cx="33" cy="33" r="33"/></clipPath><g clip-path="url(#muka)">${avatarSvg(state.profile.character)}</g></svg></svg>`);
@@ -34,12 +34,12 @@ export async function learnHomePage() {
   const all = topic ? parts(topic) : [];
   const done = topic ? countDone(answersOf(topic.id), all) : 0;
   const complete = topic && done === all.length;
-  const place = topic && (complete ? `topik/${topic.id}/tes` : lastPlace(topic.id) ?? `topik/${topic.id}/belajar/${topic.lessons[0].id}/1`);
+  const place = topic && (complete ? `topik/${topic.id}/tes` : lastPlace(topic.id) ?? firstPlace(topic));
   return {
     title: 'Beranda',
     view: html`${header('beranda')}${tabBar('beranda')}<div class="t" data-lane="${stage.lane}">${offlineNote()}<main class="page-body">
       ${topic ? html`<section class="now"><div class="now-text"><p class="secondary">${nickname() ? `Selamat datang, ${nickname()}` : `Tahap ${stage.no}`}</p><h1 tabindex="-1">${topic.short}</h1>
-          <p class="lead">${fresh ? topic.lead : complete ? 'Semua materi dan latihan sudah dikerjakan. Langkah terakhir adalah tes topik.' : `${done} dari ${all.length} bagian selesai.`}</p>
+          <p class="lead">${fresh ? topic.lead : complete ? all.length ? 'Semua materi dan latihan sudah dikerjakan. Langkah terakhir adalah tes topik.' : 'Tes ini belum lulus. Percobaan berikutnya menggunakan soal lain.' : `${done} dari ${all.length} bagian selesai.`}</p>
           <a class="button is-main" href="#/${place}">${fresh ? 'Mulai topik ini' : complete ? 'Lanjut ke tes topik' : 'Lanjutkan belajar'}${icon('arrow-right')}</a></div>${cover(topic)}</section>`
         : html`<section class="now"><div class="now-text"><h1 tabindex="-1">Semua topik yang tersedia sudah lulus</h1><p class="lead">Topik berikutnya belum tersedia. Sementara itu, kamu dapat mempelajari kembali subtopik yang belum dikuasai atau membuka materi lama.</p><a class="button is-main" href="#/belajar">Lihat semua topik${icon('arrow-right')}</a></div></section>`}
       ${topic && html`<section><div class="section-head"><h2>Tahap ${stage.no}, ${stage.name}</h2><a class="text-go" href="#/belajar">Semua topik</a></div>${stageRail(stage, topic.id)}</section>`}

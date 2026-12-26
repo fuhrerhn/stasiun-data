@@ -4,7 +4,7 @@ import { header, tabBar } from '../components/header.js';
 import { icon } from '../components/icons.js';
 import { findTopic, isReady, loadTopic, STAGES } from '../topics/index.js';
 import { answersOf, currentTopic, lastPlace, stateOf } from '../topics/progress.js';
-import { countDone, EXAM, isDone, parts } from '../topics/rules.js';
+import { countDone, EXAM, firstPlace, isDone, parts } from '../topics/rules.js';
 import { contentList, current, mark } from './topic/shared.js';
 
 const LABELS = { py: 'Py', sql: 'SQL' };
@@ -57,7 +57,7 @@ function topicRow(topic, openId) {
   const needs = topic.needs.map((no) => findByNo(no)).filter(Boolean);
   const place = lastPlace(topic.id);
   return html`<li class="is-now ${isPassed ? 'is-done' : ''}">${mark(isPassed ? 'is-done' : '')}<div class="topic-text"><div class="open-topic"><h2>${topic.no} ${topic.title}</h2>
-    <div class="open-head"><p class="secondary grow">${topic.out}. ${needs.length > 0 && `Memerlukan topik ${needs.map((t) => t.no).join(', ')}.`}</p><a class="button is-main" href="#/${place ?? `topik/${topic.id}/belajar/${content.lessons[0].id}/1`}">${place ? 'Lanjutkan belajar' : 'Mulai topik ini'}${icon('arrow-right')}</a></div>
+    <div class="open-head"><p class="secondary grow">${topic.out}. ${needs.length > 0 && `Memerlukan topik ${needs.map((t) => t.no).join(', ')}.`}</p><a class="button is-main" href="#/${place ?? firstPlace(content)}">${place ? 'Lanjutkan belajar' : 'Mulai topik ini'}${icon('arrow-right')}</a></div>
     ${contentList(content)}${Object.keys(answers).length > 0 && html`<a class="group-link" href="#/topik/${topic.id}/hasil"><span class="grow">Hasil dan rangkuman</span>${icon('arrow-right')}</a>`}</div></div></li>`;
 }
 const findByNo = (no) => STAGES.flatMap((s) => s.topics).find((t) => t.no === no);

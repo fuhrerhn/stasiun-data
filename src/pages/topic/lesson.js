@@ -2,12 +2,14 @@
 import { html, raw, render } from '../../core/html.js';
 import { icon } from '../../components/icons.js';
 import { createEditor } from '../../components/code-editor.js';
+import { createCalc } from '../../components/calc.js';
 import { createSheet } from '../../components/sheet.js';
 import { loadTopic } from '../../topics/index.js';
 import { answersOf, recordTry, rememberPlace, saveAnswer } from '../../topics/progress.js';
 import { isDone, quizScore } from '../../topics/rules.js';
-import { explain, preparePython, pythonReady, runPython } from '../../topics/run-python.js';
-import { choices, current, learnShell, mark, md, pairs, pick, plainTable, say, sayBox, startShell } from './shared.js';
+import { codeReady, explain, NAMES, prepareCode, runCode } from '../../topics/run-code.js';
+import { asGrid, isOrdered, sameGrid } from '../../topics/tables.js';
+import { choices, current, grid, learnShell, mark, md, outOf, outView, pairs, pick, plainTable, say, sayBox, startShell } from './shared.js';
 
 const STEPS = ['Amati', 'Praktikkan', 'Periksa'];
 const STAGES = ['is-see', 'is-try', 'is-check'];
@@ -42,7 +44,7 @@ export async function topicLessonPage({ id, lesson: lessonId, step: stepText }) 
     }),
     mount(root) {
       rememberPlace(id, `${base}/${lessonId}/${step}`);
-      if (topic.kind === 'code') preparePython();
+      if (topic.kind === 'code') prepareCode(lesson.lang);
       const stop = startShell(root, topic);
       const button = root.querySelector('[data-next]');
       const seen = () => { if (step === 1 && !answersOf(id)[seenKey(lesson)]?.done) { saveAnswer(id, seenKey(lesson), { done: true }); markStep(root, 0); } };
@@ -72,6 +74,8 @@ const meaning = (lesson) => {
 
 // ---------- Langkah 1
 function seeStep(topic, lesson) {
+  if (lesson.see) return seeTables(lesson);
+  if (lesson.calc) return seeCalc(lesson);
   if (topic.kind === 'code') return seePairs(topic.visuals[lesson.id], lesson);
   if (lesson.sheet) return seeSheet(lesson);
   return {
@@ -94,6 +98,61 @@ function seeSheet(lesson) {
         event.currentTarget.setAttribute('aria-pressed', 'true');
         say(root, lesson.demo.say, 'hint');
         ready();
+      });
+    },
+  };
+}
+
+function seeCalc(lesson) {
+  const { calc, demo } = lesson;
+  return {
+    kind: 'is-sheet',
+    view: html`<p class="story">${md(lesson.story)}</p><div class="stage-mid" data-calc></div><div class="tries"><h2>${demo.ask}</h2><div class="chips">${demo.tries.map(([chip], i) => html`<button type="button" class="chip" data-try="${i}" aria-pressed="false">${chip}</button>`)}</div></div>`,
+    mount(root, ready) {
+      const sheet = createCalc({ parent: root.querySelector('[data-calc]'), ...calc, canType: false });
+      say(root, 'Perkirakan hasilnya, lalu tekan tombolnya.', 'hint');
+      root.querySelector('.chips').addEventListener('click', (event) => {
+        const button = event.target.closest('[data-try]');
+        if (!button) return;
+        const [, formula, text] = demo.tries[button.dataset.try];
+        sheet.set(calc.targets[0].cell, formula);
+        root.querySelectorAll('[data-try]').forEach((chip) => chip.setAttribute('aria-pressed', String(chip === button)));
+        say(root, text);
+        ready();
+      });
+    },
+  };
+}
+
+// Tabel asal di kiri, query dan hasilnya di kanan. Baris yang sewarna berasal dari kelompok yang sama.
+function seeTables(lesson) {
+  const { see } = lesson;
+  const sources = see.show.map((name) => lesson.tables.find((t) => t.name === name));
+  const most = Math.max(...see.tries.map((x) => x.out.rows?.length ?? 1));
+  const draw = (marks = {}) => html`${sources.map((t) => grid(asGrid(t), { name: t.name, marks: marks[t.name] }))}`;
+  return {
+    kind: 'is-tables',
+    view: html`<p class="story">${md(lesson.story)}</p><div class="stage-mid" style="--rows:${most}"><div data-source>${draw()}</div><i class="link-rail" aria-hidden="true"></i><div class="see-out" aria-live="polite"><pre data-expr></pre><div data-result></div></div></div>
+      <div class="tries"><h2>${see.ask}</h2><div class="chips">${see.tries.map((x, i) => html`<button type="button" class="chip" data-try="${i}" aria-pressed="false">${x.chip}</button>`)}</div></div>`,
+    mount(root, ready) {
+      const $ = (s) => root.querySelector(s);
+      const tried = new Set();
+      say(root, 'Pilih salah satu tombol, lalu amati perubahannya.', 'hint');
+      $('.chips').addEventListener('click', (event) => {
+        const button = event.target.closest('[data-try]');
+        if (!button) return;
+        const i = Number(button.dataset.try);
+        const shown = see.tries[i];
+        root.querySelectorAll('[data-try]').forEach((chip, n) => chip.setAttribute('aria-pressed', String(n === i)));
+        render($('[data-source]'), draw(shown.marks));
+        $('[data-expr]').textContent = shown.sql;
+        render($('[data-result]'), typeof shown.out === 'string' ? outView(shown.out) : grid(shown.out, { marks: shown.outMarks }));
+        say(root, shown.say);
+        tried.add(i);
+        if (tried.size >= Math.min(2, see.tries.length)) ready();
+        const box = $('.tries');
+        const hidden = $('.see-out').getBoundingClientRect().bottom - box.getBoundingClientRect().top;
+        if (hidden > 0) $('.learn-main').scrollBy(0, hidden + 8);
       });
     },
   };
@@ -138,6 +197,7 @@ function seePairs(visual, lesson) {
 // ---------- Langkah 2
 function tryStep(topic, lesson, answers) {
   if (lesson.code) return tryCode(topic, lesson, answers);
+  if (lesson.calc) return tryCalc(topic, lesson, answers);
   return lesson.sheet ? trySheet(topic, lesson, answers) : tryGroup(topic, lesson, answers);
 }
 const taskLine = (lesson, answers) => html`<div class="task-line" data-task>${mark(answers[taskKey(lesson)]?.done ? 'is-done' : '')}<p><b>${lesson.code ? 'Ubah kode.' : 'Praktikkan.'}</b> ${md(lesson.task)}</p></div>`;
@@ -148,30 +208,56 @@ function finishTask(root, topic, lesson) {
   markStep(root, 1);
 }
 
-function tryCode(topic, lesson, answers) {
+// Rumus diterima jika hasilnya sama, juga setelah angka di tabel diganti.
+function tryCalc(topic, lesson, answers) {
   return {
-    view: html`<div class="code-side"><div class="code-box"><div data-editor style="--lines:${Math.max(lesson.code.split('\n').length, lesson.fix.split('\n').length)}"></div><div class="code-result"><pre data-out aria-live="polite"><span class="secondary">Menurutmu, apa hasilnya?</span></pre></div>
+    kind: 'is-sheet',
+    view: html`<div><div data-calc></div>${taskLine(lesson, answers)}<button type="button" class="link-button" data-again>${icon('rotate-ccw')}Ulangi dari awal</button></div><div class="mean-side">${meaning(lesson)}</div>`,
+    mount(root, ready) {
+      const start = () => {
+        const sheet = createCalc({ parent: root.querySelector('[data-calc]'), ...lesson.calc, onChange(cell, state) {
+          if (sheet.isRight(cell)) { finishTask(root, topic, lesson); say(root, 'Benar.', 'good'); ready(); return; }
+          say(root, state.error ? state.why : state.isFormula ? 'Rumusnya berjalan, tetapi hasilnya belum sesuai dengan yang diminta.' : 'Tulis rumusnya, dimulai dengan tanda =.', 'hint');
+        } });
+        say(root, 'Tulis rumus, lalu tekan Enter.', 'hint');
+      };
+      if (answers[taskKey(lesson)]?.done) ready();
+      root.querySelector('[data-again]').addEventListener('click', start);
+      start();
+    },
+  };
+}
+
+function tryCode(topic, lesson, answers) {
+  const isSql = lesson.lang === 'sql';
+  const shown = isSql ? (lesson.show ?? lesson.see.show).map((name) => lesson.tables.find((t) => t.name === name)) : [];
+  const matches = (out) => (typeof out === 'string' || typeof lesson.want === 'string' ? out === lesson.want : sameGrid(out, lesson.want, isOrdered(lesson.fix)));
+  const isStart = (out) => (typeof out === 'string' || typeof lesson.out === 'string' ? out === lesson.out : sameGrid(out, lesson.out, true));
+  return {
+    kind: isSql ? 'is-sql' : '',
+    view: html`<div class="code-side"><div class="code-box"><div data-editor style="--lines:${Math.max(lesson.code.split('\n').length, lesson.fix.split('\n').length)}"></div><div class="code-result"><div data-out aria-live="polite"><pre><span class="secondary">Menurutmu, apa hasilnya?</span></pre></div></div>
         <div class="code-tools"><button type="button" class="link-button" data-peek>Tampilkan hasil</button><button type="button" class="button is-run is-main" data-run>${icon('play')}<span>Jalankan kode</span></button></div></div>${taskLine(lesson, answers)}</div>
-      <div class="mean-side">${meaning(lesson)}</div>`,
+      <div class="mean-side">${shown.map((t) => grid(asGrid(t), { name: t.name }))}${lesson.file && html`<p class="grid-name"><code>${lesson.file.name}</code></p><pre class="expect">${lesson.file.text.trimEnd()}</pre>`}${meaning(lesson)}</div>`,
     mount(root, ready) {
       const $ = (s) => root.querySelector(s);
-      const editor = createEditor({ parent: $('[data-editor]'), language: 'python', value: lesson.code, label: 'Kode contoh', onRun: () => run() });
-      const show = (text, bad) => { $('[data-out]').textContent = text; $('[data-out]').className = bad ? 'is-error' : ''; ready(); };
+      const editor = createEditor({ parent: $('[data-editor]'), language: lesson.lang, tables: Object.fromEntries(lesson.tables.map((t) => [t.name, t.cols])), value: lesson.code, label: 'Kode contoh', onRun: () => run() });
+      const show = (out) => { render($('[data-out]'), outView(out)); ready(); };
+      const isLoaded = () => codeReady(lesson.lang);
       say(root, 'Perkirakan hasilnya, lalu jalankan kode.', 'hint');
       async function run() {
         const button = $('[data-run]');
         if (button.disabled) return;
         const hadFocus = button === document.activeElement;
         button.disabled = true;
-        button.lastElementChild.textContent = pythonReady() ? 'Menjalankan' : 'Menyiapkan';
-        if (!pythonReady()) say(root, 'Python sedang disiapkan. Proses pertama memerlukan beberapa detik.', 'hint');
+        button.lastElementChild.textContent = isLoaded() ? 'Menjalankan' : 'Menyiapkan';
+        if (!isLoaded()) say(root, `${NAMES[lesson.lang]} sedang disiapkan. Proses pertama memerlukan beberapa detik.`, 'hint');
         try {
-          const result = await runPython(editor.value);
+          const result = await runCode(lesson, editor.value);
           if (!button.isConnected) return;
-          const text = [result.out, result.error].filter(Boolean).join('\n');
-          const sameAsStart = text === lesson.out;
-          show(text || 'Tidak ada yang ditampilkan', result.error || result.slow);
-          if (text === lesson.want) { finishTask(root, topic, lesson); say(root, 'Perubahanmu sudah benar.', 'good'); } else if (result.error || result.slow) say(root, explain(result), sameAsStart ? 'hint' : 'bad');
+          const out = outOf(result);
+          const sameAsStart = isStart(out);
+          show(out);
+          if (matches(out)) { finishTask(root, topic, lesson); say(root, 'Perubahanmu sudah benar.', 'good'); } else if (result.error || result.slow) say(root, explain(result, lesson.lang), sameAsStart ? 'hint' : 'bad');
           else say(root, sameAsStart ? 'Bandingkan dengan perkiraanmu, lalu kerjakan bagian Ubah kode.' : 'Kode berjalan, tetapi hasilnya belum sesuai dengan yang diminta di bagian Ubah kode.', 'hint');
         } catch (error) { if (button.isConnected) say(root, `${error.message} Kamu juga dapat memilih Tampilkan hasil.`, 'bad'); }
         button.disabled = false;
@@ -179,7 +265,7 @@ function tryCode(topic, lesson, answers) {
         button.lastElementChild.textContent = 'Jalankan kode';
       }
       $('[data-run]').addEventListener('click', run);
-      $('[data-peek]').addEventListener('click', () => { show(lesson.out, /Error:/.test(lesson.out)); say(root, 'Ini hasil dari kode awal.', 'hint'); });
+      $('[data-peek]').addEventListener('click', () => { show(lesson.out); say(root, 'Ini hasil dari kode awal.', 'hint'); });
       return () => editor.destroy();
     },
   };

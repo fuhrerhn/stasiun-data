@@ -1,12 +1,17 @@
 // Kurikulum per topik. Topik tanpa isi tetap tercantum, dengan tanda "Belum tersedia".
 import CATALOG from './catalog.json' with { type: 'json' };
+import { fill } from './fill.js';
 
 const CONTENT = {
   'kerja-data': () => import('./content/work-and-tables.js'),
+  'menghitung-di-google-she': () => import('./content/sheet-formulas.js'),
   variable: () => import('./content/variables.js'),
   if: () => import('./content/conditions.js'),
   'list-for': () => import('./content/lists-and-loops.js'),
   dictionary: () => import('./content/dictionary.js'),
+};
+// Hasil contoh dan kunci topik ini dihitung oleh tools/build-topic-results.js dengan mesin yang sama seperti di situs.
+const RESULTS = {
 };
 export const STAGES = CATALOG;
 export const TOPICS = STAGES.flatMap((stage) => stage.topics.map((topic) => ({ ...topic, stage })));
@@ -14,8 +19,10 @@ export const findTopic = (id) => TOPICS.find((topic) => topic.id === id);
 export const isReady = (id) => Object.hasOwn(CONTENT, id);
 export const READY = TOPICS.filter((topic) => isReady(topic.id));
 
-export async function loadTopic(id) {
+export async function loadTopic(id, { bare = false } = {}) {
   const topic = findTopic(id);
   if (!topic || !isReady(id)) return null;
-  return { ...topic, ...(await CONTENT[id]()).default };
+  const [content, results] = await Promise.all([CONTENT[id](), bare ? null : RESULTS[id]?.()]);
+  return fill({ ...topic, ...content.default }, results?.default);
 }
+export const hasResults = (id) => Object.hasOwn(RESULTS, id);

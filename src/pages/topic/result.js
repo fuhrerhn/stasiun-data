@@ -4,10 +4,10 @@ import { icon } from '../../components/icons.js';
 import { nickname } from '../../core/store.js';
 import { header, tabBar } from '../../components/header.js';
 import { duration, shortDate, toKey } from '../../core/dates.js';
-import { loadTopic, isReady, TOPICS } from '../../topics/index.js';
+import { loadTopic, isReady, findTopic, TOPICS } from '../../topics/index.js';
 import { answersOf, saveAnswer } from '../../topics/progress.js';
 import { countDone, EXAM, FULL, isDone, PASS, parts, toRepeat } from '../../topics/rules.js';
-import { learnShell, listGo, md, plainTable, say, sayBox, startShell } from './shared.js';
+import { grid, learnShell, listGo, md, plainTable, say, sayBox, startShell } from './shared.js';
 
 export async function topicResultPage({ id }) {
   const topic = await loadTopic(id);
@@ -25,17 +25,27 @@ export async function topicResultPage({ id }) {
   const action = passed ? [following && isReady(following.id) ? `topik/${following.id}` : 'belajar', 'Pilih topik berikutnya'] : last ? [`topik/${id}/tes`, 'Kerjakan soal lain'] : left ? [`topik/${id}/${topic.lessons.includes(left) ? `belajar/${left.id}/1` : `latihan/${left.id}`}`, 'Lanjutkan belajar'] : [`topik/${id}/tes`, 'Ambil tes topik'];
   const name = nickname();
   const title = passed ? (name ? `${name}, kamu lulus topik ${topic.short}` : `${topic.short} lulus`) : last ? 'Belum lulus' : `Hasil sementara ${topic.short.toLowerCase()}`;
-  const about = last ? `Nilai tes terakhirmu ${last.score}. ${last.passed} dari ${last.of} pemeriksaan lolos.${passed ? '' : ` Kamu lulus dengan nilai ${PASS}.`}` : `${countDone(answers, all)} dari ${all.length} bagian sudah dikerjakan.`;
+  const about = last ? `Nilai tes terakhirmu ${last.score}. ${last.passed} dari ${last.of} ${last.tasks ? 'soal benar seluruhnya' : 'pemeriksaan lolos'}.${passed ? '' : ` Kamu lulus dengan nilai ${PASS}.`}` : `${countDone(answers, all)} dari ${all.length} bagian sudah dikerjakan.`;
   return {
     title: `Hasil ${topic.short}`,
     view: html`${header('belajar')}${tabBar('belajar')}<div class="t" data-lane="${topic.stage.lane}"><main class="page-body">
       <section class="result-head"><div><h1 tabindex="-1">${title}</h1><p class="lead">${about}</p></div><a class="button is-main" href="#/${action[0]}">${action[1]}${icon('arrow-right')}</a></section>
-      ${exam && html`<section><h2>Pembahasan: ${exam.name}</h2>${exam.answer && html`<pre class="expect">${exam.answer}</pre>`}<p class="note">${md(exam.why)}</p>${exam.explain && html`<a class="text-go" href="#/topik/${id}/jelaskan/${last.exam + 1}">Berlatih menjelaskan jawaban ini</a>`}</section>`}
+      ${exam?.tasks && taskReview(exam, last)}
+      ${exam && !exam.tasks && html`<section><h2>Pembahasan: ${exam.name}</h2>${exam.answer && html`<pre class="expect">${exam.answer}</pre>`}<p class="note">${md(exam.why)}</p>${exam.explain && html`<a class="text-go" href="#/topik/${id}/jelaskan/${last.exam + 1}">Berlatih menjelaskan jawaban ini</a>`}</section>`}
       <div class="home-bottom"><section><h2>Sudah dikuasai</h2>${strong.length ? html`<ul class="known">${strong.map((x) => html`<li>${icon('check', 'good')}${x.name}</li>`)}</ul>` : html`<p class="empty">Belum ada subtopik yang dijawab benar pada percobaan pertama.</p>`}</section>
         <section><h2>Perlu dipelajari kembali</h2>${weak.length ? listGo(weak) : html`<p class="empty">Tidak ada subtopik yang perlu dipelajari kembali.</p>`}
         ${history.length > 0 && html`<h2 class="is-later">Riwayat tes</h2><div class="rows">${history.map((h) => html`<div class="line is-static"><span class="grow">${topic.exams[h.exam]?.name ?? 'Tes topik'}<small>${shortDate(toKey(new Date(h.at)))}, ${duration(h.seconds)}</small></span><b>${h.score}</b></div>`)}</div>`}</section></div>
       <section><h2>Rangkuman</h2>${plainTable([['Keperluan', 'Cara'], ...topic.summary], 'is-sum')}</section></main></div>`,
   };
+}
+
+// Pembahasan tes berisi beberapa soal. Soal yang belum benar menunjuk ke topik yang perlu dipelajari kembali.
+function taskReview(exam, last) {
+  const weak = exam.tasks.filter((task, i) => last.tasks?.[i] && last.tasks[i].passed < last.tasks[i].of);
+  const links = [...new Set(weak.map((task) => task.topic))].map((id) => ({ name: findTopic(id).title, why: `Topik ${findTopic(id).no}`, to: `topik/${id}` }));
+  return html`${links.length > 0 && html`<section><h2>Topik yang perlu dipelajari kembali</h2>${listGo(links)}</section>`}
+    <section><h2>Pembahasan: ${exam.name}</h2>${exam.tasks.map((task, i) => { const got = last.tasks?.[i]; const full = got?.passed === got?.of; return html`<details class="group review"><summary>${icon(full ? 'circle-check' : 'circle-x', full ? 'good' : 'bad')}<span class="grow">Soal ${i + 1}: ${task.name}</span><span class="secondary">${got ? `${got.passed} dari ${got.of}` : ''}</span>${icon('chevron-right')}</summary>
+      <pre class="expect">${task.answer}</pre><p class="note">${md(task.why)}</p>${typeof task.tests[0].want === 'object' && task.tests[0].want ? grid(task.tests[0].want) : ''}</details>`; })}</section>`;
 }
 
 export async function topicExplainPage({ id, exam: number }) {

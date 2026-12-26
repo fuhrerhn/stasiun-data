@@ -42,6 +42,22 @@ export async function runSql(db, types, sql, { keepChanges = false } = {}) {
   }
 }
 
+// Soal topik membawa tabelnya sendiri. Tabel itu dibuat di schema sementara, lalu seluruhnya dibatalkan.
+export async function runWithTables(db, types, { setup, sql, solution, ordered }) {
+  const fresh = async (text) => {
+    try {
+      await db.exec('BEGIN; DROP SCHEMA IF EXISTS latihan CASCADE; CREATE SCHEMA latihan; SET LOCAL search_path TO latihan;');
+      await db.exec(setup);
+      return await runSql(db, types, text, { keepChanges: true });
+    } finally { await db.exec('ROLLBACK').catch(() => {}); }
+  };
+  const answer = await fresh(sql);
+  if (!solution || answer.error || answer.empty) return { ...answer, tests: [] };
+  const expected = await fresh(solution);
+  if (expected.error) throw new Error(`Kunci soal bermasalah: ${expected.error.text}`);
+  return { ...answer, ...compareTables(answer, expected, ordered) };
+}
+
 export async function gradeSql(db, types, { sql, solution, ordered }) {
   const answer = await runSql(db, types, sql);
   if (answer.error || answer.empty) return { ...answer, tests: [], passed: false };

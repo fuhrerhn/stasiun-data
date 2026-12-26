@@ -90,3 +90,10 @@ export function pairs(rows, slots = rows.length, head = ['key', 'value']) {
     ${list.map((r) => (r ? html`<div class="pair ${r[2] ? `is-${r[2]}` : ''}"><span>${r[0]}</span><i></i><span>${r[3] && html`<s>${r[3]}</s>`}${r[1]}</span></div>` : html`<div class="pair is-empty"><span></span><i></i><span></span></div>`))}</div>`;
 }
 export const plainTable = (rows, kind = '') => html`<table class="plain ${kind}">${rows.map((row, i) => html`<tr>${row.map((cell) => (i ? html`<td>${md(cell)}</td>` : html`<th>${md(cell)}</th>`))}</tr>`)}</table>`;
+
+// Tabel data dan hasil query. marks: nomor kelompok setiap baris, -1 untuk baris yang tidak ikut.
+export const grid = ({ cols, nums = [], rows }, { name, marks } = {}) => html`<div class="grid-box">${name && html`<p class="grid-name"><code>${name}</code></p>`}<div class="data-scroll"><table class="grid"><thead><tr>${cols.map((c, i) => html`<th class="${nums[i] ? 'is-num' : ''}">${c}</th>`)}</tr></thead>
+  <tbody>${rows.length ? rows.map((r, n) => html`<tr class="${marks ? (marks[n] < 0 ? 'is-off' : `is-g${marks[n] % 4}`) : ''}">${r.map((v, i) => html`<td class="${nums[i] ? 'is-num' : ''}">${v === null ? html`<i>NULL</i>` : String(v)}</td>`)}</tr>`) : html`<tr><td colspan="${cols.length}"><i>Tidak ada baris</i></td></tr>`}</tbody></table></div></div>`;
+// Hasil Python berupa teks, hasil SQL berupa tabel.
+export const outView = (out) => (typeof out === 'string' ? html`<pre class="${/^(ERROR|\w*Error):|\n\w*Error: /.test(out) ? 'is-error' : ''}">${out || 'Tidak ada yang ditampilkan'}</pre>` : grid(out));
+export const outOf = (r) => r.grid ?? [r.out, r.error].filter(Boolean).join('\n');

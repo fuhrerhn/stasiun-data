@@ -11,6 +11,11 @@ export const quizScore = (tries) => (tries === 1 ? FULL : AFTER_MISTAKE);
 export const problemScore = (opened, hints) => (!opened ? FULL : opened > hints ? WITH_ANSWER : WITH_HINT);
 export const examScore = (passed, total) => Math.round((passed / total) * 100);
 
+// Tes berisi beberapa soal: setiap soal berbobot sama.
+export const setScore = (tasks) => Math.round((tasks.reduce((sum, t) => sum + t.passed / t.of, 0) / tasks.length) * 100);
+// Alamat pertama sebuah topik. Topik latihan tidak memiliki materi, dan topik tes hanya memiliki tes.
+export const firstPlace = ({ id, lessons, problems }) => (lessons[0] ? `topik/${id}/belajar/${lessons[0].id}/1` : problems[0] ? `topik/${id}/latihan/${problems[0].id}` : `topik/${id}/tes`);
+
 export const parts = (topic) => [...topic.lessons, ...topic.problems];
 export const isDone = (answers, id) => typeof answers[id]?.best === 'number';
 export const countDone = (answers, list) => list.filter((item) => isDone(answers, item.id)).length;
