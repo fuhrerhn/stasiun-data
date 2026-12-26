@@ -1,0 +1,2 @@
+// Dibuat oleh tools/build-topic-results.js. Jangan diubah dengan tangan.
+export default {"lessons":{},"tasks":[["40.0\n2","10.0\n0","1.6666666666666667\n2"],["Selasa: 45","Senin: 50","Jumat: 60","Minggu: 0"],["[50000, 20000]","[]","[7000, 9000]","[5000, 5000]"],["50","Tidak ada","Tidak ada","-5","Tidak ada"],["[1, 3, 4]\n32","[]\n0","[]\n0","[1, 3]\n6"],["[2, 4]\n170","[]\n0","[]\n0","[1, 3]\n8"]]};

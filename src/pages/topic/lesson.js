@@ -181,7 +181,7 @@ function seePairs(visual, lesson) {
         root.querySelectorAll('[data-try]').forEach((chip, n) => chip.setAttribute('aria-pressed', String(visual.toggle ? on.includes(n) : n === i)));
         render($('[data-pairs]'), pairs(shown.rows, visual.slots, visual.head));
         $('[data-expr]').textContent = shown.expr;
-        $('[data-result]').textContent = shown.out;
+        $('[data-result]').textContent = shown.out || 'Tidak ada yang ditampilkan';
         $('[data-result]').className = /Error/.test(shown.out) ? 'is-error' : '';
         say(root, shown.say);
         tried.add(i);

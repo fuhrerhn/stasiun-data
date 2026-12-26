@@ -9,9 +9,13 @@ const CONTENT = {
   if: () => import('./content/conditions.js'),
   'list-for': () => import('./content/lists-and-loops.js'),
   dictionary: () => import('./content/dictionary.js'),
+  'latihan-variable-dan-if': () => import('./content/practice-conditions.js'),
+  'latihan-list-dan-for-loo': () => import('./content/practice-lists.js'),
 };
 // Hasil contoh dan kunci topik ini dihitung oleh tools/build-topic-results.js dengan mesin yang sama seperti di situs.
 const RESULTS = {
+  'latihan-variable-dan-if': () => import('./content/results/latihan-variable-dan-if.js'),
+  'latihan-list-dan-for-loo': () => import('./content/results/latihan-list-dan-for-loo.js'),
 };
 export const STAGES = CATALOG;
 export const TOPICS = STAGES.flatMap((stage) => stage.topics.map((topic) => ({ ...topic, stage })));

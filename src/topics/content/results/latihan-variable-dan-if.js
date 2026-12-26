@@ -1,0 +1,2 @@
+// Dibuat oleh tools/build-topic-results.js. Jangan diubah dengan tangan.
+export default {"lessons":{},"tasks":[["Total: 102000","Total: 180000","Total: 100000"],["14000","5000","5000","20000","20000"],["40000","150000","135000","90000","20000"],["Naik 25.0%","Turun 33.3%","Tetap","Tidak dapat dihitung","Tidak dapat dihitung"],["Sisa saldo: 192500","Sisa saldo: 200000","Saldo tidak cukup","Sisa saldo: 0","Jumlah tidak sah"],["Sisa kuota: 2300","Sisa kuota: 2500","Kuota tidak cukup","Sisa kuota: 0","Ukuran tidak sah"]]};
