@@ -22,6 +22,8 @@ const CONTENT = {
   'tes-gabungan-python-dan': () => import('./content/mixed-test.js'),
   'double-counting-jebakan': () => import('./content/double-counting.js'),
   'query-bertahap-dengan-ct': () => import('./content/ctes.js'),
+  'peringkat-row-number-dan': () => import('./content/ranking.js'),
+  'membandingkan-baris-lag': () => import('./content/lag-and-running-total.js'),
 };
 // Hasil contoh dan kunci topik ini dihitung oleh tools/build-topic-results.js dengan mesin yang sama seperti di situs.
 const RESULTS = {
@@ -38,6 +40,8 @@ const RESULTS = {
   'tes-gabungan-python-dan': () => import('./content/results/tes-gabungan-python-dan.js'),
   'double-counting-jebakan': () => import('./content/results/double-counting-jebakan.js'),
   'query-bertahap-dengan-ct': () => import('./content/results/query-bertahap-dengan-ct.js'),
+  'peringkat-row-number-dan': () => import('./content/results/peringkat-row-number-dan.js'),
+  'membandingkan-baris-lag': () => import('./content/results/membandingkan-baris-lag.js'),
 };
 export const STAGES = CATALOG;
 export const TOPICS = STAGES.flatMap((stage) => stage.topics.map((topic) => ({ ...topic, stage })));
