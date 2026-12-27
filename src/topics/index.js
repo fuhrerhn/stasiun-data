@@ -20,6 +20,8 @@ const CONTENT = {
   'menggabungkan-tabel-join': () => import('./content/joins.js'),
   'sepuluh-soal-sql-dasar': () => import('./content/sql-practice.js'),
   'tes-gabungan-python-dan': () => import('./content/mixed-test.js'),
+  'double-counting-jebakan': () => import('./content/double-counting.js'),
+  'query-bertahap-dengan-ct': () => import('./content/ctes.js'),
 };
 // Hasil contoh dan kunci topik ini dihitung oleh tools/build-topic-results.js dengan mesin yang sama seperti di situs.
 const RESULTS = {
@@ -34,6 +36,8 @@ const RESULTS = {
   'menggabungkan-tabel-join': () => import('./content/results/menggabungkan-tabel-join.js'),
   'sepuluh-soal-sql-dasar': () => import('./content/results/sepuluh-soal-sql-dasar.js'),
   'tes-gabungan-python-dan': () => import('./content/results/tes-gabungan-python-dan.js'),
+  'double-counting-jebakan': () => import('./content/results/double-counting-jebakan.js'),
+  'query-bertahap-dengan-ct': () => import('./content/results/query-bertahap-dengan-ct.js'),
 };
 export const STAGES = CATALOG;
 export const TOPICS = STAGES.flatMap((stage) => stage.topics.map((topic) => ({ ...topic, stage })));
