@@ -201,7 +201,7 @@ function workPage(topic, problem, { label, next, nextLabel, exam }) {
       // ---------- Tes
       function finishSet(list) {
         recordTry(topic.id, EXAM, setScore(list), { exam: exam.index, passed: list.filter((t) => t.passed === t.of).length, of: list.length, tasks: list, seconds: Math.round((Date.now() - exam.start) / 1000) });
-        store({ start: 0, at: 0, values: undefined, last: answersOf(topic.id)[key]?.values });
+        store({ start: 0, task: 0, values: undefined, last: answersOf(topic.id)[key]?.values });
         go(`topik/${topic.id}/hasil`);
       }
       function finishExam(good) {
@@ -226,7 +226,7 @@ function workPage(topic, problem, { label, next, nextLabel, exam }) {
       box.addEventListener('click', async (event) => {
         const near = (s) => event.target.closest(s);
         let button;
-        if ((button = near('[data-task]'))) { store({ at: Number(button.dataset.task) }); showPage(); } else if (near('[data-run]')) run();
+        if ((button = near('[data-task]'))) { store({ task: Number(button.dataset.task) }); showPage(); } else if (near('[data-run]')) run();
         else if (near('[data-send]')) submit();
         else if (near('[data-reset]')) { if (isCode) editor.set(problem.start); else startSheet(); say(root, isCode ? 'Kode dikembalikan ke awal.' : 'Tabel dikembalikan ke awal.'); } else if (near('[data-hint]')) { opened += 1; store({ hints: opened, helpDay: today() }); showHelp(); } else if ((button = near('[data-tab-go]'))) tab(button.dataset.tabGo);
         else if ((button = near('[data-insert]'))) editor.insert(button.dataset.insert);
@@ -252,7 +252,7 @@ export async function topicExamPage({ id }) {
   const problem = topic.exams[index];
   const start = answers._exam?.start;
   if (start && problem.tasks) {
-    const at = Math.min(problem.tasks.length - 1, answers._exam.at ?? 0);
+    const at = Math.min(problem.tasks.length - 1, answers._exam.task ?? 0);
     return workPage(topic, { ...problem.tasks[at], id: EXAM, start: problem.tasks[at].start ?? '', minutes: problem.minutes }, { label: problem.name, exam: { index, start, at, tasks: problem.tasks } });
   }
   if (start) return workPage(topic, { ...problem, id: EXAM, start: problem.start ?? '' }, { label: 'Tes topik', exam: { index, start } });
@@ -267,7 +267,7 @@ export async function topicExamPage({ id }) {
       foot: html`<a class="button is-quiet is-icon" href="#/topik/${id}" aria-label="Kembali">${icon('arrow-left')}</a>${sayBox}<button type="button" class="button is-main" data-begin>Mulai tes${icon('arrow-right')}</button>`,
     }),
     mount(root) {
-      root.querySelector('[data-begin]').addEventListener('click', () => { saveAnswer(id, '_exam', { start: Date.now(), at: 0, value: undefined, values: undefined, typed: undefined, formulas: undefined }); showPage(); });
+      root.querySelector('[data-begin]').addEventListener('click', () => { saveAnswer(id, '_exam', { start: Date.now(), task: 0, value: undefined, values: undefined, typed: undefined, formulas: undefined }); showPage(); });
       return startShell(root, topic);
     },
   };

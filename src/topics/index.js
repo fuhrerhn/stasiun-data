@@ -18,6 +18,7 @@ const CONTENT = {
   'bertanya-ke-database-sel': () => import('./content/select-and-where.js'),
   'meringkas-count-sum-grou': () => import('./content/group-by.js'),
   'menggabungkan-tabel-join': () => import('./content/joins.js'),
+  'sepuluh-soal-sql-dasar': () => import('./content/sql-practice.js'),
 };
 // Hasil contoh dan kunci topik ini dihitung oleh tools/build-topic-results.js dengan mesin yang sama seperti di situs.
 const RESULTS = {
@@ -30,6 +31,7 @@ const RESULTS = {
   'bertanya-ke-database-sel': () => import('./content/results/bertanya-ke-database-sel.js'),
   'meringkas-count-sum-grou': () => import('./content/results/meringkas-count-sum-grou.js'),
   'menggabungkan-tabel-join': () => import('./content/results/menggabungkan-tabel-join.js'),
+  'sepuluh-soal-sql-dasar': () => import('./content/results/sepuluh-soal-sql-dasar.js'),
 };
 export const STAGES = CATALOG;
 export const TOPICS = STAGES.flatMap((stage) => stage.topics.map((topic) => ({ ...topic, stage })));

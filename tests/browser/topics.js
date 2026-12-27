@@ -188,8 +188,21 @@ async function play(name, view, port, group) {
       await nextTopic(topic); await playLessons(topic);
       for (const p of topic.problems) { await solve(topic, p); await tapSoft('.foot-in a.is-main'); }
       await arrive(`topik/${topic.id}/tes`); await tapSoft('[data-begin]'); await page.waitForSelector('[data-clock]'); await showWork();
-      await fillAny(topic.exams[0]); await noRawMarks(); await noOverflow(); await send(); await arrive(`topik/${topic.id}/hasil`);
-      expect((await t.text('h1')).includes('lulus'), await t.text('.result-head')); await noRawMarks(); await noOverflow(); await saved();
+      const [half, other] = topic.exams;
+      if (half.tasks) { // Hanya soal pertama yang diisi: nilainya sebagian, dan topik soal lain disarankan. Percobaan berikutnya memakai paket kedua.
+        await fillAny({ tasks: half.tasks.slice(0, 1) }); await send(); await arrive(`topik/${topic.id}/hasil`); await saved();
+        const first = (await best(topic.id, 'tes')).tries[0];
+        expect(first.score === Math.round(100 / half.tasks.length) && first.passed === 1, `nilai sebagian ${JSON.stringify(first)}`);
+        expect((await t.text('main')).includes('Topik yang perlu dipelajari kembali') && await page.$$eval('details.review', (d) => d.length) === half.tasks.length, 'pembahasan setiap soal');
+        for (let i = 1; i <= half.tasks.length; i += 1) await tapSoft(`details.review:nth-of-type(${i}) summary`);
+        await noRawMarks(); await noOverflow();
+        await t.go(`topik/${topic.id}/tes`); await tapSoft('[data-begin]'); await page.waitForSelector('[data-clock]'); await showWork();
+        expect((await t.text('h1')) === other.tasks[0].name, `paket kedua: ${await t.text('h1')}`);
+      }
+      await fillAny(half.tasks ? other : half); await noRawMarks(); await noOverflow(); await send(); await arrive(`topik/${topic.id}/hasil`);
+      await saved();
+      const exam = await best(topic.id, 'tes'); expect(exam.best === 100, `nilai tes ${JSON.stringify(exam)}`);
+      expect((await t.text('h1')).includes('kamu lulus') || (await t.text('h1')).endsWith(' lulus') && !(await t.text('h1')).includes('Belum'), await t.text('.result-head')); await noRawMarks(); await noOverflow();
     });
   };
   const playDictionary = async () => {

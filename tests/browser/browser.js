@@ -26,7 +26,13 @@ export async function openApp(viewport = LAPTOP, { dark = false, port = 4310 } =
 
   const t = {
     app, browser, page, problems,
-    go: async (path) => { await page.goto(`${app.origin}/#/${path}`); await page.waitForSelector('h1'); await t.settle(); },
+    // Judul lama diberi tanda, supaya halaman sebelumnya tidak dianggap sudah berganti.
+    go: async (path) => {
+      const moved = await page.evaluate((p) => { const other = location.hash.slice(2) !== p; if (other) document.querySelector('h1')?.setAttribute('data-stale', ''); return other; }, path);
+      await page.goto(`${app.origin}/#/${path}`);
+      await page.waitForSelector(moved ? 'h1:not([data-stale])' : 'h1');
+      await t.settle();
+    },
     settle: () => new Promise((r) => { setTimeout(r, 120); }),
     text: (selector = 'body') => page.$eval(selector, (e) => e.innerText),
     async click(target) {
