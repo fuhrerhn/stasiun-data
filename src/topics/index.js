@@ -17,6 +17,7 @@ const CONTENT = {
   'proyek-mini-1-laporan-pe': () => import('./content/first-project.js'),
   'bertanya-ke-database-sel': () => import('./content/select-and-where.js'),
   'meringkas-count-sum-grou': () => import('./content/group-by.js'),
+  'menggabungkan-tabel-join': () => import('./content/joins.js'),
 };
 // Hasil contoh dan kunci topik ini dihitung oleh tools/build-topic-results.js dengan mesin yang sama seperti di situs.
 const RESULTS = {
@@ -28,6 +29,7 @@ const RESULTS = {
   'proyek-mini-1-laporan-pe': () => import('./content/results/proyek-mini-1-laporan-pe.js'),
   'bertanya-ke-database-sel': () => import('./content/results/bertanya-ke-database-sel.js'),
   'meringkas-count-sum-grou': () => import('./content/results/meringkas-count-sum-grou.js'),
+  'menggabungkan-tabel-join': () => import('./content/results/menggabungkan-tabel-join.js'),
 };
 export const STAGES = CATALOG;
 export const TOPICS = STAGES.flatMap((stage) => stage.topics.map((topic) => ({ ...topic, stage })));
