@@ -24,6 +24,7 @@ const CONTENT = {
   'query-bertahap-dengan-ct': () => import('./content/ctes.js'),
   'peringkat-row-number-dan': () => import('./content/ranking.js'),
   'membandingkan-baris-lag': () => import('./content/lag-and-running-total.js'),
+  'date-functions-dan-pertu': () => import('./content/dates-and-growth.js'),
 };
 // Hasil contoh dan kunci topik ini dihitung oleh tools/build-topic-results.js dengan mesin yang sama seperti di situs.
 const RESULTS = {
@@ -42,6 +43,7 @@ const RESULTS = {
   'query-bertahap-dengan-ct': () => import('./content/results/query-bertahap-dengan-ct.js'),
   'peringkat-row-number-dan': () => import('./content/results/peringkat-row-number-dan.js'),
   'membandingkan-baris-lag': () => import('./content/results/membandingkan-baris-lag.js'),
+  'date-functions-dan-pertu': () => import('./content/results/date-functions-dan-pertu.js'),
 };
 export const STAGES = CATALOG;
 export const TOPICS = STAGES.flatMap((stage) => stage.topics.map((topic) => ({ ...topic, stage })));
