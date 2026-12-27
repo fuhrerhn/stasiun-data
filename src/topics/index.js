@@ -19,6 +19,7 @@ const CONTENT = {
   'meringkas-count-sum-grou': () => import('./content/group-by.js'),
   'menggabungkan-tabel-join': () => import('./content/joins.js'),
   'sepuluh-soal-sql-dasar': () => import('./content/sql-practice.js'),
+  'tes-gabungan-python-dan': () => import('./content/mixed-test.js'),
 };
 // Hasil contoh dan kunci topik ini dihitung oleh tools/build-topic-results.js dengan mesin yang sama seperti di situs.
 const RESULTS = {
@@ -32,6 +33,7 @@ const RESULTS = {
   'meringkas-count-sum-grou': () => import('./content/results/meringkas-count-sum-grou.js'),
   'menggabungkan-tabel-join': () => import('./content/results/menggabungkan-tabel-join.js'),
   'sepuluh-soal-sql-dasar': () => import('./content/results/sepuluh-soal-sql-dasar.js'),
+  'tes-gabungan-python-dan': () => import('./content/results/tes-gabungan-python-dan.js'),
 };
 export const STAGES = CATALOG;
 export const TOPICS = STAGES.flatMap((stage) => stage.topics.map((topic) => ({ ...topic, stage })));
