@@ -37,6 +37,8 @@ for (const [label, viewport, port] of [['ponsel', PHONE, 4319], ['laptop', { wid
         await t.go(`topik/${topic.id}/belajar/${lesson.id}/1`);
         const over = await page.evaluate(() => { const last = [...document.querySelectorAll('.tries .chip')].pop(); return last ? last.getBoundingClientRect().bottom - document.querySelector('.learn-foot').getBoundingClientRect().top : 0; });
         if (over > 0) cut.push(`${topic.id}/${lesson.id} ${Math.round(over)}px`);
+        const clipped = await page.evaluate(() => [...document.querySelectorAll('.is-see .grid')].some((g) => g.getBoundingClientRect().width > g.parentElement.getBoundingClientRect().width + 1));
+        if (clipped) cut.push(`${topic.id}/${lesson.id} tabel terpotong`);
       }
     }
     expect(!cut.length, cut.join(', '));

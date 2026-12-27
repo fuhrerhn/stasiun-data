@@ -183,3 +183,10 @@ a, button { transition: background-color var(--quick), border-color var(--quick)
 @media (max-width: 720px) { .formula { padding-inline: 12px; } .formula-row { gap: 8px; } .formula-row input[readonly] { font-size: 14px; padding: 0 8px; } }
 @media (min-width: 1024px) { :root[data-height='short'] & .stage.is-see.is-sheet { gap: 12px 32px; padding: 16px 24px; } }
 }
+#app .t {
+@media (min-width: 1024px) { /* Beberapa tabel bertumpuk di kiri. Pilihan dan hasilnya di kanan, supaya terlihat tanpa menggulir. */
+  .stage.is-see.is-stacked { grid-template: auto auto 1fr / minmax(0, 1fr) 40px minmax(0, 1fr); gap: 8px 12px; align-content: start; }
+  .stage.is-see.is-stacked .stage-mid { display: contents; } .is-stacked .story { grid-area: 1 / 1 / 2 / 4; } .is-stacked [data-source] { grid-area: 2 / 1 / 4 / 2; text-align: left; } .is-stacked .link-rail { grid-area: 2 / 2 / 4 / 3; }
+  .stage.is-see.is-stacked .tries { grid-area: 2 / 3; display: block; text-align: left; } .is-stacked .chips { justify-content: flex-start; } .is-stacked .see-out { grid-area: 3 / 3; text-align: left; margin-top: 8px; }
+}
+}

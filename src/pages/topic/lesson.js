@@ -131,7 +131,7 @@ function seeTables(lesson) {
   const most = Math.max(...see.tries.map((x) => x.out.rows?.length ?? 1));
   const draw = (marks = {}) => html`${sources.map((t) => grid(asGrid(t), { name: t.name, marks: marks[t.name] }))}`;
   return {
-    kind: 'is-tables',
+    kind: sources.length > 1 ? 'is-tables is-stacked' : 'is-tables',
     view: html`<p class="story">${md(lesson.story)}</p><div class="stage-mid" style="--rows:${most}"><div data-source>${draw()}</div><i class="link-rail" aria-hidden="true"></i><div class="see-out" aria-live="polite"><pre data-expr></pre><div data-result></div></div></div>
       <div class="tries"><h2>${see.ask}</h2><div class="chips">${see.tries.map((x, i) => html`<button type="button" class="chip" data-try="${i}" aria-pressed="false">${x.chip}</button>`)}</div></div>`,
     mount(root, ready) {
@@ -150,9 +150,10 @@ function seeTables(lesson) {
         say(root, shown.say);
         tried.add(i);
         if (tried.size >= Math.min(2, see.tries.length)) ready();
-        const box = $('.tries');
-        const hidden = $('.see-out').getBoundingClientRect().bottom - box.getBoundingClientRect().top;
-        if (hidden > 0) $('.learn-main').scrollBy(0, hidden + 8);
+        // Gulir hanya jika hasilnya tertutup oleh pilihan yang berada di bawahnya.
+        const [box, out] = [$('.tries').getBoundingClientRect(), $('.see-out').getBoundingClientRect()];
+        const hidden = out.bottom - box.top;
+        if (hidden > 0 && box.top > out.top) $('.learn-main').scrollBy(0, hidden + 8);
       });
     },
   };
